@@ -29513,7 +29513,7 @@
       "api",
       "core",
       "utils",
-      "core utils schema members module scope url name person_ref organization_ref licenseurlfor mediaprovenancefor generatepersonschema generatewebsiteschema generatecarouselitemlistschema firstsectiontext videoobjectfor"
+      "core utils schema members module scope url name person_ref organization_ref licenseurlfor mediaprovenancefor generatepersonschema generatewebsiteschema generatecarouselitemlistschema firstsectiontext projectdescriptionfor videoobjectfor"
     ],
     "c": "docs"
   },
@@ -29921,7 +29921,7 @@
       "api",
       "experiments",
       "docs",
-      "experiments docs manifest members module scope hydratechildren hydratemanifest _manifest getdocsmanifest _groupparents _groups buildgroups docsgroups docsgroupparent docsgeneratedat issourceroot fileidroot resolvedocspath crumbsforpath"
+      "experiments docs manifest members module scope hydratechildren hydratemanifest _manifest getdocsmanifest _groupparents _groups buildgroups docsgroups docsgroupparent docsgeneratedat issourceroot fileidroot matchespublicsegment"
     ],
     "c": "docs"
   },
@@ -31783,7 +31783,7 @@
       "shared",
       "build",
       "docs",
-      "shared build docs scan mjs members doc_roots format_by_ext skip_dirs illegal_name media_inline_limit formatof bydirthenname mergecasecollisions scandir scanmanifest resolvefileid filesystem manifest tree for the portal source src surface"
+      "shared build docs scan mjs members doc_roots format_by_ext skip_dirs illegal_name media_inline_limit formatof bydirthenname mergecasecollisions canonicalpublicpath scandir scanmanifest resolvecasefoldedpath resolvefileid filesystem"
     ],
     "c": "docs"
   },
@@ -32152,7 +32152,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build mjs members runnode runyarn runasync production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal output param string"
+      "shared scripts build mjs members runnode runasync production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal output param string path"
     ],
     "c": "docs"
   },
@@ -32328,7 +32328,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build predeploy mjs members runnode runyarn firebase hosting chain the quality gate that source src surface boot surfaces what user sees first each bundle runs local node script with inherited terminal output param string"
+      "shared scripts build predeploy mjs members runnode firebase hosting chain the quality gate that source src surface boot surfaces what user sees first each bundle runs local node script with inherited terminal output param string path"
     ],
     "c": "docs"
   },
@@ -33190,7 +33190,7 @@
       "shared",
       "scripts",
       "verify",
-      "shared scripts verify a11y checker mjs members gating_levels baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample canonicalroutes servedist source src surface boot surfaces what the user sees first each"
+      "shared scripts verify a11y checker mjs members gating_levels shadow_xpath_marker shadow_unreliable_rules isshadowunreliablefinding baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample canonicalroutes"
     ],
     "c": "docs"
   },
@@ -44369,7 +44369,7 @@
       "jsdocs",
       "core",
       "utils",
-      "core utils schema members module scope url name person_ref organization_ref licenseurlfor mediaprovenancefor generatepersonschema generatewebsiteschema generatecarouselitemlistschema firstsectiontext videoobjectfor"
+      "core utils schema members module scope url name person_ref organization_ref licenseurlfor mediaprovenancefor generatepersonschema generatewebsiteschema generatecarouselitemlistschema firstsectiontext projectdescriptionfor videoobjectfor"
     ],
     "c": "docs"
   },
@@ -44777,7 +44777,7 @@
       "jsdocs",
       "experiments",
       "docs",
-      "experiments docs manifest members module scope hydratechildren hydratemanifest _manifest getdocsmanifest _groupparents _groups buildgroups docsgroups docsgroupparent docsgeneratedat issourceroot fileidroot resolvedocspath crumbsforpath"
+      "experiments docs manifest members module scope hydratechildren hydratemanifest _manifest getdocsmanifest _groupparents _groups buildgroups docsgroups docsgroupparent docsgeneratedat issourceroot fileidroot matchespublicsegment"
     ],
     "c": "docs"
   },
@@ -46643,7 +46643,7 @@
       "shared",
       "build",
       "docs",
-      "shared build docs scan mjs members doc_roots format_by_ext skip_dirs illegal_name media_inline_limit formatof bydirthenname mergecasecollisions scandir scanmanifest resolvefileid filesystem manifest tree for the portal source src surface"
+      "shared build docs scan mjs members doc_roots format_by_ext skip_dirs illegal_name media_inline_limit formatof bydirthenname mergecasecollisions canonicalpublicpath scandir scanmanifest resolvecasefoldedpath resolvefileid filesystem"
     ],
     "c": "docs"
   },
@@ -59661,7 +59661,7 @@
       "patches",
       "carousel-media",
       "functions",
-      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide _element node own tree and host element safaripatchableel types"
+      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide element node own tree and host safaripatchableel types interfaces"
     ],
     "c": "docs"
   },
@@ -78089,7 +78089,7 @@
       "burn",
       "types",
       "interfaces",
-      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match _extends_ element string"
+      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match extends element string"
     ],
     "c": "docs"
   },
@@ -87642,7 +87642,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters items returns luiskr com readme core utils schema generatebreadcrumbschema function record string unknown null defined 447 breadcrumblist entity from ordered crumb trail positions are based per the spec for empty absent callers"
+      "parameters items returns luiskr com readme core utils schema generatebreadcrumbschema function record string unknown null defined 457 breadcrumblist entity from ordered crumb trail positions are based per the spec for empty absent callers"
     ],
     "c": "docs"
   },
@@ -87676,7 +87676,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters docspath node description returns luiskr com readme core utils schema generatedocsschema function record string unknown defined 1079 generates the docs portal json graph for resolved path breadcrumblist mirroring page crumb"
+      "parameters docspath node description returns luiskr com readme core utils schema generatedocsschema function record string unknown defined 1089 generates the docs portal json graph for resolved path breadcrumblist mirroring page crumb"
     ],
     "c": "docs"
   },
@@ -87693,7 +87693,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generateearthplaygroundschema function record string unknown defined 560 earth playground json graph the route base plus webapplication entity whose featurelist enumerates"
+      "parameters options returns luiskr com readme core utils schema generateearthplaygroundschema function record string unknown defined 570 earth playground json graph the route base plus webapplication entity whose featurelist enumerates"
     ],
     "c": "docs"
   },
@@ -87727,7 +87727,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project slug locale omitcovervideo returns luiskr com readme core utils schema generateprojectarticleschema function record string unknown defined 374 generates newsarticle and cover videoobject graph for detail page the image"
+      "parameters project slug locale omitcovervideo returns luiskr com readme core utils schema generateprojectarticleschema function record string unknown defined 386 generates newsarticle and cover videoobject graph for detail page the image"
     ],
     "c": "docs"
   },
@@ -87744,7 +87744,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project slug locale mediaslug returns luiskr com readme core utils schema generateprojectschema function record string unknown defined 914 complete page json graph the route base org website webpage breadcrumb plus article and"
+      "parameters project slug locale mediaslug returns luiskr com readme core utils schema generateprojectschema function record string unknown defined 924 complete page json graph the route base org website webpage breadcrumb plus article and"
     ],
     "c": "docs"
   },
@@ -87761,7 +87761,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generaterouteschema function record string unknown defined 475 base per route json graph organization website localized inlanguage webpage optional breadcrumblist emitted every"
+      "parameters options returns luiskr com readme core utils schema generaterouteschema function record string unknown defined 485 base per route json graph organization website localized inlanguage webpage optional breadcrumblist emitted every"
     ],
     "c": "docs"
   },
@@ -87778,7 +87778,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generatestarbodyschema function record string unknown defined 763 star field body json graph the route base with home crumb plus article whose about thing carries dossier"
+      "parameters options returns luiskr com readme core utils schema generatestarbodyschema function record string unknown defined 773 star field body json graph the route base with home crumb plus article whose about thing carries dossier"
     ],
     "c": "docs"
   },
@@ -87795,7 +87795,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generatestarindexschema function record string unknown defined 659 star field index json graph the route base plus itemlist that enumerates every authored body deep link and"
+      "parameters options returns luiskr com readme core utils schema generatestarindexschema function record string unknown defined 669 star field index json graph the route base plus itemlist that enumerates every authored body deep link and"
     ],
     "c": "docs"
   },
@@ -87846,7 +87846,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project mediaslug returns luiskr com readme core utils schema resolveprojectmedia function media projectmedianode urls mediaurls null defined 875 resolves deep link slug its sections descriptor plus the resolved cdn same"
+      "parameters project mediaslug returns luiskr com readme core utils schema resolveprojectmedia function media projectmedianode urls mediaurls null defined 885 resolves deep link slug its sections descriptor plus the resolved cdn same"
     ],
     "c": "docs"
   },
@@ -87863,7 +87863,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters noindex returns luiskr com readme core utils schema setrobotsmeta function void defined 1193 single authority for the document meta name robots sets nofollow when true and index rich directive follow max image preview large"
+      "parameters noindex returns luiskr com readme core utils schema setrobotsmeta function void defined 1203 single authority for the document meta name robots sets nofollow when true and index rich directive follow max image preview large"
     ],
     "c": "docs"
   },
@@ -87880,7 +87880,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters graph returns luiskr com readme core utils schema updatejsonld function void defined 1145 dynamically updates the json script document head maintains exactly one type application node array payload wrapped container single can"
+      "parameters graph returns luiskr com readme core utils schema updatejsonld function void defined 1155 dynamically updates the json script document head maintains exactly one type application node array payload wrapped container single can"
     ],
     "c": "docs"
   },
@@ -89792,7 +89792,7 @@
       "docs",
       "manifest",
       "functions",
-      "parameters docspath returns luiskr com readme experiments docs manifest crumbsforpath function object defined 316 breadcrumb segments for resolved path label from the portal root down node string route param ordered crumb trail"
+      "parameters docspath returns luiskr com readme experiments docs manifest crumbsforpath function object defined 329 breadcrumb segments for resolved path label from the portal root down node string route param ordered crumb trail"
     ],
     "c": "docs"
   },
@@ -89860,7 +89860,7 @@
       "docs",
       "manifest",
       "functions",
-      "parameters returns luiskr com readme experiments docs manifest fetchdocsfile function promise docsfilepayload null defined 334 lazily fetches one rendered file payload ids come straight from the url encoded segment wise never user derived"
+      "parameters returns luiskr com readme experiments docs manifest fetchdocsfile function promise docsfilepayload null defined 347 lazily fetches one rendered file payload ids come straight from the url encoded segment wise never user derived"
     ],
     "c": "docs"
   },
@@ -89928,7 +89928,7 @@
       "docs",
       "manifest",
       "functions",
-      "parameters docspath returns luiskr com readme experiments docs manifest resolvedocspath function docsnode null defined 269 resolves sub path bare against roots the node case sensitive tree mirrors real layout string route param from"
+      "parameters docspath returns luiskr com readme experiments docs manifest resolvedocspath function docsnode null defined 282 resolves sub path bare against roots the node directory segments use canonical lowercase public route form while"
     ],
     "c": "docs"
   },
