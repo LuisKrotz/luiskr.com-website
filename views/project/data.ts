@@ -33,6 +33,21 @@ import type { ProjectTranslations } from './types.js'
 import { SCROLL_TIMINGS } from '@core/tokens/media/dimensions.js'
 import { devError } from '@core/devlog.js'
 
+/** Writes the project or media watch-page title and mirrors it into the social/DC head tags. */
+export function writeProjectTitle(projectName: string, mediaLabel?: string): void {
+  const projectTitle = toMetaDescription(projectName, 80)
+
+  document.title = mediaLabel
+    ? mediaTitleFor(projectTitle, mediaLabel, BASE_TITLE)
+    : `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${projectName}`
+
+  setMetaContent(QUERY_STRINGS.META_OG_TITLE, document.title)
+
+  setMetaContent(QUERY_STRINGS.META_TW_TITLE, document.title)
+
+  setMetaContent(QUERY_STRINGS.META_DC_TITLE, document.title)
+}
+
 /** Toggles the noindex meta for draft/hidden projects — delegates to the
  * shared head authority in core/utils/schema so every surface agrees. */
 export function updateRobotsMeta(noindex: boolean): void {
@@ -132,20 +147,7 @@ export function loadData(view: ViewProject, wait: number | false = false): void 
           : projectDescription
       )
 
-      if (data.title) {
-        const projectTitle = toMetaDescription(data.title, 80)
-        const mediaLabel = resolvedMedia?.media.label
-
-        document.title = mediaLabel
-          ? mediaTitleFor(projectTitle, mediaLabel, BASE_TITLE)
-          : `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${data.title}`
-
-        setMetaContent(QUERY_STRINGS.META_OG_TITLE, document.title)
-
-        setMetaContent(QUERY_STRINGS.META_TW_TITLE, document.title)
-
-        setMetaContent(QUERY_STRINGS.META_DC_TITLE, document.title)
-      }
+      if (data.title) writeProjectTitle(data.title, resolvedMedia?.media.label)
 
       setMetaContent(
         QUERY_STRINGS.META_OG_TYPE,

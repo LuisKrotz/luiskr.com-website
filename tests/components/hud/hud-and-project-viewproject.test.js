@@ -11,6 +11,7 @@ import { MODAL_MUTATIONS } from '@core/tokens/events/mutations.js'
 import { VIEW_TAGS } from '@core/tokens/elements/views.js'
 import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
 import { ROUTE_PATHS } from '@core/tokens/routes/paths.js'
+import { BASE_TITLE } from '@core/tokens/routes.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
 
@@ -220,6 +221,32 @@ describe('ViewProject', () => {
 
     router.currentRoute = { params: {} }
     el.checkAutoOpenModal()
+
+    router.currentRoute = prevRoute
+
+    el.remove()
+  })
+
+  test('checkAutoOpenModal rewrites an existing same-project watch title', () => {
+    const el = makeView()
+
+    el.translations = {
+      title: TEST_TEXT.BODY,
+      folder: TEST_PROJECTS.CICB,
+      sections: [
+        [[{ label: TEST_TEXT.HEADING, src: TEST_TEXT.SECOND, isVideo: false, size: [800, 450] }]],
+      ],
+    }
+
+    const prevRoute = router.currentRoute
+
+    document.title = `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.BODY}`
+    router.currentRoute = { params: { slug: 'sample-heading' } }
+    el.checkAutoOpenModal()
+
+    expect(document.title).toBe(
+      `${TEST_TEXT.HEADING} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.BODY} ${CHAR_STRINGS.PIPE_SEP} ${BASE_TITLE}`
+    )
 
     router.currentRoute = prevRoute
 

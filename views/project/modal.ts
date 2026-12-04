@@ -11,6 +11,7 @@ import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
 import store from '@core/store.js'
 import { mediaSlugSeq, buildMediaUrls, slugify } from '@core/utils/index.js'
 import { setMediaPageTitle } from '@website/components/media/modal-trigger.js'
+import { writeProjectTitle } from './data.js'
 import router from '@core/router/router.js'
 import type { ViewProject } from './Project.js'
 import type { ProjectMediaItem } from './types.js'
@@ -24,14 +25,14 @@ import type { ProjectMediaItem } from './types.js'
  * @param label The resolved media label (both match passes require a
  * truthy label, so the empty fallback lives at the row builder).
  * @param item The matched project media item.
- * @param updateTitle Whether this open must apply the media watch-page title.
+ * @param projectTitle Project display title used for media watch pages.
  */
 const openModalForItem = (
   storage: string,
   folder: string,
   label: string,
   item: ProjectMediaItem,
-  updateTitle = true
+  projectTitle?: string
 ): void => {
   const { source, thumb, isVideo } = buildMediaUrls(storage, folder, item)
 
@@ -54,9 +55,14 @@ const openModalForItem = (
     },
   })
 
-  // Canonical deep links already had their watch-page title written by
-  // loadData; legacy raw-slug opens still need the media label applied.
-  if (updateTitle) setMediaPageTitle(label)
+  // Rewrite, never append: same-project media navigation starts from the
+  // previous asset's title, while an initial deep-linked load already has
+  // this exact value. `writeProjectTitle` is therefore idempotent here.
+  if (projectTitle) {
+    writeProjectTitle(projectTitle, label)
+  } else {
+    setMediaPageTitle(label)
+  }
 }
 
 /**
@@ -114,7 +120,7 @@ export function checkAutoOpenModal(c: ViewProject): void {
   // later item's canonical slug.
   for (const { item, label, canonical } of rows) {
     if (canonical === slug) {
-      openModalForItem(storage, folder, label, item, false)
+      openModalForItem(storage, folder, label, item, c.translations.title)
       return
     }
   }
@@ -122,7 +128,7 @@ export function checkAutoOpenModal(c: ViewProject): void {
   // Pass 2 — legacy raw slugs; already-shared links keep resolving.
   for (const { item, label, raw, canonical } of rows) {
     if (canonical && raw === slug) {
-      openModalForItem(storage, folder, label, item)
+      openModalForItem(storage, folder, label, item, c.translations.title)
 
       // Canonicalize the address bar to the emitted slug — the raw
       // variant has no prerendered dist route and competing URLs split
