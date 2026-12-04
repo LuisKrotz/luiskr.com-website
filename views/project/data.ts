@@ -20,7 +20,7 @@ import {
   updateJsonLd,
   setRobotsMeta,
 } from '@core/utils/index.js'
-import { toMetaDescription } from '@core/utils/string.js'
+import { mediaTitleFor, toMetaDescription } from '@core/utils/string.js'
 import { setMetaContent, setMetaDescription } from '@core/router/navigate.js'
 import store from '@core/store.js'
 import router from '@core/router/router.js'
@@ -40,22 +40,22 @@ export function updateRobotsMeta(noindex: boolean): void {
 }
 
 /**
- * Recursively finds the first paragraph string inside a project's nested
+ * Recursively flattens paragraph strings inside a project's nested
  * `sections` payload (paragraphs and expandable media items are interleaved
- * two levels deep — media objects are skipped, only text qualifies).
+ * two levels deep — media objects are skipped, only text qualifies). The
+ * meta compactor applies the SERP budget after aggregation, so short lead
+ * paragraphs no longer produce thin descriptions.
  */
 const firstParagraph = (node: unknown): string => {
-  if (typeof node === TYPE_STRINGS.STRING) return node as string
+  const collect = (value: unknown): string[] => {
+    if (typeof value === TYPE_STRINGS.STRING) return [value as string]
 
-  if (Array.isArray(node)) {
-    for (const item of node) {
-      const found = firstParagraph(item)
+    if (Array.isArray(value)) return value.flatMap((item) => collect(item))
 
-      if (found) return found
-    }
+    return []
   }
 
-  return ATTR_VALUES.EMPTY
+  return collect(node).join(CHAR_STRINGS.SPACE_CHAR)
 }
 
 /** Derives the project key from the route params, falling back to the URL. */
@@ -101,20 +101,10 @@ export function loadData(view: ViewProject, wait: number | false = false): void 
     if (snap?.exists()) {
       const data = snap.val() as ProjectTranslations
 
-      if (data.title) {
-        document.title = `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${data.title}`
-
-        setMetaContent(QUERY_STRINGS.META_OG_TITLE, document.title)
-
-        setMetaContent(QUERY_STRINGS.META_TW_TITLE, document.title)
-
-        setMetaContent(QUERY_STRINGS.META_DC_TITLE, document.title)
-      }
-
-      // First body paragraph becomes the SERP snippet, resolved from the
-      // fetched (localized) project node — same source the static
-      // generator compacts for the emitted /<loc>/portfolio/<slug> page.
-      setMetaDescription(toMetaDescription(firstParagraph(data.sections)))
+      // First body paragraph becomes the base SERP snippet, resolved from
+      // the fetched (localized) project node — media watch pages prefix
+      // their asset label below so every deep link keeps a distinct one.
+      const projectDescription = toMetaDescription(firstParagraph(data.sections))
 
       view.updateRobotsMeta(data.noindex === true)
 
@@ -131,6 +121,31 @@ export function loadData(view: ViewProject, wait: number | false = false): void 
       // type to video.other (the emitted page declares it statically);
       // anything else is the article card for the project.
       const resolvedMedia = mediaSlug ? resolveProjectMedia(data, mediaSlug) : null
+
+      setMetaDescription(
+        resolvedMedia?.media.label
+          ? toMetaDescription(
+              projectDescription
+                ? `${resolvedMedia.media.label} — ${projectDescription}`
+                : resolvedMedia.media.label
+            )
+          : projectDescription
+      )
+
+      if (data.title) {
+        const projectTitle = toMetaDescription(data.title, 80)
+        const mediaLabel = resolvedMedia?.media.label
+
+        document.title = mediaLabel
+          ? mediaTitleFor(projectTitle, mediaLabel, BASE_TITLE)
+          : `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${data.title}`
+
+        setMetaContent(QUERY_STRINGS.META_OG_TITLE, document.title)
+
+        setMetaContent(QUERY_STRINGS.META_TW_TITLE, document.title)
+
+        setMetaContent(QUERY_STRINGS.META_DC_TITLE, document.title)
+      }
 
       setMetaContent(
         QUERY_STRINGS.META_OG_TYPE,

@@ -57,6 +57,7 @@ export class ViewProject extends BaseComponent {
   _bindIdle: number | null = null // pending idle-deferred carousel batch handle
   _titleRepeat: number = TITLE_MARQUEE.MIN_REPEAT // title units per marquee half (viewport-sized)
   _descFitObserver: ResizeObserver | null = null // refits description promotions on reveal/resize
+  _descFitRaf = 0 // pending rAF hop that keeps RO notifications write-free
   _descFontsWired = false // fonts.ready refit armed once — font metrics can flip the verdict
 
   constructor() {
@@ -102,6 +103,10 @@ export class ViewProject extends BaseComponent {
     this._descFitObserver?.disconnect()
 
     this._descFitObserver = null
+
+    cancelAnimationFrame(this._descFitRaf)
+
+    this._descFitRaf = 0
   }
 
   /** Toggles the noindex meta for draft/hidden projects. */

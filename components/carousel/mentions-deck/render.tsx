@@ -104,7 +104,8 @@ function renderCard(
             decoding={MEDIA_ATTRS.DECODING_ASYNC}
             className={C.MENTIONS_DECK_CARD_IMG}
             src={encodeMediaUrl(storage + item.media.path)}
-            alt={ATTR_VALUES.EMPTY}
+            alt={linkLabel}
+            aria-hidden={ATTR_VALUES.TRUE}
             width={item.media.width || GENERIC_DIMENSIONS.AWARD_ICON_SIZE}
             height={item.media.height || GENERIC_DIMENSIONS.AWARD_ICON_SIZE}
           />

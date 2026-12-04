@@ -209,7 +209,15 @@ function fitDescription(block: Element): void {
 export function fitDescriptionSizes(c: ViewProject): void {
   if (!c._descFitObserver && typeof ResizeObserver !== TYPE_STRINGS.UNDEFINED) {
     c._descFitObserver = new ResizeObserver((entries) => {
-      for (const entry of entries) fitDescription(entry.target as Element)
+      if (c._descFitRaf) return
+
+      // fitDescription strips/adds font-promotion classes; writing them
+      // inside the notification turn re-fires the observer same-frame.
+      c._descFitRaf = requestAnimationFrame(() => {
+        c._descFitRaf = 0
+
+        for (const entry of entries) fitDescription(entry.target as Element)
+      })
     })
   }
 

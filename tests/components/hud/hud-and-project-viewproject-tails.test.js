@@ -302,7 +302,10 @@ describe('ViewProject tails', () => {
   })
 
   test('loadData upgrades og:type to video when the deep link resolves a clip', async () => {
-    document.head.insertAdjacentHTML('beforeend', '<meta property="og:type" content="x">')
+    document.head.insertAdjacentHTML(
+      'beforeend',
+      '<meta property="og:type" content="x"><meta name="description" content="old">'
+    )
 
     const el = makeView()
 
@@ -342,6 +345,10 @@ describe('ViewProject tails', () => {
       expect(document.head.querySelector(QUERY_STRINGS.META_OG_TYPE)?.content).toBe(
         SCHEMA_STRINGS.SCHEMA_OG_VIDEO
       )
+      expect(document.title).toBe(`clip-title | ${TEST_TEXT.HEADING} | ${BASE_TITLE}`)
+      expect(document.head.querySelector(QUERY_STRINGS.META_DESCRIPTION)?.content).toBe(
+        'clip-title'
+      )
     } finally {
       globalThis.fetch = origFetch
       lang.database = prevDb
@@ -349,6 +356,7 @@ describe('ViewProject tails', () => {
     }
 
     document.head.querySelector(QUERY_STRINGS.META_OG_TYPE)?.remove()
+    document.head.querySelector(QUERY_STRINGS.META_DESCRIPTION)?.remove()
 
     el.remove()
   })
