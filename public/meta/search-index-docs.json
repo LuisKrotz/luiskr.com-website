@@ -9246,7 +9246,7 @@
       "coverage",
       "index",
       "cms",
-      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 18t23 000z"
+      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 04t18 771z"
     ],
     "c": "docs"
   },
@@ -9961,7 +9961,7 @@
       "index",
       "cms",
       "tokens",
-      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 18t23 000z"
+      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 04t18 771z"
     ],
     "c": "docs"
   },
@@ -10225,7 +10225,7 @@
       "index",
       "core",
       "debug",
-      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 18t23 352z"
+      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 04t18 094z"
     ],
     "c": "docs"
   },
@@ -10252,7 +10252,7 @@
       "coverage",
       "devlog.ts",
       "core",
-      "code coverage report for core devlog summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 639x 1464x 944x 97x file description zero"
+      "code coverage report for core devlog summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 639x 1463x 943x 97x file description zero"
     ],
     "c": "docs"
   },
@@ -10611,7 +10611,7 @@
       "index",
       "core",
       "safari",
-      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 18t23 352z"
+      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 04t18 094z"
     ],
     "c": "docs"
   },
@@ -10813,7 +10813,7 @@
       "coverage",
       "store.ts",
       "core",
-      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 494x 4253x"
+      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 494x 4279x"
     ],
     "c": "docs"
   },
@@ -10827,7 +10827,7 @@
       "getters.ts",
       "core",
       "store",
-      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 310x 1070x 2411x 1655x 1807x"
+      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 312x 1103x 2457x 1661x 1806x"
     ],
     "c": "docs"
   },
@@ -10907,7 +10907,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations lang summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 65x 889x 56x 31x 42x"
+      "code coverage report for core store mutations lang summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 65x 891x 56x 31x 42x"
     ],
     "c": "docs"
   },
@@ -10952,7 +10952,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 494x 182x 176x 232x 89x 74x"
+      "code coverage report for core store mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 494x 182x 176x 235x 93x 77x"
     ],
     "c": "docs"
   },
@@ -11070,7 +11070,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs link summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 502x file description anchor"
+      "code coverage report for core tokens attrs link summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 503x file description anchor"
     ],
     "c": "docs"
   },
@@ -11115,7 +11115,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs svg summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 171x file description geometry"
+      "code coverage report for core tokens attrs svg summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 170x file description geometry"
     ],
     "c": "docs"
   },
@@ -11131,43 +11131,6 @@
       "tokens",
       "attrs",
       "code coverage report for core tokens attrs values summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 637x file description generic"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/axioms",
-    "t": "Axioms",
-    "d": "",
-    "k": ["docs", "axioms", "/docs/coverage-core/core/tokens/axioms"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/axioms/index.html",
-    "t": "Axioms",
-    "d": "Coverage — Core — Axioms",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "index",
-      "core",
-      "tokens",
-      "axioms",
-      "code coverage report for core tokens axioms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/axioms/params.ts.html",
-    "t": "Params.ts",
-    "d": "Coverage — Core — Params.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "params.ts",
-      "core",
-      "tokens",
-      "axioms",
-      "code coverage report for core tokens axioms params summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description axiom end"
     ],
     "c": "docs"
   },
@@ -11217,7 +11180,7 @@
       "core",
       "tokens",
       "canvas",
-      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 18t23"
+      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 04t18"
     ],
     "c": "docs"
   },
@@ -11364,21 +11327,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/tokens/classes/axioms.ts.html",
-    "t": "Axioms.ts",
-    "d": "Coverage — Core — Axioms.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "axioms.ts",
-      "core",
-      "tokens",
-      "classes",
-      "code coverage report for core tokens classes axioms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description axiom end"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/tokens/classes/card-stack.ts.html",
     "t": "Card Stack.ts",
     "d": "Coverage — Core — Card Stack.ts",
@@ -11404,7 +11352,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 172x file description"
+      "code coverage report for core tokens classes carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 171x file description"
     ],
     "c": "docs"
   },
@@ -11614,7 +11562,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes media mosaic summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x file description"
+      "code coverage report for core tokens classes media mosaic summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 152x file description"
     ],
     "c": "docs"
   },
@@ -11719,7 +11667,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes preferences summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 211x file description"
+      "code coverage report for core tokens classes preferences summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 210x file description"
     ],
     "c": "docs"
   },
@@ -11779,7 +11727,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes related summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 159x file description"
+      "code coverage report for core tokens classes related summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 158x file description"
     ],
     "c": "docs"
   },
@@ -11809,7 +11757,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes router summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 209x file description"
+      "code coverage report for core tokens classes router summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 208x file description"
     ],
     "c": "docs"
   },
@@ -11941,36 +11889,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/tokens/css/aurora.ts.html",
-    "t": "Aurora.ts",
-    "d": "Coverage — Core — Aurora.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "aurora.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css aurora summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 138x file description palette"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/css/axioms.ts.html",
-    "t": "Axioms.ts",
-    "d": "Coverage — Core — Axioms.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "axioms.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css axioms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description axiom end"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/tokens/css/card-stack.ts.html",
     "t": "Card Stack.ts",
     "d": "Coverage — Core — Card Stack.ts",
@@ -11997,21 +11915,6 @@
       "tokens",
       "css",
       "code coverage report for core tokens css carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 249x file description related"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/css/contain.ts.html",
-    "t": "Contain.ts",
-    "d": "Coverage — Core — Contain.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "contain.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css contain summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 23x file standard containment"
     ],
     "c": "docs"
   },
@@ -12101,7 +12004,7 @@
       "core",
       "tokens",
       "css",
-      "code coverage report for core tokens css mosaic summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x file description related"
+      "code coverage report for core tokens css mosaic summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 152x file description related"
     ],
     "c": "docs"
   },
@@ -12117,21 +12020,6 @@
       "tokens",
       "css",
       "code coverage report for core tokens css nav summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 156x file description strip glyph"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/css/parallax.ts.html",
-    "t": "Parallax.ts",
-    "d": "Coverage — Core — Parallax.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "parallax.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css parallax summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 159x file description scroll"
     ],
     "c": "docs"
   },
@@ -12228,7 +12116,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data cms keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 469x file description"
+      "code coverage report for core tokens data cms keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 470x file description"
     ],
     "c": "docs"
   },
@@ -12243,7 +12131,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data component keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 481x file description"
+      "code coverage report for core tokens data component keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 482x file description"
     ],
     "c": "docs"
   },
@@ -12318,7 +12206,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 447x file description toast"
+      "code coverage report for core tokens data notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 451x file description toast"
     ],
     "c": "docs"
   },
@@ -12460,7 +12348,7 @@
       "core",
       "tokens",
       "elements",
-      "code coverage report for core tokens elements views summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 401x file description route"
+      "code coverage report for core tokens elements views summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 405x file description route"
     ],
     "c": "docs"
   },
@@ -12482,7 +12370,7 @@
       "core",
       "tokens",
       "events",
-      "code coverage report for core tokens events app summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 299x file description custom"
+      "code coverage report for core tokens events app summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 298x file description custom"
     ],
     "c": "docs"
   },
@@ -12639,7 +12527,7 @@
       "core",
       "tokens",
       "ids",
-      "code coverage report for core tokens ids sections summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 395x file description page"
+      "code coverage report for core tokens ids sections summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 399x file description page"
     ],
     "c": "docs"
   },
@@ -12741,7 +12629,7 @@
       "core",
       "tokens",
       "layout",
-      "code coverage report for core tokens layout breakpoints summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 283x file description"
+      "code coverage report for core tokens layout breakpoints summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 300x file description"
     ],
     "c": "docs"
   },
@@ -12816,7 +12704,7 @@
       "core",
       "tokens",
       "layout",
-      "code coverage report for core tokens layout space summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 397x file description"
+      "code coverage report for core tokens layout space summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 401x file description"
     ],
     "c": "docs"
   },
@@ -13129,7 +13017,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion marquee summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 28x file description"
+      "code coverage report for core tokens motion marquee summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 27x file description"
     ],
     "c": "docs"
   },
@@ -13159,7 +13047,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 446x file description"
+      "code coverage report for core tokens motion notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 450x file description"
     ],
     "c": "docs"
   },
@@ -13175,21 +13063,6 @@
       "tokens",
       "motion",
       "code coverage report for core tokens motion page backdrop summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 141x file description"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/motion/parallax.ts.html",
-    "t": "Parallax.ts",
-    "d": "Coverage — Core — Parallax.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "parallax.ts",
-      "core",
-      "tokens",
-      "motion",
-      "code coverage report for core tokens motion parallax summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 159x file description"
     ],
     "c": "docs"
   },
@@ -13234,7 +13107,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion related summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 34x file description"
+      "code coverage report for core tokens motion related summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 33x file description"
     ],
     "c": "docs"
   },
@@ -13264,7 +13137,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion slider summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 166x spring knob tunables"
+      "code coverage report for core tokens motion slider summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 165x spring knob tunables"
     ],
     "c": "docs"
   },
@@ -13420,7 +13293,7 @@
       "core",
       "tokens",
       "playground",
-      "code coverage report for core tokens playground share summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 326x file description"
+      "code coverage report for core tokens playground share summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 330x file description"
     ],
     "c": "docs"
   },
@@ -13597,7 +13470,7 @@
       "core",
       "tokens",
       "selectors",
-      "code coverage report for core tokens selectors carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 172x file description"
+      "code coverage report for core tokens selectors carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 171x file description"
     ],
     "c": "docs"
   },
@@ -13756,20 +13629,6 @@
     "t": "Starfield",
     "d": "",
     "k": ["docs", "starfield", "/docs/coverage-core/core/tokens/starfield"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/starfield.ts.html",
-    "t": "Starfield.ts",
-    "d": "Coverage — Core — Starfield.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "starfield.ts",
-      "core",
-      "tokens",
-      "code coverage report for core tokens starfield summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file description star field"
-    ],
     "c": "docs"
   },
   {
@@ -14413,7 +14272,7 @@
       "core",
       "tokens",
       "theme",
-      "code coverage report for core tokens theme arrows summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 184x file description"
+      "code coverage report for core tokens theme arrows summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 183x file description"
     ],
     "c": "docs"
   },
@@ -14553,7 +14412,7 @@
       "core",
       "utils",
       "burn",
-      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 78319x 65964x 65527x 65458x file"
+      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 94031x 79100x 78630x 78580x file"
     ],
     "c": "docs"
   },
@@ -14710,7 +14569,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 327x 2805x 2799x 16x 2783x"
+      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 327x 2803x 2797x 16x 2781x"
     ],
     "c": "docs"
   },
@@ -14740,7 +14599,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 154x 937x 21x 1911x 207x"
+      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 945x 21x 1928x 208x"
     ],
     "c": "docs"
   },
@@ -15045,148 +14904,6 @@
       "loaders",
       "page-backdrop",
       "code coverage report for core utils canvas loaders page backdrop theme summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 21x"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton",
-    "t": "Skeleton",
-    "d": "",
-    "k": ["docs", "skeleton", "/docs/coverage-core/core/utils/canvas/loaders/skeleton"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton-webgl.ts.html",
-    "t": "Skeleton Webgl.ts",
-    "d": "Coverage — Core — Skeleton Webgl.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "skeleton-webgl.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "code coverage report for core utils canvas loaders skeleton webgl summary sorter background image url sort arrow sprite png all files 100 statements 116 branches functions lines 108 press the next uncovered block previous filter 101 102"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/index.html",
-    "t": "Skeleton",
-    "d": "Coverage — Core — Skeleton",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "index",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton summary sorter background image url sort arrow sprite png all files 100 statements 281 branches 183 functions lines 251 press the next uncovered block previous filter file init"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/init.ts.html",
-    "t": "Init.ts",
-    "d": "Coverage — Core — Init.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "init.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton init summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/loop.ts.html",
-    "t": "Loop.ts",
-    "d": "Coverage — Core — Loop.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "loop.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton loop summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/measure.ts.html",
-    "t": "Measure.ts",
-    "d": "Coverage — Core — Measure.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "measure.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton measure summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/renderer.ts.html",
-    "t": "Renderer.ts",
-    "d": "Coverage — Core — Renderer.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "renderer.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton renderer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/shaders.ts.html",
-    "t": "Shaders.ts",
-    "d": "Coverage — Core — Shaders.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "shaders.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton shaders summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/theme.ts.html",
-    "t": "Theme.ts",
-    "d": "Coverage — Core — Theme.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "theme.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton theme summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 31x 248x 22x"
     ],
     "c": "docs"
   },
@@ -15806,7 +15523,7 @@
       "canvas",
       "widgets",
       "theme-slider",
-      "code coverage report for core utils canvas widgets theme slider math summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 62x 480x"
+      "code coverage report for core utils canvas widgets theme slider math summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 62x 486x"
     ],
     "c": "docs"
   },
@@ -15894,7 +15611,7 @@
       "core",
       "utils",
       "data",
-      "code coverage report for core utils data footer links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 126x 2111x 2114x 2106x"
+      "code coverage report for core utils data footer links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 126x 2121x 2124x 2116x"
     ],
     "c": "docs"
   },
@@ -15924,7 +15641,7 @@
       "core",
       "utils",
       "data",
-      "code coverage report for core utils data legal links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 123x 11352x 2281x 2047x"
+      "code coverage report for core utils data legal links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 123x 11402x 2291x 2057x"
     ],
     "c": "docs"
   },
@@ -16005,7 +15722,7 @@
       "core",
       "utils",
       "dom",
-      "code coverage report for core utils dom orphan seps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 2098x file description"
+      "code coverage report for core utils dom orphan seps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 2108x file description"
     ],
     "c": "docs"
   },
@@ -16021,21 +15738,6 @@
       "utils",
       "dom",
       "code coverage report for core utils dom shared observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/dom/virtualize.ts.html",
-    "t": "Virtualize.ts",
-    "d": "Coverage — Core — Virtualize.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "virtualize.ts",
-      "core",
-      "utils",
-      "dom",
-      "code coverage report for core utils dom virtualize summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file level render"
     ],
     "c": "docs"
   },
@@ -16236,7 +15938,7 @@
       "index",
       "core",
       "utils",
-      "code coverage report for core utils summary sorter background image url sort arrow sprite png all files 100 statements 684 branches 602 functions 146 lines 596 press the next uncovered block previous filter file aspect dom media notify"
+      "code coverage report for core utils summary sorter background image url sort arrow sprite png all files 100 statements 724 branches 634 functions 150 lines 630 press the next uncovered block previous filter file aspect dom media notify"
     ],
     "c": "docs"
   },
@@ -16541,7 +16243,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion route warmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 14x 29x 25x 24x 19x 18x"
+      "code coverage report for core utils motion route warmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 14x 28x 24x 18x 17x 15x"
     ],
     "c": "docs"
   },
@@ -16586,7 +16288,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 390x 16325x 16324x"
+      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 390x 16367x 16366x"
     ],
     "c": "docs"
   },
@@ -16601,7 +16303,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 166x 2187x 849x file"
+      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 165x 2187x 847x file"
     ],
     "c": "docs"
   },
@@ -16691,7 +16393,7 @@
       "utils",
       "perf",
       "stats",
-      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 123x 122x file"
+      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 138x 137x file"
     ],
     "c": "docs"
   },
@@ -16780,21 +16482,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/utils/print/warm-bridge.ts.html",
-    "t": "Warm Bridge.ts",
-    "d": "Coverage — Core — Warm Bridge.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "warm-bridge.ts",
-      "core",
-      "utils",
-      "print",
-      "code coverage report for core utils print warm bridge summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 441x 24x 23x 11058x"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/utils/responsive-css.ts.html",
     "t": "Responsive Css.ts",
     "d": "Coverage — Core — Responsive Css.ts",
@@ -16818,7 +16505,7 @@
       "schema.ts",
       "core",
       "utils",
-      "code coverage report for core utils schema summary sorter background image url sort arrow sprite png all files 100 statements 183 branches 277 functions lines 165 press the next uncovered block previous filter 101 102 103 104 105 106 107"
+      "code coverage report for core utils schema summary sorter background image url sort arrow sprite png all files 100 statements 180 branches 281 functions lines 161 press the next uncovered block previous filter 101 102 103 104 105 106 107"
     ],
     "c": "docs"
   },
@@ -17055,7 +16742,7 @@
       "coverage-core",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10636 branches 5796 functions 1478 lines 9672 press the next uncovered block previous filter file core 480 309 440 browser debug"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10678 branches 5832 functions 1483 lines 9707 press the next uncovered block previous filter file core 480 309 440 browser debug"
     ],
     "c": "docs"
   },
@@ -17112,7 +16799,7 @@
       "coverage-docs",
       "coverage",
       "docs.tsx",
-      "code coverage report for docs tsx summary sorter background image url sort arrow sprite png all files 100 statements 270 branches 151 functions lines 251 press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109"
+      "code coverage report for docs tsx summary sorter background image url sort arrow sprite png all files 100 statements 279 branches 153 functions lines 260 press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109"
     ],
     "c": "docs"
   },
@@ -17191,18 +16878,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-docs/folder-svg.tsx.html",
-    "t": "Folder Svg.tsx",
-    "d": "Coverage — Docs — Folder Svg.tsx",
-    "k": [
-      "coverage-docs",
-      "coverage",
-      "folder-svg.tsx",
-      "code coverage report for folder svg tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109 110 111"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-docs/gl-strip.ts.html",
     "t": "Gl Strip.ts",
     "d": "Coverage — Docs — Gl Strip.ts",
@@ -17222,7 +16897,7 @@
       "coverage-docs",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 898 branches 466 functions 231 lines 805 press the next uncovered block previous filter file docs tsx 270 151 251 copy guard nav"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 907 branches 468 functions 233 lines 814 press the next uncovered block previous filter file docs tsx 279 153 260 copy guard nav"
     ],
     "c": "docs"
   },
@@ -17991,7 +17666,7 @@
       "coverage-starfield",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 3899 branches 2153 functions 443 lines 3551 press the next uncovered block previous filter file star field 441 296 401 engine 992"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 3905 branches 2155 functions 443 lines 3559 press the next uncovered block previous filter file star field 441 296 401 engine 998"
     ],
     "c": "docs"
   },
@@ -18221,21 +17896,6 @@
     "t": "Procedural",
     "d": "",
     "k": ["docs", "procedural", "/docs/coverage-starfield/star-field/engine/bodies/procedural"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-starfield/star-field/engine/bodies/procedural.ts.html",
-    "t": "Procedural.ts",
-    "d": "Coverage — Star Field — Procedural.ts",
-    "k": [
-      "coverage-starfield",
-      "coverage",
-      "procedural.ts",
-      "star-field",
-      "engine",
-      "bodies",
-      "code coverage report for star field engine bodies procedural summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp body texture barrel"
-    ],
     "c": "docs"
   },
   {
@@ -18715,21 +18375,7 @@
       "index",
       "star-field",
       "engine",
-      "code coverage report for star field engine summary sorter background image url sort arrow sprite png all files 100 statements 992 branches 585 functions lines 890 press the next uncovered block previous filter file bodies scene 221 185 208"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-starfield/star-field/engine/ios.ts.html",
-    "t": "Ios.ts",
-    "d": "Coverage — Star Field — Ios.ts",
-    "k": [
-      "coverage-starfield",
-      "coverage",
-      "ios.ts",
-      "star-field",
-      "engine",
-      "code coverage report for star field engine ios summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 12x 270x 269x 265x file"
+      "code coverage report for star field engine summary sorter background image url sort arrow sprite png all files 100 statements 998 branches 587 functions lines 898 press the next uncovered block previous filter file bodies scene 221 185 208"
     ],
     "c": "docs"
   },
@@ -18892,20 +18538,6 @@
     "t": "Spiral",
     "d": "",
     "k": ["docs", "spiral", "/docs/coverage-starfield/star-field/engine/spiral"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-starfield/star-field/engine/spiral.ts.html",
-    "t": "Spiral.ts",
-    "d": "Coverage — Star Field — Spiral.ts",
-    "k": [
-      "coverage-starfield",
-      "coverage",
-      "spiral.ts",
-      "star-field",
-      "engine",
-      "code coverage report for star field engine spiral summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp galaxy surface barrel"
-    ],
     "c": "docs"
   },
   {
@@ -19226,7 +18858,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 29x 25x 121x 155x"
+      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 28x 24x 121x 171x"
     ],
     "c": "docs"
   },
@@ -19286,7 +18918,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 17x 16x 12x 14x"
+      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 16x 15x 11x 13x"
     ],
     "c": "docs"
   },
@@ -19368,7 +19000,7 @@
       "components",
       "carousel",
       "custom-carousel",
-      "code coverage report for components carousel custom lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 nbsp 168x"
+      "code coverage report for components carousel custom lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 nbsp 169x"
     ],
     "c": "docs"
   },
@@ -19449,7 +19081,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 421x"
+      "code coverage report for components carousel mentions deck autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 419x"
     ],
     "c": "docs"
   },
@@ -19524,7 +19156,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 199x"
+      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 265x"
     ],
     "c": "docs"
   },
@@ -19570,21 +19202,6 @@
       "carousel",
       "mentions-deck",
       "code coverage report for components carousel mentions deck render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/carousel/mentions-deck/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "carousel",
-      "mentions-deck",
-      "code coverage report for components carousel mentions deck types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file data shapes"
     ],
     "c": "docs"
   },
@@ -20284,7 +19901,7 @@
       "components",
       "home",
       "cardstack",
-      "code coverage report for components home cardstack summary sorter background image url sort arrow sprite png all files 100 statements 812 branches 675 functions 108 lines 723 press the next uncovered block previous filter file autoplay"
+      "code coverage report for components home cardstack summary sorter background image url sort arrow sprite png all files 100 statements 812 branches 680 functions 108 lines 723 press the next uncovered block previous filter file autoplay"
     ],
     "c": "docs"
   },
@@ -20344,7 +19961,7 @@
       "components",
       "home",
       "cardstack",
-      "code coverage report for components home cardstack render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches 120 functions lines press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for components home cardstack render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches 124 functions lines press the next uncovered block previous filter 101 102 103 104"
     ],
     "c": "docs"
   },
@@ -20360,21 +19977,6 @@
       "home",
       "cardstack",
       "code coverage report for components home cardstack timer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 3158x 2532x file"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/home/cardstack/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "home",
-      "cardstack",
-      "code coverage report for components home cardstack types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file data shapes card"
     ],
     "c": "docs"
   },
@@ -20744,21 +20346,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-website/components/media/anim-demo/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "media",
-      "anim-demo",
-      "code coverage report for components media anim demo types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file shared driver"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-website/components/media/anim-demo/widgets.ts.html",
     "t": "Widgets.ts",
     "d": "Coverage — Website — Widgets.ts",
@@ -20978,7 +20565,7 @@
       "components",
       "media",
       "expanded",
-      "code coverage report for components media expanded genie summary sorter background image url sort arrow sprite png all files 100 statements 181 branches 125 functions lines 161 press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for components media expanded genie summary sorter background image url sort arrow sprite png all files 100 statements 181 branches 126 functions lines 161 press the next uncovered block previous filter 101 102 103 104"
     ],
     "c": "docs"
   },
@@ -20993,7 +20580,7 @@
       "components",
       "media",
       "expanded",
-      "code coverage report for components media expanded summary sorter background image url sort arrow sprite png all files 100 statements 626 branches 442 functions lines 572 press the next uncovered block previous filter file close genie"
+      "code coverage report for components media expanded summary sorter background image url sort arrow sprite png all files 100 statements 627 branches 443 functions lines 573 press the next uncovered block previous filter file close genie"
     ],
     "c": "docs"
   },
@@ -21045,7 +20632,7 @@
       "components",
       "media",
       "figure",
-      "code coverage report for components media figure summary sorter background image url sort arrow sprite png all files 100 statements 413 branches 407 functions lines 365 press the next uncovered block previous filter file load 226 179 198"
+      "code coverage report for components media figure summary sorter background image url sort arrow sprite png all files 100 statements 415 branches 409 functions lines 366 press the next uncovered block previous filter file load 226 179 198"
     ],
     "c": "docs"
   },
@@ -21134,7 +20721,7 @@
       "index",
       "components",
       "media",
-      "code coverage report for components media summary sorter background image url sort arrow sprite png all files 100 statements 337 branches 202 functions 104 lines 319 press the next uncovered block previous filter file animdemo tsx drawtext"
+      "code coverage report for components media summary sorter background image url sort arrow sprite png all files 100 statements 344 branches 206 functions 105 lines 327 press the next uncovered block previous filter file animdemo tsx drawtext"
     ],
     "c": "docs"
   },
@@ -21148,7 +20735,7 @@
       "modal-trigger.ts",
       "components",
       "media",
-      "code coverage report for components media modal trigger summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 79x 23x 21x 20x 10x"
+      "code coverage report for components media modal trigger summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 78x 24x 27x 25x 20x 14x"
     ],
     "c": "docs"
   },
@@ -21200,7 +20787,7 @@
       "components",
       "media",
       "mosaic",
-      "code coverage report for components media mosaic layout summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 27x 12x 14x 28x 13x 16x"
+      "code coverage report for components media mosaic layout summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 26x 12x 14x 28x 13x 16x"
     ],
     "c": "docs"
   },
@@ -21230,22 +20817,7 @@
       "components",
       "media",
       "mosaic",
-      "code coverage report for components media mosaic render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 27x 14x 20x 18x"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/media/mosaic/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "media",
-      "mosaic",
-      "code coverage report for components media mosaic types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file description shared"
+      "code coverage report for components media mosaic render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 26x 14x 20x 18x"
     ],
     "c": "docs"
   },
@@ -21463,7 +21035,7 @@
       "components",
       "portfolio",
       "related",
-      "code coverage report for components portfolio related data summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 211x 122x 134x 133x"
+      "code coverage report for components portfolio related data summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 218x 124x 136x 135x"
     ],
     "c": "docs"
   },
@@ -21633,7 +21205,7 @@
       "coverage-website",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 9444 branches 6471 functions 1839 lines 8455 press the next uncovered block previous filter file components carousel 294 101 108"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 9477 branches 6495 functions 1845 lines 8484 press the next uncovered block previous filter file components carousel 294 101 108"
     ],
     "c": "docs"
   },
@@ -21713,7 +21285,7 @@
       "index",
       "views",
       "animations",
-      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 19t04"
+      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t18"
     ],
     "c": "docs"
   },
@@ -21839,7 +21411,7 @@
       "index",
       "views",
       "legal",
-      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 19t04 295z"
+      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t18 301z"
     ],
     "c": "docs"
   },
@@ -21937,7 +21509,7 @@
       "index",
       "views",
       "project",
-      "code coverage report for views project summary sorter background image url sort arrow sprite png all files 100 statements 302 branches 234 functions lines 272 press the next uncovered block previous filter file tsx carousels data layout"
+      "code coverage report for views project summary sorter background image url sort arrow sprite png all files 100 statements 318 branches 244 functions lines 284 press the next uncovered block previous filter file tsx carousels data layout"
     ],
     "c": "docs"
   },
@@ -21965,7 +21537,7 @@
       "modal-dom.tsx",
       "views",
       "project",
-      "code coverage report for views project modal dom tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 161x 44x 42x 23x 26x 117x"
+      "code coverage report for views project modal dom tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 170x 57x 55x 31x 35x 113x"
     ],
     "c": "docs"
   },
@@ -22028,7 +21600,7 @@
       "index",
       "views",
       "search",
-      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 19t04 295z"
+      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t18 301z"
     ],
     "c": "docs"
   },
@@ -22049,7 +21621,7 @@
       "sitemap.tsx",
       "views",
       "sitemap",
-      "code coverage report for views sitemap tsx summary sorter background image url sort arrow sprite png all files 100 statements 144 branches 128 functions lines 132 press the next uncovered block previous filter 101 102 103 104 105 106 107"
+      "code coverage report for views sitemap tsx summary sorter background image url sort arrow sprite png all files 100 statements 151 branches 130 functions lines 139 press the next uncovered block previous filter 101 102 103 104 105 106 107"
     ],
     "c": "docs"
   },
@@ -22063,7 +21635,7 @@
       "index",
       "views",
       "sitemap",
-      "code coverage report for views sitemap summary sorter background image url sort arrow sprite png all files 100 statements 251 branches 241 functions lines 228 press the next uncovered block previous filter file tsx 144 128 132 map data 107"
+      "code coverage report for views sitemap summary sorter background image url sort arrow sprite png all files 100 statements 258 branches 243 functions lines 235 press the next uncovered block previous filter file tsx 151 130 139 map data 107"
     ],
     "c": "docs"
   },
@@ -26453,7 +26025,7 @@
       "core",
       "tokens",
       "media",
-      "core tokens media credits members source host license licenseurl media_credit_labels media_credit_separator media_credit_sources credittextfor creditlicenseurlfor module scope mediaprovenancefields explicit credit vocabulary for third"
+      "core tokens media credits members source host license licenseurl media_credit_labels media_credit_separator media_credit_sources credittextfor creditlicenseurlfor creditcreatorfor module scope mediaprovenancefields explicit credit"
     ],
     "c": "docs"
   },
@@ -29986,7 +29558,7 @@
       "api",
       "core",
       "utils",
-      "core utils string members striphtml meta_description_max heading_excerpt_words excerptheading tometadescription escapehtml sanitizeattrstring cyrillic_slug slugify splitdrawsentences mediaslugseq small pure transforms html stripping for"
+      "core utils string members striphtml meta_description_max heading_excerpt_words excerptheading tometadescription seo_title_max fitseotext fitseomedialabel seo_title_project_max medialabelwithoutproject mediatitlefor escapehtml"
     ],
     "c": "docs"
   },
@@ -30229,7 +29801,7 @@
       "api",
       "experiments",
       "docs",
-      "experiments docs tsx members viewdocs docspath node filepayload fileloading module scope navopen _docsready _loadermsg rootsasnodes generatedat isdiropen treetabindex treefocusitem isprotectedview navigatedocs picknode picktreenode"
+      "experiments docs tsx members docstitlefor docsdescriptionfor viewdocs docspath node filepayload fileloading module scope navopen _docsready _loadermsg rootsasnodes generatedat isdiropen treetabindex treefocusitem isprotectedview"
     ],
     "c": "docs"
   },
@@ -32532,7 +32104,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build locale pages mjs members star_data_base sp_param_wires sp_engine_defaults starcatalogmanifest llmpathsfor module scope enc dec todescription personentity person_ref org_ref breadcrumbentity videoentity writecompressed"
+      "shared scripts build locale pages mjs members star_data_base sp_param_wires sp_engine_defaults starcatalogmanifest llmpathsfor module scope enc dec todescription seo_title_max fitseomedialabel seo_title_project_max medialabelwithoutproject"
     ],
     "c": "docs"
   },
@@ -32772,7 +32344,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build route media mjs members llm_tree_root locale_prefix_re cyrillic_slug slugify capslug mediaitemsof mediarowsof llmtreepaths llmsiblingpaths helpers the time generators source src surface boot surfaces what user sees"
+      "shared scripts build route media mjs members llm_tree_root locale_prefix_re cyrillic_slug slugify capslug mediaitemsof mediaslugseq mediarowsof llmtreepaths llmsiblingpaths helpers the time generators source src surface boot surfaces what"
     ],
     "c": "docs"
   },
@@ -35918,7 +35490,7 @@
       "website",
       "components",
       "media",
-      "website components media modal trigger members _trigger _pagetitle setmediamodaltrigger restoremediamodaltrigger setmediapagetitle restoremediapagetitle focus registry for figure expanded source src surface boot surfaces what the user sees"
+      "website components media modal trigger members _trigger _pagetitle setmediamodaltrigger restoremediamodaltrigger writemediatitle setmediapagetitle restoremediapagetitle focus registry for figure expanded source src surface boot surfaces"
     ],
     "c": "docs"
   },
@@ -36726,54 +36298,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/docs/api/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/docs/api/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/nav-glyph/luiskr_nav_glyph.md",
-    "t": "Luiskr_nav_glyph",
-    "d": "Documentation — Luiskr_nav_glyph",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_nav_glyph",
-      "api",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "website public wasm nav glyph luiskr_nav_glyph source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/docs/api/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/ring-fill/luiskr_ring_fill.md",
-    "t": "Luiskr_ring_fill",
-    "d": "Documentation — Luiskr_ring_fill",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_ring_fill",
-      "api",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "website public wasm ring fill luiskr_ring_fill source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/docs/api/website/public/wasm/ring-sheen",
     "t": "Ring Sheen",
     "d": "",
@@ -37123,7 +36647,7 @@
       "website",
       "views",
       "project",
-      "website views project data members updaterobotsmeta firstparagraph resolveprojectslug initproject loaddata onrouteparamchange plumbing for view slug resolution from the source src surface boot surfaces what user sees first each bundle"
+      "website views project data members writeprojecttitle updaterobotsmeta firstparagraph resolveprojectslug initproject loaddata onrouteparamchange plumbing for view slug resolution from the source src surface boot surfaces what user sees"
     ],
     "c": "docs"
   },
@@ -37249,7 +36773,7 @@
       "website",
       "views",
       "sitemap",
-      "website views sitemap tsx members module scope viewsitemap _page _projects _projectsloaded _sharemanifests _sharesloaded _playpages _lastlocale _opengroups _spinkey _wallw _packedcache _ro _openbeforeprint view the localized page full"
+      "website views sitemap tsx members module scope viewsitemap _page _projects _projectsloaded _sharemanifests _sharesloaded _playpages _lastlocale _opengroups _spinkey _wallw _packedcache _ro _roraf _openbeforeprint view the localized page"
     ],
     "c": "docs"
   },
@@ -41357,7 +40881,7 @@
       "core",
       "tokens",
       "media",
-      "core tokens media credits members source host license licenseurl media_credit_labels media_credit_separator media_credit_sources credittextfor creditlicenseurlfor module scope mediaprovenancefields explicit credit vocabulary for third"
+      "core tokens media credits members source host license licenseurl media_credit_labels media_credit_separator media_credit_sources credittextfor creditlicenseurlfor creditcreatorfor module scope mediaprovenancefields explicit credit"
     ],
     "c": "docs"
   },
@@ -44890,7 +44414,7 @@
       "jsdocs",
       "core",
       "utils",
-      "core utils string members striphtml meta_description_max heading_excerpt_words excerptheading tometadescription escapehtml sanitizeattrstring cyrillic_slug slugify splitdrawsentences mediaslugseq small pure transforms html stripping for"
+      "core utils string members striphtml meta_description_max heading_excerpt_words excerptheading tometadescription seo_title_max fitseotext fitseomedialabel seo_title_project_max medialabelwithoutproject mediatitlefor escapehtml"
     ],
     "c": "docs"
   },
@@ -45133,7 +44657,7 @@
       "jsdocs",
       "experiments",
       "docs",
-      "experiments docs tsx members viewdocs docspath node filepayload fileloading module scope navopen _docsready _loadermsg rootsasnodes generatedat isdiropen treetabindex treefocusitem isprotectedview navigatedocs picknode picktreenode"
+      "experiments docs tsx members docstitlefor docsdescriptionfor viewdocs docspath node filepayload fileloading module scope navopen _docsready _loadermsg rootsasnodes generatedat isdiropen treetabindex treefocusitem isprotectedview"
     ],
     "c": "docs"
   },
@@ -47440,7 +46964,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build locale pages mjs members star_data_base sp_param_wires sp_engine_defaults starcatalogmanifest llmpathsfor module scope enc dec todescription personentity person_ref org_ref breadcrumbentity videoentity writecompressed"
+      "shared scripts build locale pages mjs members star_data_base sp_param_wires sp_engine_defaults starcatalogmanifest llmpathsfor module scope enc dec todescription seo_title_max fitseomedialabel seo_title_project_max medialabelwithoutproject"
     ],
     "c": "docs"
   },
@@ -47680,7 +47204,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build route media mjs members llm_tree_root locale_prefix_re cyrillic_slug slugify capslug mediaitemsof mediarowsof llmtreepaths llmsiblingpaths helpers the time generators source src surface boot surfaces what user sees"
+      "shared scripts build route media mjs members llm_tree_root locale_prefix_re cyrillic_slug slugify capslug mediaitemsof mediaslugseq mediarowsof llmtreepaths llmsiblingpaths helpers the time generators source src surface boot surfaces what"
     ],
     "c": "docs"
   },
@@ -50834,7 +50358,7 @@
       "website",
       "components",
       "media",
-      "website components media modal trigger members _trigger _pagetitle setmediamodaltrigger restoremediamodaltrigger setmediapagetitle restoremediapagetitle focus registry for figure expanded source src surface boot surfaces what the user sees"
+      "website components media modal trigger members _trigger _pagetitle setmediamodaltrigger restoremediamodaltrigger writemediatitle setmediapagetitle restoremediapagetitle focus registry for figure expanded source src surface boot surfaces"
     ],
     "c": "docs"
   },
@@ -51642,54 +51166,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/docs/jsdocs/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/docs/jsdocs/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/nav-glyph/luiskr_nav_glyph.md",
-    "t": "Luiskr_nav_glyph",
-    "d": "Documentation — Luiskr_nav_glyph",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_nav_glyph",
-      "jsdocs",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "website public wasm nav glyph luiskr_nav_glyph source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/docs/jsdocs/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/ring-fill/luiskr_ring_fill.md",
-    "t": "Luiskr_ring_fill",
-    "d": "Documentation — Luiskr_ring_fill",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_ring_fill",
-      "jsdocs",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "website public wasm ring fill luiskr_ring_fill source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/docs/jsdocs/website/public/wasm/ring-sheen",
     "t": "Ring Sheen",
     "d": "",
@@ -52039,7 +51515,7 @@
       "website",
       "views",
       "project",
-      "website views project data members updaterobotsmeta firstparagraph resolveprojectslug initproject loaddata onrouteparamchange plumbing for view slug resolution from the source src surface boot surfaces what user sees first each bundle"
+      "website views project data members writeprojecttitle updaterobotsmeta firstparagraph resolveprojectslug initproject loaddata onrouteparamchange plumbing for view slug resolution from the source src surface boot surfaces what user sees"
     ],
     "c": "docs"
   },
@@ -52165,7 +51641,7 @@
       "website",
       "views",
       "sitemap",
-      "website views sitemap tsx members module scope viewsitemap _page _projects _projectsloaded _sharemanifests _sharesloaded _playpages _lastlocale _opengroups _spinkey _wallw _packedcache _ro _openbeforeprint view the localized page full"
+      "website views sitemap tsx members module scope viewsitemap _page _projects _projectsloaded _sharemanifests _sharesloaded _playpages _lastlocale _opengroups _spinkey _wallw _packedcache _ro _roraf _openbeforeprint view the localized page"
     ],
     "c": "docs"
   },
@@ -70448,6 +69924,24 @@
     "c": "docs"
   },
   {
+    "p": "/docs/docs/typedoc/core/tokens/media/credits/functions/creditCreatorFor.md",
+    "t": "CreditCreatorFor",
+    "d": "Documentation — CreditCreatorFor",
+    "k": [
+      "docs",
+      "docs",
+      "creditcreatorfor",
+      "typedoc",
+      "core",
+      "tokens",
+      "media",
+      "credits",
+      "functions",
+      "parameters credit returns luiskr com readme core tokens media credits creditcreatorfor function record string unknown defined 114 resolves the structured creator for credited third party asset originating agency collection organization"
+    ],
+    "c": "docs"
+  },
+  {
     "p": "/docs/docs/typedoc/core/tokens/media/credits/functions/creditLicenseUrlFor.md",
     "t": "CreditLicenseUrlFor",
     "d": "Documentation — CreditLicenseUrlFor",
@@ -70497,7 +69991,7 @@
       "media",
       "credits",
       "functions",
-      "parameters fields returns luiskr com readme core tokens media credits mediaprovenancefields function record string unknown defined 132 assembles the schema org provenance properties every entity imageobject videoobject carries license"
+      "parameters fields returns luiskr com readme core tokens media credits mediaprovenancefields function record string unknown defined 148 assembles the schema org provenance properties every entity imageobject videoobject carries license"
     ],
     "c": "docs"
   },
@@ -70540,7 +70034,7 @@
       "media",
       "credits",
       "interfaces",
-      "properties licenseurl copyrightnotice credittext luiskr com readme core tokens media credits mediaprovenancefields defined 107 inputs for the shared provenance field bag optional string 113 absolute licence url locale legal page site owned"
+      "properties licenseurl copyrightnotice credittext creator luiskr com readme core tokens media credits mediaprovenancefields defined 120 inputs for the shared provenance field bag optional string 126 absolute licence url locale legal page"
     ],
     "c": "docs"
   },
@@ -76062,7 +75556,7 @@
       "strings",
       "docs",
       "variables",
-      "luiskr com readme core tokens strings docs _loader _pct const docs_loader_pct readonly manifest file ready 100 defined staged boot loader progress marks the inlined build time real fetch percentages don exist discrete stage numbers keep"
+      "luiskr com readme core tokens strings docs _loader _pct const docs_loader_pct readonly manifest file ready 100 defined 104 staged boot loader progress marks the inlined build time real fetch percentages don exist discrete stage numbers"
     ],
     "c": "docs"
   },
@@ -76098,7 +75592,7 @@
       "strings",
       "docs",
       "variables",
-      "luiskr com readme core tokens strings docs _units const docs_units readonly gl_strip_time_scale 0625 folder_hash_mod 9973 index_chunk 400 index_idle_timeout 250 index_fallback_delay tree_sheet_cap_closed tree_sheet_cap_open defined 104"
+      "luiskr com readme core tokens strings docs _units const docs_units readonly gl_strip_time_scale 0625 folder_hash_mod 9973 index_chunk 400 index_idle_timeout 250 index_fallback_delay tree_sheet_cap_closed tree_sheet_cap_open defined 111"
     ],
     "c": "docs"
   },
@@ -88148,7 +87642,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters items returns luiskr com readme core utils schema generatebreadcrumbschema function record string unknown null defined 440 breadcrumblist entity from ordered crumb trail positions are based per the spec for empty absent callers"
+      "parameters items returns luiskr com readme core utils schema generatebreadcrumbschema function record string unknown null defined 447 breadcrumblist entity from ordered crumb trail positions are based per the spec for empty absent callers"
     ],
     "c": "docs"
   },
@@ -88165,7 +87659,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters items baseurl returns luiskr com readme core utils schema generatecarouselitemlistschema function record string unknown null defined 238 generates itemlist matching google carousel rich results guidelines position based per the"
+      "parameters items baseurl returns luiskr com readme core utils schema generatecarouselitemlistschema function record string unknown null defined 240 generates itemlist matching google carousel rich results guidelines position based per the"
     ],
     "c": "docs"
   },
@@ -88182,7 +87676,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters docspath node returns luiskr com readme core utils schema generatedocsschema function record string unknown defined 1073 generates the docs portal json graph for resolved path breadcrumblist mirroring page crumb trail plus one"
+      "parameters docspath node description returns luiskr com readme core utils schema generatedocsschema function record string unknown defined 1079 generates the docs portal json graph for resolved path breadcrumblist mirroring page crumb"
     ],
     "c": "docs"
   },
@@ -88199,7 +87693,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generateearthplaygroundschema function record string unknown defined 553 earth playground json graph the route base plus webapplication entity whose featurelist enumerates"
+      "parameters options returns luiskr com readme core utils schema generateearthplaygroundschema function record string unknown defined 560 earth playground json graph the route base plus webapplication entity whose featurelist enumerates"
     ],
     "c": "docs"
   },
@@ -88216,7 +87710,7 @@
       "utils",
       "schema",
       "functions",
-      "returns luiskr com readme core utils schema generatepersonschema function record string unknown defined 169 person entity the site sole author every page graph carries google consolidates publisher creator uploader references all onto one"
+      "returns luiskr com readme core utils schema generatepersonschema function record string unknown defined 171 person entity the site sole author every page graph carries google consolidates publisher creator uploader references all onto one"
     ],
     "c": "docs"
   },
@@ -88233,7 +87727,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project slug locale omitcovervideo returns luiskr com readme core utils schema generateprojectarticleschema function record string unknown defined 367 generates newsarticle and cover videoobject graph for detail page the image"
+      "parameters project slug locale omitcovervideo returns luiskr com readme core utils schema generateprojectarticleschema function record string unknown defined 374 generates newsarticle and cover videoobject graph for detail page the image"
     ],
     "c": "docs"
   },
@@ -88250,7 +87744,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project slug locale mediaslug returns luiskr com readme core utils schema generateprojectschema function record string unknown defined 902 complete page json graph the route base org website webpage breadcrumb plus article media"
+      "parameters project slug locale mediaslug returns luiskr com readme core utils schema generateprojectschema function record string unknown defined 914 complete page json graph the route base org website webpage breadcrumb plus article and"
     ],
     "c": "docs"
   },
@@ -88267,7 +87761,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generaterouteschema function record string unknown defined 468 base per route json graph organization website localized inlanguage webpage optional breadcrumblist emitted every"
+      "parameters options returns luiskr com readme core utils schema generaterouteschema function record string unknown defined 475 base per route json graph organization website localized inlanguage webpage optional breadcrumblist emitted every"
     ],
     "c": "docs"
   },
@@ -88284,7 +87778,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generatestarbodyschema function record string unknown defined 753 star field body json graph the route base with home crumb plus article whose about thing carries dossier"
+      "parameters options returns luiskr com readme core utils schema generatestarbodyschema function record string unknown defined 763 star field body json graph the route base with home crumb plus article whose about thing carries dossier"
     ],
     "c": "docs"
   },
@@ -88301,7 +87795,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generatestarindexschema function record string unknown defined 652 star field index json graph the route base plus itemlist that enumerates every authored body deep link and"
+      "parameters options returns luiskr com readme core utils schema generatestarindexschema function record string unknown defined 659 star field index json graph the route base plus itemlist that enumerates every authored body deep link and"
     ],
     "c": "docs"
   },
@@ -88318,7 +87812,7 @@
       "utils",
       "schema",
       "functions",
-      "returns luiskr com readme core utils schema generatewebsiteschema function record string unknown defined 189 generates website person and organization for the homepage json entities"
+      "returns luiskr com readme core utils schema generatewebsiteschema function record string unknown defined 191 generates website person and organization for the homepage json entities"
     ],
     "c": "docs"
   },
@@ -88335,7 +87829,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters lang returns luiskr com readme core utils schema licenseurlfor function string defined 118 absolute license page url for locale imageobject acquirelicensepage targets and the sitemap image all resolve own legal google images can"
+      "parameters lang returns luiskr com readme core utils schema licenseurlfor function string defined 119 absolute license page url for locale imageobject acquirelicensepage targets and the sitemap image all resolve own legal google images can"
     ],
     "c": "docs"
   },
@@ -88352,7 +87846,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project mediaslug returns luiskr com readme core utils schema resolveprojectmedia function media projectmedianode urls mediaurls null defined 864 resolves deep link slug its sections descriptor plus the resolved cdn same"
+      "parameters project mediaslug returns luiskr com readme core utils schema resolveprojectmedia function media projectmedianode urls mediaurls null defined 875 resolves deep link slug its sections descriptor plus the resolved cdn same"
     ],
     "c": "docs"
   },
@@ -88369,7 +87863,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters noindex returns luiskr com readme core utils schema setrobotsmeta function void defined 1184 single authority for the document meta name robots sets nofollow when true and index rich directive follow max image preview large"
+      "parameters noindex returns luiskr com readme core utils schema setrobotsmeta function void defined 1193 single authority for the document meta name robots sets nofollow when true and index rich directive follow max image preview large"
     ],
     "c": "docs"
   },
@@ -88386,7 +87880,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters graph returns luiskr com readme core utils schema updatejsonld function void defined 1136 dynamically updates the json script document head maintains exactly one type application node array payload wrapped container single can"
+      "parameters graph returns luiskr com readme core utils schema updatejsonld function void defined 1145 dynamically updates the json script document head maintains exactly one type application node array payload wrapped container single can"
     ],
     "c": "docs"
   },
@@ -88680,7 +88174,7 @@
       "core",
       "utils",
       "string",
-      "functions luiskr com readme core utils string striphtml excerptheading tometadescription escapehtml sanitizeattrstring slugify splitdrawsentences mediaslugseq"
+      "variables functions luiskr com readme core utils string seo _title _max seo_title_max striphtml excerptheading tometadescription fitseotext fitseomedialabel mediatitlefor escapehtml sanitizeattrstring slugify splitdrawsentences"
     ],
     "c": "docs"
   },
@@ -88704,7 +88198,7 @@
       "utils",
       "string",
       "functions",
-      "parameters str returns luiskr com readme core utils string escapehtml function defined 114 escapes html significant characters for safe insertion into innerhtml double quoted attributes must replaced first the entities emitted later"
+      "parameters str returns luiskr com readme core utils string escapehtml function defined 224 escapes html significant characters for safe insertion into innerhtml double quoted attributes must replaced first the entities emitted later"
     ],
     "c": "docs"
   },
@@ -88726,6 +88220,40 @@
     "c": "docs"
   },
   {
+    "p": "/docs/docs/typedoc/core/utils/string/functions/fitSeoMediaLabel.md",
+    "t": "FitSeoMediaLabel",
+    "d": "Documentation — FitSeoMediaLabel",
+    "k": [
+      "docs",
+      "docs",
+      "fitseomedialabel",
+      "typedoc",
+      "core",
+      "utils",
+      "string",
+      "functions",
+      "parameters text max returns luiskr com readme core utils string fitseomedialabel function defined 139 middle ellipsizes over budget media label preserving both its subject establishing head and distinguishing tail long documentary captions"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/core/utils/string/functions/fitSeoText.md",
+    "t": "FitSeoText",
+    "d": "Documentation — FitSeoText",
+    "k": [
+      "docs",
+      "docs",
+      "fitseotext",
+      "typedoc",
+      "core",
+      "utils",
+      "string",
+      "functions",
+      "parameters text max returns luiskr com readme core utils string fitseotext function defined 117 cuts plain word boundary inside adding ellipsis only when characters were dropped fit number character budget longer than"
+    ],
+    "c": "docs"
+  },
+  {
     "p": "/docs/docs/typedoc/core/utils/string/functions/mediaSlugSeq.md",
     "t": "MediaSlugSeq",
     "d": "Documentation — MediaSlugSeq",
@@ -88738,7 +88266,24 @@
       "utils",
       "string",
       "functions",
-      "parameters seen label returns luiskr com readme core utils string mediaslugseq function defined 266 assigns the canonical deep link slug for one media item within project traversal distinct captions can collapse same rum 2020 full page"
+      "parameters seen label returns luiskr com readme core utils string mediaslugseq function defined 376 assigns the canonical deep link slug for one media item within project traversal distinct captions can collapse same rum 2020 full page"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/core/utils/string/functions/mediaTitleFor.md",
+    "t": "MediaTitleFor",
+    "d": "Documentation — MediaTitleFor",
+    "k": [
+      "docs",
+      "docs",
+      "mediatitlefor",
+      "typedoc",
+      "core",
+      "utils",
+      "string",
+      "functions",
+      "parameters projectname label brand returns luiskr com readme core utils string mediatitlefor function defined 197 builds media watch page title inside the serp budget asset first project second last luxury afford only when complete fits"
     ],
     "c": "docs"
   },
@@ -88755,7 +88300,7 @@
       "utils",
       "string",
       "functions",
-      "parameters attrstr returns luiskr com readme core utils string sanitizeattrstring function defined 136 strips the executable surface from raw html attribute tokenizers that emit authored markup draw text char spans pass through verbatim"
+      "parameters attrstr returns luiskr com readme core utils string sanitizeattrstring function defined 246 strips the executable surface from raw html attribute tokenizers that emit authored markup draw text char spans pass through verbatim"
     ],
     "c": "docs"
   },
@@ -88772,7 +88317,7 @@
       "utils",
       "string",
       "functions",
-      "parameters text returns luiskr com readme core utils string slugify function defined 209 converts into clean url safe and dom slug pipeline nfd fold diacritics ascii lowercase transliterate cyrillic trim collapse every non alphanumeric run"
+      "parameters text returns luiskr com readme core utils string slugify function defined 319 converts into clean url safe and dom slug pipeline nfd fold diacritics ascii lowercase transliterate cyrillic trim collapse every non alphanumeric run"
     ],
     "c": "docs"
   },
@@ -88789,7 +88334,7 @@
       "utils",
       "string",
       "functions",
-      "parameters text returns luiskr com readme core utils string splitdrawsentences function defined 232 splits paragraph into sentence runs for staged draw reveals boundary terminal punctuation followed whitespace mid word dots without"
+      "parameters text returns luiskr com readme core utils string splitdrawsentences function defined 342 splits paragraph into sentence runs for staged draw reveals boundary terminal punctuation followed whitespace mid word dots without"
     ],
     "c": "docs"
   },
@@ -88824,6 +88369,30 @@
       "string",
       "functions",
       "parameters str max returns luiskr com readme core utils string tometadescription function defined compacts markup bearing cms text into meta description collapses space line break not word boundary remaining tags strip via the iterated"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/core/utils/string/variables",
+    "t": "Variables",
+    "d": "",
+    "k": ["docs", "variables", "/docs/docs/typedoc/core/utils/string/variables"],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/core/utils/string/variables/SEO_TITLE_MAX.md",
+    "t": "SEO_TITLE_MAX",
+    "d": "Documentation — SEO_TITLE_MAX",
+    "k": [
+      "docs",
+      "docs",
+      "seo_title_max",
+      "typedoc",
+      "core",
+      "utils",
+      "string",
+      "variables",
+      "luiskr com readme core utils string seo _title _max const seo_title_max defined 108 serp title budget longer titles truncate google and trigger search console length warnings"
     ],
     "c": "docs"
   },
@@ -102861,7 +102430,7 @@
       "mentions-deck",
       "render",
       "functions",
-      "parameters host returns luiskr com readme website components carousel mentions deck render rendermentionsdeck function element defined tsx 148 jsx template for the component shadow dom section title absolutely positioned strip cards then"
+      "parameters host returns luiskr com readme website components carousel mentions deck render rendermentionsdeck function element defined tsx 149 jsx template for the component shadow dom section title absolutely positioned strip cards then"
     ],
     "c": "docs"
   },
@@ -105229,7 +104798,7 @@
       "CardStack",
       "render",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack render rendercardstack function element defined tsx 427 jsx template for the component shadow dom classes shared src globals namespaces type aliases"
+      "parameters host returns luiskr com readme website components home cardstack render rendercardstack function element defined tsx 428 jsx template for the component shadow dom classes shared src globals namespaces type aliases"
     ],
     "c": "docs"
   },
@@ -109450,7 +109019,7 @@
       "anim-demo",
       "stages",
       "functions",
-      "parameters returns luiskr com readme website components media anim demo stages stagecontent function node null defined tsx 101 the staged dom for one animation_ids entry element matching driver mounts its animation onto unknown ids get"
+      "parameters returns luiskr com readme website components media anim demo stages stagecontent function node null defined tsx 103 the staged dom for one animation_ids entry element matching driver mounts its animation onto unknown ids get"
     ],
     "c": "docs"
   },
@@ -111806,7 +111375,7 @@
       "media",
       "modal-trigger",
       "functions",
-      "parameters label returns luiskr com readme website components media modal trigger setmediapagetitle function void defined appends the document title while its deep link url address bar portfolio names own asset watch page live mirrors"
+      "parameters label watchtitle projecttitle returns luiskr com readme website components media modal trigger setmediapagetitle function void defined appends the document title while its deep link url address bar portfolio names own asset"
     ],
     "c": "docs"
   },
@@ -119477,892 +119046,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/docs/typedoc/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph",
-    "t": "Luiskr_nav_glyph",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_nav_glyph",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/README.md",
-    "t": "Luiskr_nav_glyph",
-    "d": "Documentation — Luiskr_nav_glyph",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "classes interfaces type aliases functions luiskr com readme website public wasm nav glyph _nav _glyph glyphfx initoutput initinput syncinitinput initsync default"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes",
-    "t": "Classes",
-    "d": "",
-    "k": [
-      "docs",
-      "classes",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes/GlyphFx.md",
-    "t": "GlyphFx",
-    "d": "Documentation — GlyphFx",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "classes",
-      "constructors constructor parameters kind seed returns methods free dispose alive data _len _ptr energy set _active step luiskr com readme website public wasm nav glyph _nav _glyph glyphfx defined one particle system construct once per icon"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions",
-    "t": "Functions",
-    "d": "",
-    "k": [
-      "docs",
-      "functions",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/default.md",
-    "t": "Default",
-    "d": "Documentation — Default",
-    "k": [
-      "docs",
-      "docs",
-      "default",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "functions",
-      "parameters module _or _path returns luiskr com readme website public wasm nav glyph _nav _glyph default function module_or_path promise initoutput defined requestinfo url makes request and for everything else calls webassembly instantiate"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/initSync.md",
-    "t": "InitSync",
-    "d": "Documentation — InitSync",
-    "k": [
-      "docs",
-      "docs",
-      "initsync",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "functions",
-      "parameters module returns luiskr com readme website public wasm nav glyph _nav _glyph initsync function initoutput defined instantiates the given which can either bytes precompiled webassembly syncinitinput type aliases passing directly"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces",
-    "t": "Interfaces",
-    "d": "",
-    "k": [
-      "docs",
-      "interfaces",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces/InitOutput.md",
-    "t": "InitOutput",
-    "d": "Documentation — InitOutput",
-    "k": [
-      "docs",
-      "docs",
-      "initoutput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "interfaces",
-      "properties memory _wbg _glyphfx _free parameters returns glyphfx _alive _data _len _ptr _energy _new _set _active _step luiskr com readme website public wasm nav glyph _nav _glyph initoutput defined readonly __wbg_glyphfx_free void number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases",
-    "t": "Type Aliases",
-    "d": "",
-    "k": [
-      "docs",
-      "type-aliases",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/InitInput.md",
-    "t": "InitInput",
-    "d": "Documentation — InitInput",
-    "k": [
-      "docs",
-      "docs",
-      "initinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "type-aliases",
-      "luiskr com readme website public wasm nav glyph _nav _glyph initinput type requestinfo url response buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/SyncInitInput.md",
-    "t": "SyncInitInput",
-    "d": "Documentation — SyncInitInput",
-    "k": [
-      "docs",
-      "docs",
-      "syncinitinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "type-aliases",
-      "luiskr com readme website public wasm nav glyph _nav _glyph syncinitinput type buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm",
-    "t": "Luiskr_nav_glyph_bg.wasm",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_nav_glyph_bg.wasm",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/README.md",
-    "t": "Luiskr_nav_glyph_bg.wasm",
-    "d": "Documentation — Luiskr_nav_glyph_bg.wasm",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables luiskr com readme website public wasm nav glyph _nav _glyph _bg memory _wbg _glyphfx _free wbg_glyphfx_free glyphfx _alive glyphfx_alive _data _len glyphfx_data_len _ptr glyphfx_data_ptr _energy glyphfx_energy _new glyphfx_new"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables",
-    "t": "Variables",
-    "d": "",
-    "k": [
-      "docs",
-      "variables",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_alive.md",
-    "t": "Glyphfx_alive",
-    "d": "Documentation — Glyphfx_alive",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_alive",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _alive const glyphfx_alive number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_len.md",
-    "t": "Glyphfx_data_len",
-    "d": "Documentation — Glyphfx_data_len",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_data_len",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _data _len const glyphfx_data_len number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_ptr.md",
-    "t": "Glyphfx_data_ptr",
-    "d": "Documentation — Glyphfx_data_ptr",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_data_ptr",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _data _ptr const glyphfx_data_ptr number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_energy.md",
-    "t": "Glyphfx_energy",
-    "d": "Documentation — Glyphfx_energy",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_energy",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _energy const glyphfx_energy number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_new.md",
-    "t": "Glyphfx_new",
-    "d": "Documentation — Glyphfx_new",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_new",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _new const glyphfx_new number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_set_active.md",
-    "t": "Glyphfx_set_active",
-    "d": "Documentation — Glyphfx_set_active",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_set_active",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _set _active const glyphfx_set_active void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_step.md",
-    "t": "Glyphfx_step",
-    "d": "Documentation — Glyphfx_step",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_step",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _step const glyphfx_step void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/memory.md",
-    "t": "Memory",
-    "d": "Documentation — Memory",
-    "k": [
-      "docs",
-      "docs",
-      "memory",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "luiskr com readme website public wasm nav glyph _nav _glyph _bg memory const webassembly defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/wbg_glyphfx_free.md",
-    "t": "Wbg_glyphfx_free",
-    "d": "Documentation — Wbg_glyphfx_free",
-    "k": [
-      "docs",
-      "docs",
-      "wbg_glyphfx_free",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg _wbg _glyphfx _free const __wbg_glyphfx_free void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/docs/typedoc/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill",
-    "t": "Luiskr_ring_fill",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_ring_fill",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/README.md",
-    "t": "Luiskr_ring_fill",
-    "d": "Documentation — Luiskr_ring_fill",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "classes interfaces type aliases functions luiskr com readme website public wasm ring fill _ring _fill ringfill initoutput initinput syncinitinput initsync default"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes",
-    "t": "Classes",
-    "d": "",
-    "k": [
-      "docs",
-      "classes",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes/RingFill.md",
-    "t": "RingFill",
-    "d": "Documentation — RingFill",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "classes",
-      "constructors constructor returns methods free dispose frame parameters init canvas device resize set _colors hair _size _tiles values luiskr com readme website public wasm ring fill _ring _fill ringfill defined surface one per results list"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions",
-    "t": "Functions",
-    "d": "",
-    "k": [
-      "docs",
-      "functions",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/default.md",
-    "t": "Default",
-    "d": "Documentation — Default",
-    "k": [
-      "docs",
-      "docs",
-      "default",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "functions",
-      "parameters module _or _path returns luiskr com readme website public wasm ring fill _ring _fill default function module_or_path promise initoutput defined requestinfo url makes request and for everything else calls webassembly instantiate"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/initSync.md",
-    "t": "InitSync",
-    "d": "Documentation — InitSync",
-    "k": [
-      "docs",
-      "docs",
-      "initsync",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "functions",
-      "parameters module returns luiskr com readme website public wasm ring fill _ring _fill initsync function initoutput defined instantiates the given which can either bytes precompiled webassembly syncinitinput type aliases passing directly"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces",
-    "t": "Interfaces",
-    "d": "",
-    "k": [
-      "docs",
-      "interfaces",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces/InitOutput.md",
-    "t": "InitOutput",
-    "d": "Documentation — InitOutput",
-    "k": [
-      "docs",
-      "docs",
-      "initoutput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "interfaces",
-      "properties memory _wbg _ringfill _free parameters returns ringfill _frame _init _new _resize _set _colors _size _tiles _wbindgen _export _export2 _export3 _add _to _stack _pointer luiskr com readme website public wasm ring fill _ring _fill"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases",
-    "t": "Type Aliases",
-    "d": "",
-    "k": [
-      "docs",
-      "type-aliases",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/InitInput.md",
-    "t": "InitInput",
-    "d": "Documentation — InitInput",
-    "k": [
-      "docs",
-      "docs",
-      "initinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "type-aliases",
-      "luiskr com readme website public wasm ring fill _ring _fill initinput type requestinfo url response buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/SyncInitInput.md",
-    "t": "SyncInitInput",
-    "d": "Documentation — SyncInitInput",
-    "k": [
-      "docs",
-      "docs",
-      "syncinitinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "type-aliases",
-      "luiskr com readme website public wasm ring fill _ring _fill syncinitinput type buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm",
-    "t": "Luiskr_ring_fill_bg.wasm",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_ring_fill_bg.wasm",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/README.md",
-    "t": "Luiskr_ring_fill_bg.wasm",
-    "d": "Documentation — Luiskr_ring_fill_bg.wasm",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables luiskr com readme website public wasm ring fill _ring _fill _bg memory _wbg _ringfill _free wbg_ringfill_free ringfill _frame ringfill_frame _init ringfill_init _new ringfill_new _resize ringfill_resize _set _colors"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables",
-    "t": "Variables",
-    "d": "",
-    "k": [
-      "docs",
-      "variables",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/memory.md",
-    "t": "Memory",
-    "d": "Documentation — Memory",
-    "k": [
-      "docs",
-      "docs",
-      "memory",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "luiskr com readme website public wasm ring fill _ring _fill _bg memory const webassembly defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_frame.md",
-    "t": "Ringfill_frame",
-    "d": "Documentation — Ringfill_frame",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_frame",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _frame const ringfill_frame number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_init.md",
-    "t": "Ringfill_init",
-    "d": "Documentation — Ringfill_init",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_init",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _init const ringfill_init void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_new.md",
-    "t": "Ringfill_new",
-    "d": "Documentation — Ringfill_new",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_new",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _new const ringfill_new number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_resize.md",
-    "t": "Ringfill_resize",
-    "d": "Documentation — Ringfill_resize",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_resize",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _resize const ringfill_resize void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_colors.md",
-    "t": "Ringfill_set_colors",
-    "d": "Documentation — Ringfill_set_colors",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_set_colors",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _set _colors const ringfill_set_colors void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_size.md",
-    "t": "Ringfill_set_size",
-    "d": "Documentation — Ringfill_set_size",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_set_size",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _set _size const ringfill_set_size void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_tiles.md",
-    "t": "Ringfill_set_tiles",
-    "d": "Documentation — Ringfill_set_tiles",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_set_tiles",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _set _tiles const ringfill_set_tiles number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbg_ringfill_free.md",
-    "t": "Wbg_ringfill_free",
-    "d": "Documentation — Wbg_ringfill_free",
-    "k": [
-      "docs",
-      "docs",
-      "wbg_ringfill_free",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbg _ringfill _free const __wbg_ringfill_free void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_add_to_stack_pointer.md",
-    "t": "Wbindgen_add_to_stack_pointer",
-    "d": "Documentation — Wbindgen_add_to_stack_pointer",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_add_to_stack_pointer",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _add _to _stack _pointer const __wbindgen_add_to_stack_pointer number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export.md",
-    "t": "Wbindgen_export",
-    "d": "Documentation — Wbindgen_export",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_export",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _export const __wbindgen_export number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export2.md",
-    "t": "Wbindgen_export2",
-    "d": "Documentation — Wbindgen_export2",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_export2",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _export2 const __wbindgen_export2 number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export3.md",
-    "t": "Wbindgen_export3",
-    "d": "Documentation — Wbindgen_export3",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_export3",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _export3 const __wbindgen_export3 void defined number"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/docs/typedoc/website/public/wasm/ring-sheen",
     "t": "Ring Sheen",
     "d": "",
@@ -124466,7 +123149,7 @@
       "project",
       "data",
       "functions",
-      "parameters view returns luiskr com readme website views project data onrouteparamchange function void defined 171 router hook navigations reload without remounting viewproject classes routedescriptor core types interfaces null"
+      "parameters view returns luiskr com readme website views project data onrouteparamchange function void defined 188 router hook navigations reload without remounting viewproject classes routedescriptor core types interfaces null"
     ],
     "c": "docs"
   },
@@ -124641,7 +123324,7 @@
       "project",
       "layout",
       "functions",
-      "parameters returns luiskr com readme website views project layout synctitlemarquee function void defined 266 title marquee fit duration sync measures one unit and repeats ceil viewportw unitw safety_repeat times per half each always spans"
+      "parameters returns luiskr com readme website views project layout synctitlemarquee function void defined 274 title marquee fit duration sync measures one unit and repeats ceil viewportw unitw safety_repeat times per half each always spans"
     ],
     "c": "docs"
   },
@@ -124891,7 +123574,7 @@
       "project",
       "types",
       "interfaces",
-      "properties src size isvideo label luiskr com readme website views project types covermedia defined the cover like projectmediaitem but always present when has hero media reserves box skeleton shows final aspect ratio before bytes arrive"
+      "indexable properties src size isvideo label luiskr com readme website views project types covermedia defined the cover like projectmediaitem but always present when has hero media reserves box skeleton shows final aspect ratio before bytes"
     ],
     "c": "docs"
   },
@@ -126127,25 +124810,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/reports/a11y-baseline.json",
-    "t": "A11y Baseline",
-    "d": "Quality Reports — A11y Baseline",
-    "k": [
-      "reports",
-      "reports",
-      "a11y-baseline",
-      "element_attribute_deprecated style_color_misuse element_tabbable_visible style_focus_visible element_tabbable_unobscured text_block_heading text_contrast_sufficient input_label_visible text_quoted_correctly aria_complementary_label_visible"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/a11y-checker.json",
-    "t": "A11y Checker",
-    "d": "Quality Reports — A11y Checker",
-    "k": ["reports", "reports", "a11y-checker"],
-    "c": "docs"
-  },
-  {
     "p": "/docs/reports/axe-report.json",
     "t": "Axe Report",
     "d": "Quality Reports — Axe Report",
@@ -126155,25 +124819,6 @@
       "axe-report",
       "generatedat engine totals violations criticalorserious incomplete passes surfaces surface impact description nodes"
     ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/chunk-budget.json",
-    "t": "Chunk Budget",
-    "d": "Quality Reports — Chunk Budget",
-    "k": [
-      "reports",
-      "reports",
-      "chunk-budget",
-      "budgets css preferred scanned violations exempted file size kind generatedat"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/clarity-insights.json",
-    "t": "Clarity Insights",
-    "d": "Quality Reports — Clarity Insights",
-    "k": ["reports", "reports", "clarity-insights", "skipped generatedat"],
     "c": "docs"
   },
   {
@@ -126204,56 +124849,6 @@
       "reports",
       "mythos-report",
       "timestamp engine filesscanned languages durationms totals raw pathfiltered rulefiltered excepted violations violationsbyseverity exceptedfindings rule title description severity category cwe confidence location file line snippet"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe-grid.txt",
-    "t": "Probe Grid",
-    "d": "Quality Reports — Probe Grid",
-    "k": [
-      "reports",
-      "reports",
-      "probe-grid",
-      "grids nodetype dir onkeydowntypes function fired viewpath docs sassdoc"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe2.txt",
-    "t": "Probe2",
-    "d": "Quality Reports — Probe2",
-    "k": ["reports", "reports", "probe2", "key undefined before cov after spy grid true"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe3.txt",
-    "t": "Probe3",
-    "d": "Quality Reports — Probe3",
-    "k": [
-      "reports",
-      "reports",
-      "probe3",
-      "users luisk projects luiskr com core tokens strings types base attrs aria values classes reader data docs elements html views ids chars state webgl vendor langs routes input dom queries svg net schema wasm css text primitives paths"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe4.txt",
-    "t": "Probe4",
-    "d": "Quality Reports — Probe4",
-    "k": ["reports", "reports", "probe4", "cov false before after grid true ids onkd object"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe5.txt",
-    "t": "Probe5",
-    "d": "Quality Reports — Probe5",
-    "k": [
-      "reports",
-      "reports",
-      "probe5",
-      "key users luisk projects luiskr com experiments docs render tsx before f35 s104 after"
     ],
     "c": "docs"
   },
@@ -132108,7 +130703,7 @@
       "public",
       "meta",
       "br",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132189,7 +130784,7 @@
       "public",
       "meta",
       "ca",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132263,7 +130858,7 @@
       "public",
       "meta",
       "cas",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com cas xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com cas xml"
     ],
     "c": "docs"
   },
@@ -132337,7 +130932,7 @@
       "public",
       "meta",
       "de",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132425,7 +131020,7 @@
       "public",
       "meta",
       "es",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132527,7 +131122,7 @@
       "public",
       "meta",
       "fr",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132601,7 +131196,7 @@
       "public",
       "meta",
       "ga",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132675,7 +131270,7 @@
       "public",
       "meta",
       "gl",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132749,7 +131344,7 @@
       "public",
       "meta",
       "gn",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132823,7 +131418,7 @@
       "public",
       "meta",
       "hrk",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com hrk xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com hrk xml"
     ],
     "c": "docs"
   },
@@ -132897,7 +131492,7 @@
       "public",
       "meta",
       "it",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -133013,7 +131608,7 @@
       "public",
       "meta",
       "nl",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -133101,7 +131696,7 @@
       "public",
       "meta",
       "riv",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com riv xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com riv xml"
     ],
     "c": "docs"
   },
@@ -133122,7 +131717,7 @@
       "robots",
       "public",
       "meta",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml news"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml news"
     ],
     "c": "docs"
   },
@@ -133189,7 +131784,7 @@
       "public",
       "meta",
       "ru",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -133766,7 +132361,7 @@
       "public",
       "meta",
       "tln",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com tln xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com tln xml"
     ],
     "c": "docs"
   },
@@ -134587,21 +133182,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/markdown/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "markdown",
-      "name type version license files main types sideeffects"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/media",
     "t": "Media",
     "d": "",
@@ -134732,170 +133312,6 @@
       "wasm",
       "menu-background",
       "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph.d.ts",
-    "t": "Luiskr_nav_glyph.d",
-    "d": "Website Module — Luiskr_nav_glyph.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph.d",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "tslint disable eslint one glyph particle system construct once per icon step frame live count stops the loop this and energy are float output buffer pool stride address inside wasm linear memory current activity creates idle emitter kind"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph.js",
-    "t": "Luiskr_nav_glyph",
-    "d": "Website Module — Luiskr_nav_glyph",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "self types luiskr_nav_glyph"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm",
-    "t": "Luiskr_nav_glyph_bg",
-    "d": "Website Module — Luiskr_nav_glyph_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph_bg",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "asm luiskr_nav_glyph_bg __wbg___wbindgen_throw_41e9ee4f547fc59a memory __wbg_glyphfx_free glyphfx_alive glyphfx_data_len glyphfx_data_ptr glyphfx_energy glyphfx_new glyphfx_set_active glyphfx_step __abort_handler __instance_terminated apa"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm.d.ts",
-    "t": "Luiskr_nav_glyph_bg.wasm.d",
-    "d": "Website Module — Luiskr_nav_glyph_bg.wasm.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph_bg.wasm.d",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "name type version license files main types sideeffects"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill.d.ts",
-    "t": "Luiskr_ring_fill.d",
-    "d": "Website Module — Luiskr_ring_fill.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill.d",
-      "public",
-      "wasm",
-      "ring-fill",
-      "tslint disable eslint public wasm surface one ring fill canvas per results list frame advance the clock repack draw all tiles param delta seconds returns false once stale lost init device pipeline initial bind group overlay positioned over"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill.js",
-    "t": "Luiskr_ring_fill",
-    "d": "Website Module — Luiskr_ring_fill",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill",
-      "public",
-      "wasm",
-      "ring-fill",
-      "self types luiskr_ring_fill"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm",
-    "t": "Luiskr_ring_fill_bg",
-    "d": "Website Module — Luiskr_ring_fill_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill_bg",
-      "public",
-      "wasm",
-      "ring-fill",
-      "asm luiskr_ring_fill_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm.d.ts",
-    "t": "Luiskr_ring_fill_bg.wasm.d",
-    "d": "Website Module — Luiskr_ring_fill_bg.wasm.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill_bg.wasm.d",
-      "public",
-      "wasm",
-      "ring-fill",
-      "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "ring-fill",
-      "name type version license files main types sideeffects"
     ],
     "c": "docs"
   },
@@ -135041,21 +133457,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/switch-slider/README.md",
-    "t": "Switch Slider",
-    "d": "Website Module — Switch Slider",
-    "k": [
-      "website",
-      "source",
-      "readme",
-      "public",
-      "wasm",
-      "switch-slider",
-      "switch slider preference toggle pill track knob lazy artifact mounts when renders the css webgl fallback text mountwebgpuwidget switch_slider canvas switchslider init gpu mini scaffold uniforms only per frame sdf sphere context pattern ecg"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/switch-slider/luiskr_switch_slider.d.ts",
     "t": "Luiskr_switch_slider.d",
     "d": "Website Module — Luiskr_switch_slider.d",
@@ -135112,21 +133513,6 @@
       "wasm",
       "switch-slider",
       "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/switch-slider/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "switch-slider",
-      "name type version license files main types sideeffects"
     ],
     "c": "docs"
   },
@@ -135553,7 +133939,7 @@
       "data",
       "views",
       "project",
-      "file project data description plumbing for view slug resolution from the route url robots meta toggling draft hidden projects and swr fetch that renders node sets document title publishes json article graph toggles noindex delegates shared"
+      "file project data description plumbing for view slug resolution from the route url robots meta toggling draft hidden projects and swr fetch that renders node sets document title publishes json article graph writes media watch page mirrors"
     ],
     "c": "docs"
   },

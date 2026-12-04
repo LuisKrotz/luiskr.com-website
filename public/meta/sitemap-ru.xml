@@ -4285,18 +4285,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/axioms</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/axioms/index.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/axioms/params.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/base.js.html</loc>
     <priority>0.7</priority>
   </url>
@@ -4350,10 +4338,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/classes/awards.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/classes/axioms.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -4509,23 +4493,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/aurora.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/axioms.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/card-stack.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/carousel.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/contain.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -4554,10 +4526,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/nav.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/parallax.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -4857,10 +4825,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/motion/parallax.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/motion/prefetch.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5018,10 +4982,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/starfield</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/starfield.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5377,42 +5337,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton-webgl.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/index.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/init.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/loop.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/measure.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/renderer.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/shaders.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/loaders/skeleton/theme.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/utils/canvas/webgl-mode.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5637,10 +5561,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/dom/virtualize.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/utils/gpu</loc>
     <priority>0.7</priority>
   </url>
@@ -5853,10 +5773,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/print/warm-bridge.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/utils/responsive-css.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5986,10 +5902,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-docs/favicon.png</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-docs/folder-svg.tsx.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6337,10 +6249,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-starfield/star-field/engine/bodies/procedural.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-starfield/star-field/engine/bodies/procedural/cluster.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6473,10 +6381,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-starfield/star-field/engine/ios.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-starfield/star-field/engine/materials.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6522,10 +6426,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-starfield/star-field/engine/spiral</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-starfield/star-field/engine/spiral.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6726,10 +6626,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-website/components/carousel/mentions-deck/render.tsx.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-website/components/carousel/mentions-deck/types.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6961,10 +6857,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-website/components/home/cardstack/types.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-website/components/home/index.html</loc>
     <priority>0.7</priority>
   </url>
@@ -7070,10 +6962,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-website/components/media/anim-demo/stages.tsx.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-website/components/media/anim-demo/types.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -7210,10 +7098,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-website/components/media/mosaic/render.tsx.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-website/components/media/mosaic/types.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -11537,22 +11421,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/nav-glyph</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/nav-glyph/luiskr_nav_glyph.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/ring-fill</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/ring-fill/luiskr_ring_fill.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/api/website/public/wasm/ring-sheen</loc>
     <priority>0.7</priority>
   </url>
@@ -15638,22 +15506,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/menu-background/luiskr_menu_background.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/nav-glyph</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/nav-glyph/luiskr_nav_glyph.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/ring-fill</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/ring-fill/luiskr_ring_fill.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -21217,6 +21069,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/media/credits/functions/creditCreatorFor.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/media/credits/functions/creditLicenseUrlFor.md</loc>
     <priority>0.7</priority>
   </url>
@@ -26381,7 +26237,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/functions/fitSeoMediaLabel.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/functions/fitSeoText.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/functions/mediaSlugSeq.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/functions/mediaTitleFor.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -26402,6 +26270,14 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/functions/toMetaDescription.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/variables</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/string/variables/SEO_TITLE_MAX.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -34497,222 +34373,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes/GlyphFx.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/default.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/initSync.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces/InitOutput.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/InitInput.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/SyncInitInput.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_alive.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_len.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_ptr.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_energy.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_new.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_set_active.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_step.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/memory.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/wbg_glyphfx_free.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes/RingFill.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/default.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/initSync.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces/InitOutput.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/InitInput.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/SyncInitInput.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/memory.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_frame.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_init.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_new.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_resize.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_colors.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_size.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_tiles.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbg_ringfill_free.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_add_to_stack_pointer.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export2.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export3.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-sheen</loc>
     <priority>0.7</priority>
   </url>
@@ -36261,23 +35921,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/reports/a11y-baseline.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/a11y-checker.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/reports/axe-report.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/chunk-budget.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/clarity-insights.json</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -36290,26 +35934,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/reports/mythos-report.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/probe-grid.txt</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/probe2.txt</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/probe3.txt</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/probe4.txt</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/reports/probe5.txt</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -39021,10 +38645,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/markdown/package.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/media</loc>
     <priority>0.7</priority>
   </url>
@@ -39062,54 +38682,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/menu-background/luiskr_menu_background_bg.wasm.d.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/nav-glyph</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph.d.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm.d.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/nav-glyph/package.json</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-fill</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-fill/luiskr_ring_fill.d.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-fill/luiskr_ring_fill.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm.d.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-fill/package.json</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -39157,10 +38729,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/switch-slider/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/switch-slider/luiskr_switch_slider.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -39174,10 +38742,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/switch-slider/luiskr_switch_slider_bg.wasm.d.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/switch-slider/package.json</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -39725,6 +39289,53 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luiskr.com/portfolio/aboutmarco/aboutmarco-com-homepage-full-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/aboutmarco/home/aboutmarco.com-2020-full-page-home-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>aboutmarco.com, homepage full tour</video:title>
+      <video:description>Marco Almeida — aboutmarco.com, homepage full tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/aboutmarco/home/aboutmarco.com-2020-full-page-home-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>marco almeida</video:tag>
+      <video:tag>aboutmarco</video:tag>
+      <video:tag>aboutmarco.com, homepage full tour</video:tag>
+      <video:tag>aboutmarco.com, mobile tour</video:tag>
+      <video:tag>aboutmarco.com, homepage</video:tag>
+      <video:tag>aboutmarco.com, melissa insider</video:tag>
+      <video:tag>aboutmarco.com, melissa</video:tag>
+      <video:tag>aboutmarco.com, coza</video:tag>
+      <video:tag>aboutmarco.com, brazilian leather</video:tag>
+      <video:tag>aboutmarco.com, me</video:tag>
+      <video:tag>aboutmarco.com, archive</video:tag>
+      <video:tag>aboutmarco.com, admiretheweb</video:tag>
+      <video:tag>aboutmarco.com, css awards</video:tag>
+      <video:tag>aboutmarco.com, css awards winner</video:tag>
+      <video:tag>aboutmarco.com, honorable mention</video:tag>
+      <video:tag>aboutmarco.com, mindspark</video:tag>
+      <video:tag>marco's portfolio was developed as a freelance project in 2021.</video:tag>
+      <video:tag>about marco</video:tag>
+      <video:tag>photography portfolio</video:tag>
+      <video:tag>pixel perfect</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+      <video:tag>software engineer</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/portfolio/aboutmarco/aboutmarco-com-honorable-mention</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -39934,6 +39545,11 @@
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>cecerelê — cecerele — cecerelê: created in 2019 by historian joana schossler para produzir jogos, cont — cecerelê: homepage with products updated on dec. 2021 — cecerelê: about us page — cecerelê: product page — cecerelê: kit para colorir adulto edição limitada, product page — cecerelê: memorêlas jogo de memória das mulheres brasileiras, product page — cecerelê: minha praia, livro de colorir, product page — cecerelê, quebra cabeça revolucionárias: product page — cecerelê: cart content — cecerel…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/cecerele/cecerele-created-in-2019-by-historian-joana-schossler-para-produzir-jogos</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://luiskr.com/portfolio/cecerele/cecerele-homepage-with-products-updated-on-dec-2021</loc>
@@ -40746,6 +40362,53 @@
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>brazilian leather — cicb — brazilian leather, homepage full tour — brazilian leather, mobile tour — brazilian leather, home — brazilian leather, about — brazilian leather, in mandarin chinese — cscb, home page — fórum 2016, full tour — fórum 2016, full page — fórum 2016, mobile tour — fórum 2017, full tour — fórum 2017, full page — fórum 2017, mobile tour — fórum 2018, full tour — fórum 2018, full page — fórum 2018, mobile tour — brazilian leather is a project developed at transa, through a par…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/cicb/brazilian-leather-homepage-full-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/brazilian%20leather/portal/brazilian-leather-cicb-cscb-leather-law-portal-full-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Brazilian Leather, homepage full tour</video:title>
+      <video:description>Brazilian Leather — Brazilian Leather, homepage full tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/brazilian%20leather/portal/brazilian-leather-cicb-cscb-leather-law-portal-full-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>brazilian leather</video:tag>
+      <video:tag>cicb</video:tag>
+      <video:tag>brazilian leather, homepage full tour</video:tag>
+      <video:tag>brazilian leather, mobile tour</video:tag>
+      <video:tag>brazilian leather, home</video:tag>
+      <video:tag>brazilian leather, about</video:tag>
+      <video:tag>brazilian leather, in mandarin chinese</video:tag>
+      <video:tag>cscb, home page</video:tag>
+      <video:tag>fórum 2016, full tour</video:tag>
+      <video:tag>fórum 2016, full page</video:tag>
+      <video:tag>fórum 2016, mobile tour</video:tag>
+      <video:tag>fórum 2017, full tour</video:tag>
+      <video:tag>fórum 2017, full page</video:tag>
+      <video:tag>fórum 2017, mobile tour</video:tag>
+      <video:tag>fórum 2018, full tour</video:tag>
+      <video:tag>fórum 2018, full page</video:tag>
+      <video:tag>fórum 2018, mobile tour</video:tag>
+      <video:tag>brazilian leather is a project developed at transa, through a partnership betwee</video:tag>
+      <video:tag>leather industry</video:tag>
+      <video:tag>apex-brasil</video:tag>
+      <video:tag>leather</video:tag>
+      <video:tag>brazil leather</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/portfolio/cicb/brazilian-leather-in-mandarin-chinese</loc>
@@ -41764,6 +41427,51 @@
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>coza — coza: homepage full tour — coza: mobile full tour — coza: full page screenshot — coza: english homepage — coza: article, organização com as dicas da maysa. — coza: image gallery, a cada instante da rotina. mais coza + pantone. — coza: article, seu banheiro cheio de beleza. — coza: where to find page on desktop — coza: where to find page on mobile — coza's website was developed at transa from 2017 to 2019. — brinox — content feed — kitchenware — houseware — web project — case study — web…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/coza/coza-homepage-full-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/coza/feed+shop/coza.com.br-feed-2019-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Coza: homepage full tour</video:title>
+      <video:description>Coza — Coza: homepage full tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/coza/feed+shop/coza.com.br-feed-2019-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>coza</video:tag>
+      <video:tag>coza: homepage full tour</video:tag>
+      <video:tag>coza: mobile full tour</video:tag>
+      <video:tag>coza: full page screenshot</video:tag>
+      <video:tag>coza: english homepage</video:tag>
+      <video:tag>coza: article, organização com as dicas da maysa.</video:tag>
+      <video:tag>coza: image gallery, a cada instante da rotina. mais coza + pantone.</video:tag>
+      <video:tag>coza: article, seu banheiro cheio de beleza.</video:tag>
+      <video:tag>coza: where to find page on desktop</video:tag>
+      <video:tag>coza: where to find page on mobile</video:tag>
+      <video:tag>coza's website was developed at transa from 2017 to 2019.</video:tag>
+      <video:tag>brinox</video:tag>
+      <video:tag>content feed</video:tag>
+      <video:tag>kitchenware</video:tag>
+      <video:tag>houseware</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+      <video:tag>software engineer</video:tag>
+      <video:tag>javascript</video:tag>
+      <video:tag>css</video:tag>
+      <video:tag>webgl</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/portfolio/coza/coza-image-gallery-a-cada-instante-da-rotina-mais-coza-pantone</loc>
@@ -43759,6 +43467,53 @@
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>dell design system — dell design system, website overview — dell design system: foundations overview — dell design system: code architecture and guidelines — dell design system: getting started principles — dell design system: components library overview — dell design system: patterns overview — dell design system: storybook integration and component guidelines — dell design system: foundations documentation overview — dell design system: design tokens foundation v1 — dell design system: design…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/dell-design-system/dell-design-system-website-overview</loc>
+    <lastmod>2026-11-16T13:07:27-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/delldesignsystem/screenrecording-www.delldesignsystem.com-09-24-2026.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Dell Design System, website overview</video:title>
+      <video:description>Dell Design System — Dell Design System, website overview</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/delldesignsystem/screenrecording-www.delldesignsystem.com-09-24-2026.mp4</video:content_loc>
+      <video:publication_date>2026-10-11T23:18:16-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>dell design system</video:tag>
+      <video:tag>dell design system, website overview</video:tag>
+      <video:tag>dell design system: foundations overview</video:tag>
+      <video:tag>dell design system: code architecture and guidelines</video:tag>
+      <video:tag>dell design system: getting started principles</video:tag>
+      <video:tag>dell design system: components library overview</video:tag>
+      <video:tag>dell design system: patterns overview</video:tag>
+      <video:tag>dell design system: storybook integration and component guidelines</video:tag>
+      <video:tag>dell design system: foundations documentation overview</video:tag>
+      <video:tag>dell design system: design tokens foundation v1</video:tag>
+      <video:tag>dell design system: design tokens foundation v2</video:tag>
+      <video:tag>dell design system: design token types reference</video:tag>
+      <video:tag>dell design system: design tokens architecture</video:tag>
+      <video:tag>dell design system v2: progress bar component</video:tag>
+      <video:tag>dell design system v2: horizontal progress tracker component</video:tag>
+      <video:tag>joining dell on june 6th, 2022, shortly after transainc closed its doors, marked</video:tag>
+      <video:tag>dell</video:tag>
+      <video:tag>dell technologies</video:tag>
+      <video:tag>design system</video:tag>
+      <video:tag>design tokens</video:tag>
+      <video:tag>component library</video:tag>
+      <video:tag>ui components</video:tag>
+      <video:tag>design language</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/portfolio/melissa</loc>
@@ -51606,6 +51361,53 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luiskr.com/portfolio/melissa/melissa-website-2020-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/melissa/website/tour/melissa-website-2020-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Melissa, Website 2020 tour</video:title>
+      <video:description>Melissa — Melissa, Website 2020 tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/melissa/website/tour/melissa-website-2020-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>melissa</video:tag>
+      <video:tag>melissa, website 2020 tour</video:tag>
+      <video:tag>melissa, feed mobile 2020 tour</video:tag>
+      <video:tag>melissa, homepage screenshot</video:tag>
+      <video:tag>melissa, where to find tour</video:tag>
+      <video:tag>melissa, where to find mobile tour</video:tag>
+      <video:tag>melissa, squad page 2020 screenshot</video:tag>
+      <video:tag>melissa, projects page 2020 screenshot</video:tag>
+      <video:tag>alerta de collab inedita melissa,</video:tag>
+      <video:tag>ebulicao de cores e ideias melissa,</video:tag>
+      <video:tag>reconexao urbana melissa,</video:tag>
+      <video:tag>melissa, gallery: galeria e lancamento squad</video:tag>
+      <video:tag>melissa, video: extraordinary x ordinary by two lost kids</video:tag>
+      <video:tag>hello kitty melissa,</video:tag>
+      <video:tag>viktor and rolf is coming melissa,</video:tag>
+      <video:tag>melissa, gallery: que comecem os festivais</video:tag>
+      <video:tag>melissa's website was a project developed by transa inc.</video:tag>
+      <video:tag>melissa shoes</video:tag>
+      <video:tag>grendene</video:tag>
+      <video:tag>plastic shoes</video:tag>
+      <video:tag>brand portal</video:tag>
+      <video:tag>fashion</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/portfolio/melissa/melissa-where-to-find-mobile-tour</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -55694,6 +55496,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/portfolio/metcha/metcha-feed-2022-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/metcha/feed/metcha.com-feed-apr-14-2022.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>METCHA, Feed 2022 tour</video:title>
+      <video:description>METCHA — METCHA, Feed 2022 tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/metcha/feed/metcha.com-feed-apr-14-2022.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>metcha</video:tag>
+      <video:tag>metcha, feed 2022 tour</video:tag>
+      <video:tag>bill amberg studio moore giles collection metcha</video:tag>
+      <video:tag>ceeze's sustainability rules metcha</video:tag>
+      <video:tag>check the bell bullitt helmet by larson upholstery up close metcha</video:tag>
+      <video:tag>eugene riconneaus high standard skate leather sneakers metcha</video:tag>
+      <video:tag>find out why tommaso spinzi's studio is historic and full of stories metcha</video:tag>
+      <video:tag>max poglia s bags are never alike metcha</video:tag>
+      <video:tag>mini type 10 is the new conscious and custom high end car design metcha</video:tag>
+      <video:tag>mut design free thinking perspective metcha</video:tag>
+      <video:tag>okhtein's leather bags show two sisters creative directions metcha</video:tag>
+      <video:tag>see how studio reco transforms excess into original bags metcha</video:tag>
+      <video:tag>the sustainable project of the custom and high end type 10 metcha</video:tag>
+      <video:tag>what's behind orbitkey's bet on high end leather metcha</video:tag>
+      <video:tag>metcha, feed 2021 mobile tour</video:tag>
+      <video:tag>metcha, feed 2020/2021 tour</video:tag>
+      <video:tag>metcha: the oracle of leather, design, and culture.</video:tag>
+      <video:tag>leather naturally</video:tag>
+      <video:tag>leather</video:tag>
+      <video:tag>transa</video:tag>
+      <video:tag>leather design</video:tag>
+      <video:tag>oracle</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/portfolio/metcha/metcha-forward-2021-2022-report-full-page</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -57561,6 +57410,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/portfolio/mini-melissa/mini-melissa-homepage-full-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/minimelissa/website/minimelissa.com.br-31-03-19.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Mini Melissa: homepage full tour</video:title>
+      <video:description>Mini Melissa — Mini Melissa: homepage full tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/minimelissa/website/minimelissa.com.br-31-03-19.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>mini melissa</video:tag>
+      <video:tag>mini melissa: homepage full tour</video:tag>
+      <video:tag>mini melissa: mobile tour</video:tag>
+      <video:tag>mini melissa: feed cover</video:tag>
+      <video:tag>mini melissa: feed screenshot 2020</video:tag>
+      <video:tag>mini melissa: where to find</video:tag>
+      <video:tag>mini melissa: where to find, mobile</video:tag>
+      <video:tag>mini melissa: color me</video:tag>
+      <video:tag>mini melissa: color me mobile</video:tag>
+      <video:tag>mini melissa: dance machine</video:tag>
+      <video:tag>mini melissa: dance machine mobile</video:tag>
+      <video:tag>mini melissa: dreamers</video:tag>
+      <video:tag>mini melissa: dreamers mobile</video:tag>
+      <video:tag>mini melissa: family</video:tag>
+      <video:tag>mini melissa: family mobile</video:tag>
+      <video:tag>mini melissa: flygrl</video:tag>
+      <video:tag>mini melissa was a project developed at transa for the grendene group as a dedic</video:tag>
+      <video:tag>melissa</video:tag>
+      <video:tag>grendene</video:tag>
+      <video:tag>kids shoes</video:tag>
+      <video:tag>content feed</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/portfolio/mini-melissa/mini-melissa-mapping</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -58467,6 +58363,52 @@
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>mor — mor: homepage full tour — mor: website mobile tour — mor explica como cuidar da sua piscina mor — cada doçura da linha baby mor — mor: store tour — mor: store mobile tour — mor: store, category page screenshot — mor: store, product page screenshot — mor: where to find tour — mor: where to find mobile tour — mor's website was developed at transa. — mor utilidades — houseware — brand hub — kitchenware — web project — case study — web design — website development — front-end project — luis…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/mor/mor-homepage-full-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/mor/site/mor.com.br-31-03-19.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>MOR: homepage full tour</video:title>
+      <video:description>MOR — MOR: homepage full tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/mor/site/mor.com.br-31-03-19.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>mor</video:tag>
+      <video:tag>mor: homepage full tour</video:tag>
+      <video:tag>mor: website mobile tour</video:tag>
+      <video:tag>mor explica como cuidar da sua piscina mor</video:tag>
+      <video:tag>cada doçura da linha baby mor</video:tag>
+      <video:tag>mor: store tour</video:tag>
+      <video:tag>mor: store mobile tour</video:tag>
+      <video:tag>mor: store, category page screenshot</video:tag>
+      <video:tag>mor: store, product page screenshot</video:tag>
+      <video:tag>mor: where to find tour</video:tag>
+      <video:tag>mor: where to find mobile tour</video:tag>
+      <video:tag>mor's website was developed at transa.</video:tag>
+      <video:tag>mor utilidades</video:tag>
+      <video:tag>houseware</video:tag>
+      <video:tag>brand hub</video:tag>
+      <video:tag>kitchenware</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+      <video:tag>software engineer</video:tag>
+      <video:tag>javascript</video:tag>
+      <video:tag>css</video:tag>
+      <video:tag>webgl</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/portfolio/mor/mor-store-category-page-screenshot</loc>
@@ -59412,6 +59354,53 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luiskr.com/portfolio/nathalia-bond/nathalia-bond-clinica-de-desenvolvimento-homepage-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/nathaliabond/home/nathaliabond.com.br-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Nathalia Bond, Clínica de desenvolvimento: homepage, tour</video:title>
+      <video:description>Nathalia Bond —  Nathalia Bond, Clínica de desenvolvimento: homepage, tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/nathaliabond/home/nathaliabond.com.br-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>nathalia bond</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: homepage, tour</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: desktop homepage</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: mobile homepage</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades mobile page</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades desktop page</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, fonoaudiologia</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, psicologia inf</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, psicomotria, d</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, psicopedagogia</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, terapia ocupac</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, desktop 4k page</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, desktop 1920 page</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, mobile page</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, nathalia, desktop page</video:tag>
+      <video:tag>i met nathalia from nathalia bond, clínica de desenvolvimento, through a mutual</video:tag>
+      <video:tag>squarespace</video:tag>
+      <video:tag>redesign</video:tag>
+      <video:tag>web redesign</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+      <video:tag>software engineer</video:tag>
+      <video:tag>javascript</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/portfolio/nathalia-bond/nathalia-bond-clinica-de-desenvolvimento-mobile-homepage</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -59914,6 +59903,17 @@
     <image:image>
       <image:loc>https://storage.googleapis.com/luiskr.com/public/_v3/genesysinf/genesysinf-sageweb-2015-orndenar-atalhos-mozjpg-uncompressed.jpg</image:loc>
       <image:title>Sageweb: shortcuts ordering screenshot</image:title>
+      <image:license>https://luiskr.com/license</image:license>
+      <image:caption>genesysinf, sageweb — sage — sageweb: shortcuts screenshot — sageweb: 'cadastros' screenshot — sageweb: color picker screenshot — sageweb: filters screenshot — sageweb: intro screenshot — sageweb: 'mapa sageweb' screenshot — sageweb: 'módulo nfe' screenshot — sageweb: shortcuts ordering screenshot — sageweb: personalization screenshot — sageweb: relatórios gerenciais screenshot — sageweb: relatórios gerenciais por mês screenshot — sageweb: search system screenshot — sageweb: themes screenshot —…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/sage/sageweb-shortcuts-screenshot</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://storage.googleapis.com/luiskr.com/public/_v3/genesysinf/genesysinf-sageweb-2015-atalhos-mozjpg-uncompressed.jpg</image:loc>
+      <image:title>Sageweb: shortcuts screenshot</image:title>
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>genesysinf, sageweb — sage — sageweb: shortcuts screenshot — sageweb: 'cadastros' screenshot — sageweb: color picker screenshot — sageweb: filters screenshot — sageweb: intro screenshot — sageweb: 'mapa sageweb' screenshot — sageweb: 'módulo nfe' screenshot — sageweb: shortcuts ordering screenshot — sageweb: personalization screenshot — sageweb: relatórios gerenciais screenshot — sageweb: relatórios gerenciais por mês screenshot — sageweb: search system screenshot — sageweb: themes screenshot —…</image:caption>
     </image:image>
@@ -61891,6 +61891,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/portfolio/transa/transa-feed-short-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/transainc/website-2022/transa-feed-tour-april-2022-screenrecording.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Transa: Feed short tour</video:title>
+      <video:description>Transa — Transa: Feed short tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/transainc/website-2022/transa-feed-tour-april-2022-screenrecording.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>transa</video:tag>
+      <video:tag>transa: feed short tour</video:tag>
+      <video:tag>transa: video of brazilian leather's case inside transa's website.</video:tag>
+      <video:tag>transa: video of metcha's case inside transa's website.</video:tag>
+      <video:tag>transa: video of mor's case inside transa's website.</video:tag>
+      <video:tag>transa: video of melissa's case inside transa's website.</video:tag>
+      <video:tag>transa: video of mini melissa's case inside transa's website.</video:tag>
+      <video:tag>transa: video of coza's case inside transa's website.</video:tag>
+      <video:tag>transa: feed tour</video:tag>
+      <video:tag>transa: feed mobile tour</video:tag>
+      <video:tag>transa: category, brazilian leather, tour</video:tag>
+      <video:tag>transa: category, coza, tour</video:tag>
+      <video:tag>transa: category, melissa, tour</video:tag>
+      <video:tag>transa: category, metcha, tour</video:tag>
+      <video:tag>transa: category, mini melissa, tour</video:tag>
+      <video:tag>transa: category, mor, tour</video:tag>
+      <video:tag>transa's website was developed with vue, css (sass), and php (laravel) in 2021.</video:tag>
+      <video:tag>transa inc</video:tag>
+      <video:tag>agency</video:tag>
+      <video:tag>infinite scroll</video:tag>
+      <video:tag>custom cms</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/portfolio/transa/transa-feed-tour</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -62391,6 +62438,46 @@
       <image:license>https://luiskr.com/license</image:license>
       <image:caption>vibra — vibra: a empresa mais inovadora do segmento no brasil, tour — vibra: a empresa mais inovadora do segmento no brasil /tour mobile — vibra: a empresa mais inovadora do segmento no brasil/ production and distributi — vibra: a empresa mais inovadora do segmento no brasil /our brands full page — vibra: a empresa mais inovadora do segmento no brasil, more than five decades of — vibra was a website developed at transa in 2016 and stayed online until 2021. — vibra agilize — brand portal — energ…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/portfolio/vibra/vibra-a-empresa-mais-inovadora-do-segmento-no-brasil-tour</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/vibra/vibra.com.br-a-empresa-mais-inovadora-do-segmento-no-brasil-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Vibra: A empresa mais inovadora do segmento no brasil, tour</video:title>
+      <video:description>Vibra — Vibra: A empresa mais inovadora do segmento no brasil, tour</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/vibra/vibra.com.br-a-empresa-mais-inovadora-do-segmento-no-brasil-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>vibra</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, tour</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil /tour mobile</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil/ production and distributi</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil /our brands full page</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, more than five decades of</video:tag>
+      <video:tag>vibra was a website developed at transa in 2016 and stayed online until 2021.</video:tag>
+      <video:tag>vibra agilize</video:tag>
+      <video:tag>brand portal</video:tag>
+      <video:tag>energy</video:tag>
+      <video:tag>web project</video:tag>
+      <video:tag>case study</video:tag>
+      <video:tag>web design</video:tag>
+      <video:tag>website development</video:tag>
+      <video:tag>front-end project</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>portfolio</video:tag>
+      <video:tag>front-end developer</video:tag>
+      <video:tag>web developer</video:tag>
+      <video:tag>software engineer</video:tag>
+      <video:tag>javascript</video:tag>
+      <video:tag>css</video:tag>
+      <video:tag>webgl</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/portfolio/vibra/vibra-a-empresa-mais-inovadora-do-segmento-no-brasil-tour-mobile</loc>
@@ -63646,6 +63733,53 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luiskr.com/ru/portfolio/aboutmarco/aboutmarco-com-polnyi-obzor-glavnoi-stranicy</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/aboutmarco/home/aboutmarco.com-2020-full-page-home-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>aboutmarco.com, полный обзор главной страницы</video:title>
+      <video:description>Марко Алмейда — aboutmarco.com, полный обзор главной страницы</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/aboutmarco/home/aboutmarco.com-2020-full-page-home-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>марко алмейда</video:tag>
+      <video:tag>aboutmarco</video:tag>
+      <video:tag>aboutmarco.com, полный обзор главной страницы</video:tag>
+      <video:tag>aboutmarco.com, мобильный обзор</video:tag>
+      <video:tag>aboutmarco.com, главная страница</video:tag>
+      <video:tag>aboutmarco.com, мелисса инсайдер</video:tag>
+      <video:tag>aboutmarco.com, мелисса</video:tag>
+      <video:tag>aboutmarco.com, коза</video:tag>
+      <video:tag>aboutmarco.com, бразилиан лезер</video:tag>
+      <video:tag>aboutmarco.com, ме</video:tag>
+      <video:tag>aboutmarco.com, архив</video:tag>
+      <video:tag>aboutmarco.com, адмайрзевеб</video:tag>
+      <video:tag>aboutmarco.com, css авордс</video:tag>
+      <video:tag>aboutmarco.com, победитель css awards</video:tag>
+      <video:tag>aboutmarco.com, почётное упоминание</video:tag>
+      <video:tag>aboutmarco.com, ми</video:tag>
+      <video:tag>aboutmarco.com, майндспарк</video:tag>
+      <video:tag>портфолио марко было разработано как фриланс-проект в 2021 году.</video:tag>
+      <video:tag>marco almeida</video:tag>
+      <video:tag>about marco</video:tag>
+      <video:tag>photography portfolio</video:tag>
+      <video:tag>pixel perfect</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/ru/portfolio/cecerele</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.7</priority>
@@ -63786,6 +63920,11 @@
       <image:license>https://luiskr.com/ru/litsenziya</image:license>
       <image:caption>сесереле — cecerele — cecerelê: создан в 2019 году историком жоаной шосслер для производства игрушек; — cecerelê: главная страница с товарами, обновлено в декабре 2021 — cecerelê: страница 'о нас' — cecerelê: страница товара — cecerelê: kit para colorir adulto edição limitada, страница товара — cecerelê: memorêlas jogo de memória das mulheres brasileiras, страница товара — cecerelê: minha praia, livro de colorir, страница товара — cecerelê, quebra cabeça revolucionárias: страница товара — cecer…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/cecerele/cecerele-sozdan-v-2019-godu-istorikom-zhoanoi-shossler-dlya-proizvodstva</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://luiskr.com/ru/portfolio/cecerele/cecerele-stranica-o-nas</loc>
@@ -64612,6 +64751,53 @@
       <image:license>https://luiskr.com/ru/litsenziya</image:license>
       <image:caption>бразилиан лезер — cicb — brazilian leather, полный обзор главной страницы — brazilian leather, мобильный обзор — brazilian leather, главная — brazilian leather, о нас — brazilian leather, на мандаринском китайском — cscb, главная страница — fórum 2016, полный обзор — fórum 2016, вся страница — fórum 2016, мобильный обзор — fórum 2017, полный обзор — fórum 2017, вся страница — fórum 2017, мобильный обзор — fórum 2018, полный обзор — fórum 2018, вся страница — fórum 2018, мобильный обзор — brazil…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/cicb/brazilian-leather-polnyi-obzor-glavnoi-stranicy</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/brazilian%20leather/portal/brazilian-leather-cicb-cscb-leather-law-portal-full-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Brazilian Leather, полный обзор главной страницы</video:title>
+      <video:description>Бразилиан Лезер — Brazilian Leather, полный обзор главной страницы</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/brazilian%20leather/portal/brazilian-leather-cicb-cscb-leather-law-portal-full-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>бразилиан лезер</video:tag>
+      <video:tag>cicb</video:tag>
+      <video:tag>brazilian leather, полный обзор главной страницы</video:tag>
+      <video:tag>brazilian leather, мобильный обзор</video:tag>
+      <video:tag>brazilian leather, главная</video:tag>
+      <video:tag>brazilian leather, о нас</video:tag>
+      <video:tag>brazilian leather, на мандаринском китайском</video:tag>
+      <video:tag>cscb, главная страница</video:tag>
+      <video:tag>fórum 2016, полный обзор</video:tag>
+      <video:tag>fórum 2016, вся страница</video:tag>
+      <video:tag>fórum 2016, мобильный обзор</video:tag>
+      <video:tag>fórum 2017, полный обзор</video:tag>
+      <video:tag>fórum 2017, вся страница</video:tag>
+      <video:tag>fórum 2017, мобильный обзор</video:tag>
+      <video:tag>fórum 2018, полный обзор</video:tag>
+      <video:tag>fórum 2018, вся страница</video:tag>
+      <video:tag>fórum 2018, мобильный обзор</video:tag>
+      <video:tag>brazilian leather это проект, разработанный в transa в партнёрстве между cicb и</video:tag>
+      <video:tag>brazilian leather</video:tag>
+      <video:tag>leather industry</video:tag>
+      <video:tag>apex-brasil</video:tag>
+      <video:tag>leather</video:tag>
+      <video:tag>brazil leather</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/ru/portfolio/cicb/cscb-glavnaya-stranica</loc>
@@ -65607,6 +65793,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/ru/portfolio/coza/coza-polnyi-obzor-glavnoi-stranicy</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/coza/feed+shop/coza.com.br-feed-2019-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Coza: полный обзор главной страницы</video:title>
+      <video:description>Коза — Coza: полный обзор главной страницы</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/coza/feed+shop/coza.com.br-feed-2019-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>коза</video:tag>
+      <video:tag>coza</video:tag>
+      <video:tag>coza: полный обзор главной страницы</video:tag>
+      <video:tag>coza: полный мобильный обзор</video:tag>
+      <video:tag>coza: скриншот всей страницы</video:tag>
+      <video:tag>coza: английская главная страница</video:tag>
+      <video:tag>coza: статья, organização com as dicas da maysa.</video:tag>
+      <video:tag>coza: фотогалерея, a cada instante da rotina. mais coza + pantone.</video:tag>
+      <video:tag>coza: статья, seu banheiro cheio de beleza.</video:tag>
+      <video:tag>coza: страница 'где найти' на десктопе</video:tag>
+      <video:tag>coza: страница 'где найти' на мобильном</video:tag>
+      <video:tag>сайт coza был разработан в transa с 2017 по 2019 год.</video:tag>
+      <video:tag>brinox</video:tag>
+      <video:tag>content feed</video:tag>
+      <video:tag>kitchenware</video:tag>
+      <video:tag>houseware</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+      <video:tag>портфолио луиса крётца</video:tag>
+      <video:tag>фронтенд-разработчик</video:tag>
+      <video:tag>веб-разработчик</video:tag>
+      <video:tag>инженер-программист</video:tag>
+      <video:tag>javascript</video:tag>
+      <video:tag>css</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/ru/portfolio/coza/coza-skrinshot-vsei-stranicy</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.6</priority>
@@ -66536,6 +66769,53 @@
       <image:license>https://luiskr.com/ru/litsenziya</image:license>
       <image:caption>делл дизайн систем — dell design system — dell design system, обзор веб-сайта — dell design system: обзор фундаментальных основ — dell design system: архитектура кода и рекомендации — dell design system: принципы начала работы — dell design system: обзор библиотеки компонентов — dell design system: обзор паттернов — dell design system: интеграция со storybook и рекомендации по компонентам — dell design system: обзор документации по основам — dell design system: база дизайн-токенов v1 — dell des…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/dell-design-system/dell-design-system-obzor-veb-saita</loc>
+    <lastmod>2026-11-16T13:07:27-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/delldesignsystem/screenrecording-www.delldesignsystem.com-09-24-2026.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Dell Design System, обзор веб-сайта</video:title>
+      <video:description>Делл Дизайн Систем — Dell Design System, обзор веб-сайта</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/delldesignsystem/screenrecording-www.delldesignsystem.com-09-24-2026.mp4</video:content_loc>
+      <video:publication_date>2026-10-11T23:18:16-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>делл дизайн систем</video:tag>
+      <video:tag>dell design system</video:tag>
+      <video:tag>dell design system, обзор веб-сайта</video:tag>
+      <video:tag>dell design system: обзор фундаментальных основ</video:tag>
+      <video:tag>dell design system: архитектура кода и рекомендации</video:tag>
+      <video:tag>dell design system: принципы начала работы</video:tag>
+      <video:tag>dell design system: обзор библиотеки компонентов</video:tag>
+      <video:tag>dell design system: обзор паттернов</video:tag>
+      <video:tag>dell design system: интеграция со storybook и рекомендации по компонентам</video:tag>
+      <video:tag>dell design system: обзор документации по основам</video:tag>
+      <video:tag>dell design system: база дизайн-токенов v1</video:tag>
+      <video:tag>dell design system: база дизайн-токенов v2</video:tag>
+      <video:tag>dell design system: справочник типов дизайн-токенов</video:tag>
+      <video:tag>dell design system: архитектура дизайн-токенов</video:tag>
+      <video:tag>dell design system v2: progress bar компонент</video:tag>
+      <video:tag>dell design system v2: horizontal progress tracker компонент</video:tag>
+      <video:tag>dell design system v2: vertical progress tracker компонент</video:tag>
+      <video:tag>приход в dell 6 июня 2022 года, вскоре после закрытия transainc, стал ключевым п</video:tag>
+      <video:tag>dell</video:tag>
+      <video:tag>dell technologies</video:tag>
+      <video:tag>design system</video:tag>
+      <video:tag>design tokens</video:tag>
+      <video:tag>component library</video:tag>
+      <video:tag>ui components</video:tag>
+      <video:tag>design language</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/ru/portfolio/dell-design-system/dell-design-system-principy-nachala-raboty</loc>
@@ -74743,6 +75023,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/ru/portfolio/melissa/melissa-obzor-saita-2020</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/melissa/website/tour/melissa-website-2020-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Melissa, обзор сайта 2020</video:title>
+      <video:description>Мелисса — Melissa, обзор сайта 2020</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/melissa/website/tour/melissa-website-2020-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>мелисса</video:tag>
+      <video:tag>melissa</video:tag>
+      <video:tag>melissa, обзор сайта 2020</video:tag>
+      <video:tag>melissa, обзор мобильной ленты 2020</video:tag>
+      <video:tag>melissa, скриншот главной страницы</video:tag>
+      <video:tag>melissa, обзор страницы 'где найти'</video:tag>
+      <video:tag>melissa, обзор мобильной страницы 'где найти'</video:tag>
+      <video:tag>melissa, скриншот страницы squad 2020</video:tag>
+      <video:tag>melissa, скриншот страницы проектов 2020</video:tag>
+      <video:tag>melissa, статья: alerta de collab inedita</video:tag>
+      <video:tag>melissa, статья: ebulicao de cores e ideias</video:tag>
+      <video:tag>melissa, статья: reconexao urbana</video:tag>
+      <video:tag>melissa, галерея: galeria e lancamento squad</video:tag>
+      <video:tag>melissa, видео: extraordinary x ordinary by two lost kids</video:tag>
+      <video:tag>melissa, статья: hello kitty</video:tag>
+      <video:tag>melissa, статья: viktor and rolf is coming</video:tag>
+      <video:tag>melissa, галерея: que comecem os festivais</video:tag>
+      <video:tag>сайт melissa был проектом, разработанным в transa inc.</video:tag>
+      <video:tag>melissa shoes</video:tag>
+      <video:tag>grendene</video:tag>
+      <video:tag>plastic shoes</video:tag>
+      <video:tag>brand portal</video:tag>
+      <video:tag>fashion</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/ru/portfolio/melissa/melissa-obzor-stranicy-gde-naiti</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.6</priority>
@@ -78026,6 +78353,53 @@
       <video:title>METCHA, обзор ленты 2020/2021</video:title>
       <video:description>МЕТЧА — METCHA, обзор ленты 2020/2021</video:description>
       <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/metcha/feed/metcha.com-2020-2021-website-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>метча</video:tag>
+      <video:tag>metcha</video:tag>
+      <video:tag>metcha, обзор ленты 2022</video:tag>
+      <video:tag>metcha, статья: коллекция moore giles студии bill amberg</video:tag>
+      <video:tag>metcha, статья: правила устойчивого развития от ceeze</video:tag>
+      <video:tag>metcha, статья: шлем bell bullitt от larson upholstery крупным планом</video:tag>
+      <video:tag>metcha, статья: кожаные скейт-кеды высокого стандарта eugene riconneaus</video:tag>
+      <video:tag>metcha, статья: почему студия томмазо спинци историческая и полна историй</video:tag>
+      <video:tag>metcha, статья: сумки макса полья никогда не бывают одинаковыми</video:tag>
+      <video:tag>metcha, статья: mini type 10, новый осознанный и кастомный дизайн автомобиля кла</video:tag>
+      <video:tag>metcha, статья: свободомыслящий взгляд mut design</video:tag>
+      <video:tag>metcha, статья: кожаные сумки okhtein показывают творческие направления двух сес</video:tag>
+      <video:tag>metcha, статья: как studio reco превращает излишки в оригинальные сумки</video:tag>
+      <video:tag>metcha, статья: устойчивый проект кастомного премиального type 10</video:tag>
+      <video:tag>metcha, статья: что стоит за ставкой orbitkey на премиальную кожу</video:tag>
+      <video:tag>metcha, обзор мобильной ленты 2021</video:tag>
+      <video:tag>metcha, обзор ленты 2020/2021</video:tag>
+      <video:tag>metcha: оракул кожи, дизайна и культуры.</video:tag>
+      <video:tag>leather naturally</video:tag>
+      <video:tag>leather</video:tag>
+      <video:tag>transa</video:tag>
+      <video:tag>leather design</video:tag>
+      <video:tag>oracle</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/metcha/metcha-obzor-lenty-2022</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/metcha/feed/metcha.com-feed-apr-14-2022.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>METCHA, обзор ленты 2022</video:title>
+      <video:description>МЕТЧА — METCHA, обзор ленты 2022</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/metcha/feed/metcha.com-feed-apr-14-2022.mp4</video:content_loc>
       <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:requires_subscription>no</video:requires_subscription>
@@ -81889,6 +82263,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/ru/portfolio/mini-melissa/mini-melissa-polnyi-obzor-glavnoi-stranicy</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/minimelissa/website/minimelissa.com.br-31-03-19.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Mini Melissa: полный обзор главной страницы</video:title>
+      <video:description>Мини Мелисса — Mini Melissa: полный обзор главной страницы</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/minimelissa/website/minimelissa.com.br-31-03-19.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>мини мелисса</video:tag>
+      <video:tag>mini melissa</video:tag>
+      <video:tag>mini melissa: полный обзор главной страницы</video:tag>
+      <video:tag>mini melissa: мобильный обзор</video:tag>
+      <video:tag>mini melissa: обложка ленты</video:tag>
+      <video:tag>mini melissa: скриншот ленты 2020</video:tag>
+      <video:tag>mini melissa: где найти</video:tag>
+      <video:tag>mini melissa: где найти, мобильная версия</video:tag>
+      <video:tag>mini melissa: color me</video:tag>
+      <video:tag>mini melissa: color me, мобильная версия</video:tag>
+      <video:tag>мини мелисса: данс машин</video:tag>
+      <video:tag>mini melissa: dance machine, мобильная версия</video:tag>
+      <video:tag>мини мелисса: дримерз</video:tag>
+      <video:tag>mini melissa: dreamers, мобильная версия</video:tag>
+      <video:tag>мини мелисса: фэмили</video:tag>
+      <video:tag>mini melissa: family, мобильная версия</video:tag>
+      <video:tag>мини мелисса: флайгёрл</video:tag>
+      <video:tag>mini melissa был проектом, разработанным в transa для группы grendene как отдель</video:tag>
+      <video:tag>melissa</video:tag>
+      <video:tag>grendene</video:tag>
+      <video:tag>kids shoes</video:tag>
+      <video:tag>content feed</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/ru/portfolio/mini-melissa/mini-melissa-skrinshot-lenty-2020</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.6</priority>
@@ -82471,6 +82892,53 @@
       <video:title>MOR: обзор страницы 'где найти'</video:title>
       <video:description>МОР — MOR: обзор страницы 'где найти'</video:description>
       <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/mor/where-to-find/mor-onde-encontrar.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>мор</video:tag>
+      <video:tag>mor</video:tag>
+      <video:tag>mor: полный обзор главной страницы</video:tag>
+      <video:tag>mor: мобильный обзор сайта</video:tag>
+      <video:tag>статья mor: mor explica como cuidar da sua piscina</video:tag>
+      <video:tag>статья mor: cada doçura da linha baby</video:tag>
+      <video:tag>mor: обзор магазина</video:tag>
+      <video:tag>mor: мобильный обзор магазина</video:tag>
+      <video:tag>mor: скриншот страницы категории магазина</video:tag>
+      <video:tag>mor: скриншот страницы товара магазина</video:tag>
+      <video:tag>mor: обзор страницы 'где найти'</video:tag>
+      <video:tag>mor: мобильный обзор страницы 'где найти'</video:tag>
+      <video:tag>сайт mor был разработан в transa.</video:tag>
+      <video:tag>mor utilidades</video:tag>
+      <video:tag>houseware</video:tag>
+      <video:tag>brand hub</video:tag>
+      <video:tag>kitchenware</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+      <video:tag>портфолио луиса крётца</video:tag>
+      <video:tag>фронтенд-разработчик</video:tag>
+      <video:tag>веб-разработчик</video:tag>
+      <video:tag>инженер-программист</video:tag>
+      <video:tag>javascript</video:tag>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/mor/mor-polnyi-obzor-glavnoi-stranicy</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/mor/site/mor.com.br-31-03-19.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>MOR: полный обзор главной страницы</video:title>
+      <video:description>МОР — MOR: полный обзор главной страницы</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/mor/site/mor.com.br-31-03-19.mp4</video:content_loc>
       <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:requires_subscription>no</video:requires_subscription>
@@ -83256,6 +83724,53 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luiskr.com/ru/portfolio/nathalia-bond/nathalia-bond-clinica-de-desenvolvimento-glavnaya-stranica-obzor</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/nathaliabond/home/nathaliabond.com.br-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Nathalia Bond, Clínica de desenvolvimento: главная страница, обзор</video:title>
+      <video:description>Наталия Бонд — Nathalia Bond, Clínica de desenvolvimento: главная страница, обзор</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/nathaliabond/home/nathaliabond.com.br-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>наталия бонд</video:tag>
+      <video:tag>nathalia bond</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: главная страница, обзор</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: главная страница, десктоп</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: главная страница, мобильная версия</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: страница nossas especialidades, мобил</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: страница nossas especialidades, дескт</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, fonoaudiologia</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, psicologia inf</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, psicomotria, д</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, psicopedagogia</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossas especialidades, terapia ocupac</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, страница для десктопа 4</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, страница для десктопа 1</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, мобильная страница</video:tag>
+      <video:tag>nathalia bond, clínica de desenvolvimento: nossa equipe, nathalia, страница для</video:tag>
+      <video:tag>я познакомился с натальей из nathalia bond, clínica de desenvolvimento, через об</video:tag>
+      <video:tag>squarespace</video:tag>
+      <video:tag>redesign</video:tag>
+      <video:tag>web redesign</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+      <video:tag>портфолио луиса крётца</video:tag>
+      <video:tag>фронтенд-разработчик</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/ru/portfolio/nathalia-bond/nathalia-bond-clinica-de-desenvolvimento-nossa-equipe-camila-nobre-stranica</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.6</priority>
@@ -83758,6 +84273,17 @@
     <image:image>
       <image:loc>https://storage.googleapis.com/luiskr.com/public/_v3/genesysinf/genesysinf-sageweb-2015-color-picker-mozjpg-uncompressed.jpg</image:loc>
       <image:title>Sageweb: скриншот выбора цвета</image:title>
+      <image:license>https://luiskr.com/ru/litsenziya</image:license>
+      <image:caption>дженесисинф, сейджвеб — sage — sageweb: скриншот ярлыков — sageweb: скриншот 'cadastros' — sageweb: скриншот выбора цвета — sageweb: скриншот фильтров — sageweb: скриншот вступления — sageweb: скриншот 'mapa sageweb' — sageweb: скриншот 'módulo nfe' — sageweb: скриншот сортировки ярлыков — sageweb: скриншот персонализации — sageweb: скриншот relatórios gerenciais — sageweb: скриншот relatórios gerenciais por mês — sageweb: скриншот системы поиска — sageweb: скриншот тем — sage это фискальное пр…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/sage/sageweb-skrinshot-yarlykov</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://storage.googleapis.com/luiskr.com/public/_v3/genesysinf/genesysinf-sageweb-2015-atalhos-mozjpg-uncompressed.jpg</image:loc>
+      <image:title>Sageweb: скриншот ярлыков</image:title>
       <image:license>https://luiskr.com/ru/litsenziya</image:license>
       <image:caption>дженесисинф, сейджвеб — sage — sageweb: скриншот ярлыков — sageweb: скриншот 'cadastros' — sageweb: скриншот выбора цвета — sageweb: скриншот фильтров — sageweb: скриншот вступления — sageweb: скриншот 'mapa sageweb' — sageweb: скриншот 'módulo nfe' — sageweb: скриншот сортировки ярлыков — sageweb: скриншот персонализации — sageweb: скриншот relatórios gerenciais — sageweb: скриншот relatórios gerenciais por mês — sageweb: скриншот системы поиска — sageweb: скриншот тем — sage это фискальное пр…</image:caption>
     </image:image>
@@ -85112,6 +85638,53 @@
     </video:video>
   </url>
   <url>
+    <loc>https://luiskr.com/ru/portfolio/transa/transa-kratkii-obzor-lenty</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/transainc/website-2022/transa-feed-tour-april-2022-screenrecording.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Transa: краткий обзор ленты</video:title>
+      <video:description>Транса — Transa: краткий обзор ленты</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/transainc/website-2022/transa-feed-tour-april-2022-screenrecording.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>транса</video:tag>
+      <video:tag>transa</video:tag>
+      <video:tag>transa: краткий обзор ленты</video:tag>
+      <video:tag>transa: видео кейса brazilian leather на сайте transa.</video:tag>
+      <video:tag>transa: видео кейса metcha на сайте transa.</video:tag>
+      <video:tag>transa: видео кейса mor на сайте transa.</video:tag>
+      <video:tag>transa: видео кейса melissa на сайте transa.</video:tag>
+      <video:tag>transa: видео кейса mini melissa на сайте transa.</video:tag>
+      <video:tag>transa: видео кейса coza на сайте transa.</video:tag>
+      <video:tag>transa: обзор ленты</video:tag>
+      <video:tag>transa: мобильный обзор ленты</video:tag>
+      <video:tag>transa: категория brazilian leather, обзор</video:tag>
+      <video:tag>transa: категория coza, обзор</video:tag>
+      <video:tag>transa: категория melissa, обзор</video:tag>
+      <video:tag>transa: категория metcha, обзор</video:tag>
+      <video:tag>transa: категория mini melissa, обзор</video:tag>
+      <video:tag>transa: категория mor, обзор</video:tag>
+      <video:tag>сайт transa был разработан на vue, css (sass) и php (laravel) в 2021 году.</video:tag>
+      <video:tag>transa inc</video:tag>
+      <video:tag>agency</video:tag>
+      <video:tag>infinite scroll</video:tag>
+      <video:tag>custom cms</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://luiskr.com/ru/portfolio/transa/transa-kratkii-obzor-stranicy-join-us</loc>
     <lastmod>2026-10-27T00:58:59-03:00</lastmod>
     <priority>0.6</priority>
@@ -86262,6 +86835,49 @@
       <image:license>https://luiskr.com/ru/litsenziya</image:license>
       <image:caption>вибра — vibra — vibra: a empresa mais inovadora do segmento no brasil, обзор — vibra: a empresa mais inovadora do segmento no brasil, мобильный обзор — vibra: a empresa mais inovadora do segmento no brasil, производство и дистрибуци — vibra: a empresa mais inovadora do segmento no brasil, наши бренды, вся страница — vibra: a empresa mais inovadora do segmento no brasil, более пяти десятилетий оп — vibra был сайтом, разработанным в transa в 2016 году и остававшимся онлайн до 20 — vibra agilize —…</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://luiskr.com/ru/portfolio/vibra/vibra-a-empresa-mais-inovadora-do-segmento-no-brasil-obzor</loc>
+    <lastmod>2026-10-27T00:58:59-03:00</lastmod>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://storage.googleapis.com/luiskr.com/public/_v3/vibra/vibra.com.br-a-empresa-mais-inovadora-do-segmento-no-brasil-tour.mp4.jpg-thumb.jpg</video:thumbnail_loc>
+      <video:title>Vibra: A empresa mais inovadora do segmento no brasil, обзор</video:title>
+      <video:description>Вибра — Vibra: A empresa mais inovadora do segmento no brasil, обзор</video:description>
+      <video:content_loc>https://storage.googleapis.com/luiskr.com/public/_v3/vibra/vibra.com.br-a-empresa-mais-inovadora-do-segmento-no-brasil-tour.mp4</video:content_loc>
+      <video:publication_date>2026-08-11T14:35:01-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:uploader info="https://luiskr.com">Luis Krötz</video:uploader>
+      <video:tag>вибра</video:tag>
+      <video:tag>vibra</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, обзор</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, мобильный обзор</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, производство и дистрибуци</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, наши бренды, вся страница</video:tag>
+      <video:tag>vibra: a empresa mais inovadora do segmento no brasil, более пяти десятилетий оп</video:tag>
+      <video:tag>vibra был сайтом, разработанным в transa в 2016 году и остававшимся онлайн до 20</video:tag>
+      <video:tag>vibra agilize</video:tag>
+      <video:tag>brand portal</video:tag>
+      <video:tag>energy</video:tag>
+      <video:tag>веб-проект</video:tag>
+      <video:tag>кейс</video:tag>
+      <video:tag>веб-дизайн</video:tag>
+      <video:tag>разработка сайта</video:tag>
+      <video:tag>фронтенд-проект</video:tag>
+      <video:tag>луис крётц</video:tag>
+      <video:tag>luis krötz</video:tag>
+      <video:tag>luis krotz</video:tag>
+      <video:tag>luiskr.com</video:tag>
+      <video:tag>портфолио</video:tag>
+      <video:tag>портфолио луиса крётца</video:tag>
+      <video:tag>фронтенд-разработчик</video:tag>
+      <video:tag>веб-разработчик</video:tag>
+      <video:tag>инженер-программист</video:tag>
+      <video:tag>javascript</video:tag>
+      <video:tag>css</video:tag>
+      <video:tag>webgl</video:tag>
+    </video:video>
   </url>
   <url>
     <loc>https://luiskr.com/ru/portfolio/vibra/vibra-a-empresa-mais-inovadora-do-segmento-no-brasil-proizvodstvo-i</loc>
