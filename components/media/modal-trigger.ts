@@ -10,6 +10,8 @@
  */
 
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
+import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
+import { setMetaContent } from '@core/router/navigate.js'
 
 /** Pending focus-restore closure for the figure that opened the modal. */
 let _trigger: (() => void) | null = null
@@ -42,13 +44,19 @@ export const restoreMediaModalTrigger = (): void => {
  * "… | <label>" <title>. The pre-modal title parks once (a second open
  * never stacks suffixes) for restoreMediaPageTitle to hand back.
  * @param label — the media item's caption/label.
+ * @param watchTitle — exact precomputed watch-page title, when available.
+ * @param projectTitle — exact project title to restore on close.
  */
-export const setMediaPageTitle = (label: string): void => {
+export const setMediaPageTitle = (
+  label: string,
+  watchTitle?: string,
+  projectTitle?: string
+): void => {
   if (!label) return
 
-  if (_pageTitle === null) _pageTitle = document.title
+  if (_pageTitle === null) _pageTitle = projectTitle || document.title
 
-  document.title = `${_pageTitle} ${CHAR_STRINGS.PIPE_SEP} ${label}`
+  document.title = watchTitle || `${_pageTitle} ${CHAR_STRINGS.PIPE_SEP} ${label}`
 }
 
 /**
@@ -59,6 +67,12 @@ export const restoreMediaPageTitle = (): void => {
   if (_pageTitle === null) return
 
   document.title = _pageTitle
+
+  setMetaContent(QUERY_STRINGS.META_OG_TITLE, document.title)
+
+  setMetaContent(QUERY_STRINGS.META_TW_TITLE, document.title)
+
+  setMetaContent(QUERY_STRINGS.META_DC_TITLE, document.title)
 
   _pageTitle = null
 }

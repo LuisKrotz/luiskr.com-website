@@ -40,6 +40,7 @@ import { STATE_STRINGS } from '@core/tokens/strings/state.js'
 import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
 import { EXPAND_MODAL_CLASSES } from '@core/tokens/classes/modal.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
+import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
 import { TEST_PROJECTS, TEST_TEXT, TEST_URLS, waitFor } from '@tests/fixtures/test-constants.js'
 import { ROUTE_PATHS } from '@core/tokens/routes/paths.js'
 import { slugify } from '@core/utils/index.js'
@@ -812,6 +813,43 @@ describe('media figure modal + mount tails', () => {
     restoreMediaPageTitle()
 
     expect(document.title).toBe(TEST_TEXT.LUIS_KROTZ)
+  })
+
+  test('parked project title restores after an exact watch-page title', () => {
+    restoreMediaPageTitle()
+
+    const projectTitle = `${TEST_TEXT.LUIS_KROTZ} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.BODY}`
+    const watchTitle = `${TEST_TEXT.HEADING} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.BODY} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.LUIS_KROTZ}`
+
+    const metaFor = (selector) => {
+      const el = document.createElement('meta')
+      const match = selector.match(/^meta\[(property|name)="(.+)"\]$/)
+
+      if (match) el.setAttribute(match[1], match[2])
+
+      return el
+    }
+
+    for (const selector of [
+      QUERY_STRINGS.META_OG_TITLE,
+      QUERY_STRINGS.META_TW_TITLE,
+      QUERY_STRINGS.META_DC_TITLE,
+    ]) {
+      document.head.appendChild(metaFor(selector))
+    }
+
+    setMediaPageTitle(TEST_TEXT.HEADING, watchTitle, projectTitle)
+    setMediaPageTitle(TEST_TEXT.SECOND, watchTitle, projectTitle)
+    restoreMediaPageTitle()
+
+    expect(document.title).toBe(projectTitle)
+    expect(document.head.querySelector(QUERY_STRINGS.META_OG_TITLE)?.content).toBe(projectTitle)
+    expect(document.head.querySelector(QUERY_STRINGS.META_TW_TITLE)?.content).toBe(projectTitle)
+    expect(document.head.querySelector(QUERY_STRINGS.META_DC_TITLE)?.content).toBe(projectTitle)
+
+    document.head.querySelector(QUERY_STRINGS.META_OG_TITLE)?.remove()
+    document.head.querySelector(QUERY_STRINGS.META_TW_TITLE)?.remove()
+    document.head.querySelector(QUERY_STRINGS.META_DC_TITLE)?.remove()
   })
 
   test('media deep-link title — falsy label keeps the title and a bare restore is a no-op', () => {

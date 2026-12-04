@@ -6,12 +6,13 @@
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { MODAL_CLASSES } from '@core/tokens/classes/modal.js'
 import { MODAL_MUTATIONS } from '@core/tokens/events/mutations.js'
-import { ROUTE_PATHS } from '@core/tokens/routes.js'
+import { BASE_TITLE, ROUTE_PATHS } from '@core/tokens/routes.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import store from '@core/store.js'
 import { mediaSlugSeq, buildMediaUrls, slugify } from '@core/utils/index.js'
+import { mediaTitleFor, toMetaDescription } from '@core/utils/string.js'
 import { setMediaPageTitle } from '@website/components/media/modal-trigger.js'
-import { writeProjectTitle } from './data.js'
 import router from '@core/router/router.js'
 import type { ViewProject } from './Project.js'
 import type { ProjectMediaItem } from './types.js'
@@ -57,9 +58,12 @@ const openModalForItem = (
 
   // Rewrite, never append: same-project media navigation starts from the
   // previous asset's title, while an initial deep-linked load already has
-  // this exact value. `writeProjectTitle` is therefore idempotent here.
+  // this exact value. The parked project title is what close restores.
   if (projectTitle) {
-    writeProjectTitle(projectTitle, label)
+    const projectPageTitle = `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${projectTitle}`
+    const watchTitle = mediaTitleFor(toMetaDescription(projectTitle, 80), label, BASE_TITLE)
+
+    setMediaPageTitle(label, watchTitle, projectPageTitle)
   } else {
     setMediaPageTitle(label)
   }

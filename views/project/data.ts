@@ -34,7 +34,7 @@ import { SCROLL_TIMINGS } from '@core/tokens/media/dimensions.js'
 import { devError } from '@core/devlog.js'
 
 /** Writes the project or media watch-page title and mirrors it into the social/DC head tags. */
-export function writeProjectTitle(projectName: string, mediaLabel?: string): void {
+function writeProjectTitle(projectName: string, mediaLabel?: string): void {
   const projectTitle = toMetaDescription(projectName, 80)
 
   document.title = mediaLabel
