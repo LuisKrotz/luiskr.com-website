@@ -24,12 +24,14 @@ import type { ProjectMediaItem } from './types.js'
  * @param label The resolved media label (both match passes require a
  * truthy label, so the empty fallback lives at the row builder).
  * @param item The matched project media item.
+ * @param updateTitle Whether this open must apply the media watch-page title.
  */
 const openModalForItem = (
   storage: string,
   folder: string,
   label: string,
-  item: ProjectMediaItem
+  item: ProjectMediaItem,
+  updateTitle = true
 ): void => {
   const { source, thumb, isVideo } = buildMediaUrls(storage, folder, item)
 
@@ -52,8 +54,9 @@ const openModalForItem = (
     },
   })
 
-  // The route is the media's own watch page — the title names its asset.
-  setMediaPageTitle(label)
+  // Canonical deep links already had their watch-page title written by
+  // loadData; legacy raw-slug opens still need the media label applied.
+  if (updateTitle) setMediaPageTitle(label)
 }
 
 /**
@@ -111,7 +114,7 @@ export function checkAutoOpenModal(c: ViewProject): void {
   // later item's canonical slug.
   for (const { item, label, canonical } of rows) {
     if (canonical === slug) {
-      openModalForItem(storage, folder, label, item)
+      openModalForItem(storage, folder, label, item, false)
       return
     }
   }
