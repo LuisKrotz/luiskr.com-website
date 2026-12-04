@@ -27043,18 +27043,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/core/public/scripts/wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/core/public/scripts/wasm/engine.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/core/public/scripts/wasm/layout.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/core/public/scripts/workers</loc>
     <priority>0.7</priority>
   </url>
@@ -36039,6 +36027,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/scripts/docs/canonicalize-typedoc-links.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/api/shared/scripts/docs/gen-docs.md</loc>
     <priority>0.7</priority>
   </url>
@@ -40124,6 +40116,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs/canonicalize-typedoc-links.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -61811,6 +61807,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/shared/scripts/docs/canonicalize-typedoc-links.mjs</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/shared/scripts/docs/gen-docs.mjs</loc>
     <priority>0.7</priority>
   </url>
@@ -64083,26 +64083,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/models</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/models/diagram-cost.onnx</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/models/frametime.onnx</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/models/intent.onnx</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/models/superres-2x.onnx</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/ort</loc>
     <priority>0.7</priority>
   </url>
@@ -64111,23 +64091,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/ort/ort-wasm-simd-threaded.asyncify.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/ort/ort-wasm-simd-threaded.jsep.mjs</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/ort/ort-wasm-simd-threaded.jsep.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/ort/ort-wasm-simd-threaded.mjs</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/ort/ort-wasm-simd-threaded.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64147,10 +64115,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/burger/luiskr_burger_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/burger/luiskr_burger_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64164,10 +64128,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/burn/luiskr_burn.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/burn/luiskr_burn_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64187,10 +64147,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/close-button/luiskr_close_button_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/close-button/luiskr_close_button_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64204,10 +64160,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/corner-brackets/luiskr_corner_brackets.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/corner-brackets/luiskr_corner_brackets_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64227,10 +64179,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/diagram/luiskr_diagram_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/diagram/luiskr_diagram_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64244,10 +64192,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/divider-sheen/luiskr_divider_sheen.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/divider-sheen/luiskr_divider_sheen_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64267,10 +64211,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/flag/luiskr_flag_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/flag/luiskr_flag_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64284,10 +64224,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/genie/luiskr_genie.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/genie/luiskr_genie_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64311,10 +64247,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/glitch/luiskr_glitch_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/glitch/luiskr_glitch_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64328,10 +64260,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/markdown/luiskr_markdown.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/markdown/luiskr_markdown_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64351,10 +64279,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/media/luiskr_media_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/media/luiskr_media_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64368,10 +64292,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/menu-background/luiskr_menu_background.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/menu-background/luiskr_menu_background_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64391,10 +64311,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/ring-sheen/luiskr_ring_sheen_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/ring-sheen/luiskr_ring_sheen_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64408,10 +64324,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/scene3d/luiskr_scene3d.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/scene3d/luiskr_scene3d_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -64431,10 +64343,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/switch-slider/luiskr_switch_slider_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/switch-slider/luiskr_switch_slider_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64451,10 +64359,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/text-draw/luiskr_text_draw_bg.wasm</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/website/public/wasm/text-draw/luiskr_text_draw_bg.wasm.d.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -64468,10 +64372,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/public/wasm/theme-slider/luiskr_theme_slider.js</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/public/wasm/theme-slider/luiskr_theme_slider_bg.wasm</loc>
     <priority>0.7</priority>
   </url>
   <url>

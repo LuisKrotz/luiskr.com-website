@@ -1539,43 +1539,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/core/public/scripts/wasm",
-    "t": "Wasm",
-    "d": "",
-    "k": ["docs", "wasm", "/docs/core/public/scripts/wasm"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/core/public/scripts/wasm/engine.wasm",
-    "t": "Engine",
-    "d": "Core Module — Engine",
-    "k": [
-      "core",
-      "source",
-      "engine",
-      "public",
-      "scripts",
-      "wasm",
-      "asm calc_column_width calc_card_height calc_carousel_ring_offset calc_carousel_scroll_target calc_ease_out_cubic calc_draw_text_delay calc_draw_text_offset calc_media_scale"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/core/public/scripts/wasm/layout.wasm",
-    "t": "Layout",
-    "d": "Core Module — Layout",
-    "k": [
-      "core",
-      "source",
-      "layout",
-      "public",
-      "scripts",
-      "wasm",
-      "asm calc_column_width calc_card_height calc_carousel_ring_offset calc_carousel_scroll_target calc_ease_out_cubic calc_draw_text_delay calc_draw_text_offset calc_media_scale"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/core/public/scripts/workers",
     "t": "Workers",
     "d": "",
@@ -9191,7 +9154,7 @@
       "events.ts",
       "cms",
       "footer",
-      "code coverage report for cms footer events summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 91x 1092x file form wiring editor"
+      "code coverage report for cms footer events summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 92x 1104x file form wiring editor"
     ],
     "c": "docs"
   },
@@ -9246,7 +9209,7 @@
       "coverage",
       "index",
       "cms",
-      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 04t18 771z"
+      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 04t22 505z"
     ],
     "c": "docs"
   },
@@ -9961,7 +9924,7 @@
       "index",
       "cms",
       "tokens",
-      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 04t18 771z"
+      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 04t22 505z"
     ],
     "c": "docs"
   },
@@ -10225,7 +10188,7 @@
       "index",
       "core",
       "debug",
-      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 04t18 094z"
+      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 04t22 173z"
     ],
     "c": "docs"
   },
@@ -10611,7 +10574,7 @@
       "index",
       "core",
       "safari",
-      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 04t18 094z"
+      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 04t22 173z"
     ],
     "c": "docs"
   },
@@ -10827,7 +10790,7 @@
       "getters.ts",
       "core",
       "store",
-      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 312x 1103x 2457x 1661x 1806x"
+      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 312x 1103x 2457x 1661x 1808x"
     ],
     "c": "docs"
   },
@@ -11180,7 +11143,7 @@
       "core",
       "tokens",
       "canvas",
-      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 04t18"
+      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 04t22"
     ],
     "c": "docs"
   },
@@ -14412,7 +14375,7 @@
       "core",
       "utils",
       "burn",
-      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 94031x 79100x 78630x 78580x file"
+      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 98138x 82520x 82046x 81999x file"
     ],
     "c": "docs"
   },
@@ -14569,7 +14532,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 327x 2803x 2797x 16x 2781x"
+      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 327x 2834x 2828x 16x 2812x"
     ],
     "c": "docs"
   },
@@ -14599,7 +14562,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 945x 21x 1928x 208x"
+      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 946x 21x 1929x 208x"
     ],
     "c": "docs"
   },
@@ -15938,7 +15901,7 @@
       "index",
       "core",
       "utils",
-      "code coverage report for core utils summary sorter background image url sort arrow sprite png all files 100 statements 724 branches 634 functions 150 lines 630 press the next uncovered block previous filter file aspect dom media notify"
+      "code coverage report for core utils summary sorter background image url sort arrow sprite png all files 100 statements 726 branches 634 functions 151 lines 632 press the next uncovered block previous filter file aspect dom media notify"
     ],
     "c": "docs"
   },
@@ -16243,7 +16206,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion route warmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 14x 28x 24x 18x 17x 15x"
+      "code coverage report for core utils motion route warmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 14x 28x 24x 23x 18x 17x"
     ],
     "c": "docs"
   },
@@ -16288,7 +16251,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 390x 16367x 16366x"
+      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 390x 16369x 16368x"
     ],
     "c": "docs"
   },
@@ -16303,7 +16266,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 165x 2187x 847x file"
+      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 165x 2176x 836x file"
     ],
     "c": "docs"
   },
@@ -16393,7 +16356,7 @@
       "utils",
       "perf",
       "stats",
-      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 138x 137x file"
+      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 128x 127x file"
     ],
     "c": "docs"
   },
@@ -16505,7 +16468,7 @@
       "schema.ts",
       "core",
       "utils",
-      "code coverage report for core utils schema summary sorter background image url sort arrow sprite png all files 100 statements 180 branches 281 functions lines 161 press the next uncovered block previous filter 101 102 103 104 105 106 107"
+      "code coverage report for core utils schema summary sorter background image url sort arrow sprite png all files 100 statements 182 branches 281 functions lines 163 press the next uncovered block previous filter 101 102 103 104 105 106 107"
     ],
     "c": "docs"
   },
@@ -16742,7 +16705,7 @@
       "coverage-core",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10678 branches 5832 functions 1483 lines 9707 press the next uncovered block previous filter file core 480 309 440 browser debug"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10680 branches 5832 functions 1484 lines 9709 press the next uncovered block previous filter file core 480 309 440 browser debug"
     ],
     "c": "docs"
   },
@@ -16897,7 +16860,7 @@
       "coverage-docs",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 907 branches 468 functions 233 lines 814 press the next uncovered block previous filter file docs tsx 279 153 260 copy guard nav"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 909 branches 470 functions 234 lines 816 press the next uncovered block previous filter file docs tsx 279 153 260 copy guard nav"
     ],
     "c": "docs"
   },
@@ -18918,7 +18881,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 16x 15x 11x 13x"
+      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 17x 16x 12x 13x"
     ],
     "c": "docs"
   },
@@ -19156,7 +19119,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 265x"
+      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 176x"
     ],
     "c": "docs"
   },
@@ -21285,7 +21248,7 @@
       "index",
       "views",
       "animations",
-      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t18"
+      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t22"
     ],
     "c": "docs"
   },
@@ -21411,7 +21374,7 @@
       "index",
       "views",
       "legal",
-      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t18 301z"
+      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t22 399z"
     ],
     "c": "docs"
   },
@@ -21537,7 +21500,7 @@
       "modal-dom.tsx",
       "views",
       "project",
-      "code coverage report for views project modal dom tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 170x 57x 55x 31x 35x 113x"
+      "code coverage report for views project modal dom tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 169x 55x 53x 30x 34x 114x"
     ],
     "c": "docs"
   },
@@ -21600,7 +21563,7 @@
       "index",
       "views",
       "search",
-      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t18 301z"
+      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 04t22 399z"
     ],
     "c": "docs"
   },
@@ -32404,6 +32367,22 @@
     "c": "docs"
   },
   {
+    "p": "/docs/docs/api/shared/scripts/docs/canonicalize-typedoc-links.md",
+    "t": "Canonicalize Typedoc Links",
+    "d": "Documentation — Canonicalize Typedoc Links",
+    "k": [
+      "docs",
+      "docs",
+      "canonicalize-typedoc-links",
+      "api",
+      "shared",
+      "scripts",
+      "docs",
+      "shared scripts docs canonicalize typedoc links mjs members canonicalizemarkdownlink canonicalizemarkdownlinks canonicalizetypedoclinks rewrites markdown the portal canonical source src surface boot surfaces what user sees first each bundle"
+    ],
+    "c": "docs"
+  },
+  {
     "p": "/docs/docs/api/shared/scripts/docs/gen-docs.md",
     "t": "Gen Docs",
     "d": "Documentation — Gen Docs",
@@ -32415,7 +32394,7 @@
       "shared",
       "scripts",
       "docs",
-      "shared scripts docs gen mjs members walk jsdocblocks doclines parsedoc membername short esc areameta generates api from the jsdoc across workspace source src surface boot surfaces what user sees first each bundle recursively collects tsx"
+      "shared scripts docs gen mjs members walk jsdocblocks doclines parsedoc membername short esc areameta portablepath generates api from the jsdoc across workspace source src surface boot surfaces what user sees first each bundle recursively"
     ],
     "c": "docs"
   },
@@ -47264,6 +47243,22 @@
     "c": "docs"
   },
   {
+    "p": "/docs/docs/jsdocs/shared/scripts/docs/canonicalize-typedoc-links.md",
+    "t": "Canonicalize Typedoc Links",
+    "d": "Documentation — Canonicalize Typedoc Links",
+    "k": [
+      "docs",
+      "docs",
+      "canonicalize-typedoc-links",
+      "jsdocs",
+      "shared",
+      "scripts",
+      "docs",
+      "shared scripts docs canonicalize typedoc links mjs members canonicalizemarkdownlink canonicalizemarkdownlinks canonicalizetypedoclinks rewrites markdown the portal canonical source src surface boot surfaces what user sees first each bundle"
+    ],
+    "c": "docs"
+  },
+  {
     "p": "/docs/docs/jsdocs/shared/scripts/docs/gen-docs.md",
     "t": "Gen Docs",
     "d": "Documentation — Gen Docs",
@@ -47275,7 +47270,7 @@
       "shared",
       "scripts",
       "docs",
-      "shared scripts docs gen mjs members walk jsdocblocks doclines parsedoc membername short esc areameta generates api from the jsdoc across workspace source src surface boot surfaces what user sees first each bundle recursively collects tsx"
+      "shared scripts docs gen mjs members walk jsdocblocks doclines parsedoc membername short esc areameta portablepath generates api from the jsdoc across workspace source src surface boot surfaces what user sees first each bundle recursively"
     ],
     "c": "docs"
   },
@@ -59661,7 +59656,7 @@
       "patches",
       "carousel-media",
       "functions",
-      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide element node own tree and host safaripatchableel types interfaces"
+      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide _element node own tree and host element safaripatchableel types"
     ],
     "c": "docs"
   },
@@ -78089,7 +78084,7 @@
       "burn",
       "types",
       "interfaces",
-      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match extends element string"
+      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match _extends_ element string"
     ],
     "c": "docs"
   },
@@ -92092,7 +92087,7 @@
       "setup",
       "scene-setup",
       "functions",
-      "parameters three orbitcontrols returns luiskr com readme experiments earth playground setup scene setupscenecamera function void defined perspective camera orbit controls earthstate runtime state interfaces __module typeof"
+      "parameters three orbitcontrols returns luiskr com readme experiments earth playground setup scene setupscenecamera function void defined perspective camera orbit controls earthstate runtime state interfaces __module _typeof_"
     ],
     "c": "docs"
   },
@@ -96595,7 +96590,7 @@
       "engine",
       "materials",
       "functions",
-      "type parameters opts returns luiskr com readme experiments star field engine materials matparams function defined copy without keys whose value undefined safe spread into any material parameter object extends record string unknown possibly"
+      "type parameters opts returns luiskr com readme experiments star field engine materials matparams function defined copy without keys whose value undefined safe spread into any material parameter object _extends_ record string unknown"
     ],
     "c": "docs"
   },
@@ -125453,6 +125448,20 @@
     "c": "docs"
   },
   {
+    "p": "/docs/shared/scripts/docs/canonicalize-typedoc-links.mjs",
+    "t": "Canonicalize Typedoc Links",
+    "d": "Shared Module — Canonicalize Typedoc Links",
+    "k": [
+      "shared",
+      "source",
+      "canonicalize-typedoc-links",
+      "scripts",
+      "docs",
+      "file canonicalize typedoc links mjs description rewrites markdown the docs portal canonical public path form emits physical module casing shared src app while scan lowercases every directory segment and preserves only name running this"
+    ],
+    "c": "docs"
+  },
+  {
     "p": "/docs/shared/scripts/docs/gen-docs.mjs",
     "t": "Gen Docs",
     "d": "Shared Module — Gen Docs",
@@ -132411,69 +132420,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/models",
-    "t": "Models",
-    "d": "",
-    "k": ["docs", "models", "/docs/website/public/models"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/models/diagram-cost.onnx",
-    "t": "Diagram Cost",
-    "d": "Website Module — Diagram Cost",
-    "k": [
-      "website",
-      "source",
-      "diagram-cost",
-      "public",
-      "models",
-      "luiskr com gen onnx models features matmul_mm matmul add_s add cost relu_cost relu diagram"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/models/frametime.onnx",
-    "t": "Frametime",
-    "d": "Website Module — Frametime",
-    "k": [
-      "website",
-      "source",
-      "frametime",
-      "public",
-      "models",
-      "luiskr com gen onnx models features mm1 matmul_mm1 matmul add_s1 add relu_h relu mm2 matmul_mm2 add_ms frametime w1j 33s b1j w2j b2j"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/models/intent.onnx",
-    "t": "Intent",
-    "d": "Website Module — Intent",
-    "k": [
-      "website",
-      "source",
-      "intent",
-      "public",
-      "models",
-      "luiskr com gen onnx models features matmul_mm matmul prob sigmoid_prob sigmoid intent"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/models/superres-2x.onnx",
-    "t": "Superres 2x",
-    "d": "Website Module — Superres 2x",
-    "k": [
-      "website",
-      "source",
-      "superres-2x",
-      "public",
-      "models",
-      "luiskr com gen onnx models sub conv_sub conv kernel_shapeb padsb stridesb depthtospace_hr depthtospace blocksize mode crd superres cwj cbj0 w2b"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/ort",
     "t": "Ort",
     "d": "",
@@ -132495,13 +132441,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/ort/ort-wasm-simd-threaded.asyncify.wasm",
-    "t": "Ort Wasm Simd Threaded.asyncify",
-    "d": "Website Module — Ort Wasm Simd Threaded.asyncify",
-    "k": ["website", "source", "ort-wasm-simd-threaded.asyncify", "public", "ort"],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/ort/ort-wasm-simd-threaded.jsep.mjs",
     "t": "Ort Wasm Simd Threaded.jsep",
     "d": "Website Module — Ort Wasm Simd Threaded.jsep",
@@ -132516,24 +132455,10 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/ort/ort-wasm-simd-threaded.jsep.wasm",
-    "t": "Ort Wasm Simd Threaded.jsep",
-    "d": "Website Module — Ort Wasm Simd Threaded.jsep",
-    "k": ["website", "source", "ort-wasm-simd-threaded.jsep", "public", "ort"],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/ort/ort-wasm-simd-threaded.mjs",
     "t": "Ort Wasm Simd Threaded",
     "d": "Website Module — Ort Wasm Simd Threaded",
     "k": ["website", "source", "ort-wasm-simd-threaded", "public", "ort", "function buffer var"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/ort/ort-wasm-simd-threaded.wasm",
-    "t": "Ort Wasm Simd Threaded",
-    "d": "Website Module — Ort Wasm Simd Threaded",
-    "k": ["website", "source", "ort-wasm-simd-threaded", "public", "ort"],
     "c": "docs"
   },
   {
@@ -132581,21 +132506,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/burger/luiskr_burger_bg.wasm",
-    "t": "Luiskr_burger_bg",
-    "d": "Website Module — Luiskr_burger_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_burger_bg",
-      "public",
-      "wasm",
-      "burger",
-      "asm luiskr_burger_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/burger/luiskr_burger_bg.wasm.d.ts",
     "t": "Luiskr_burger_bg.wasm.d",
     "d": "Website Module — Luiskr_burger_bg.wasm.d",
@@ -132637,21 +132547,6 @@
     "t": "Luiskr_burn",
     "d": "Website Module — Luiskr_burn",
     "k": ["website", "source", "luiskr_burn", "public", "wasm", "burn", "self types luiskr_burn"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/burn/luiskr_burn_bg.wasm",
-    "t": "Luiskr_burn_bg",
-    "d": "Website Module — Luiskr_burn_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_burn_bg",
-      "public",
-      "wasm",
-      "burn",
-      "asm luiskr_burn_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
     "c": "docs"
   },
   {
@@ -132703,21 +132598,6 @@
       "wasm",
       "close-button",
       "self types luiskr_close_button"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/close-button/luiskr_close_button_bg.wasm",
-    "t": "Luiskr_close_button_bg",
-    "d": "Website Module — Luiskr_close_button_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_close_button_bg",
-      "public",
-      "wasm",
-      "close-button",
-      "asm luiskr_close_button_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
     ],
     "c": "docs"
   },
@@ -132774,21 +132654,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/corner-brackets/luiskr_corner_brackets_bg.wasm",
-    "t": "Luiskr_corner_brackets_bg",
-    "d": "Website Module — Luiskr_corner_brackets_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_corner_brackets_bg",
-      "public",
-      "wasm",
-      "corner-brackets",
-      "asm luiskr_corner_brackets_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/corner-brackets/luiskr_corner_brackets_bg.wasm.d.ts",
     "t": "Luiskr_corner_brackets_bg.wasm.d",
     "d": "Website Module — Luiskr_corner_brackets_bg.wasm.d",
@@ -132837,21 +132702,6 @@
       "wasm",
       "diagram",
       "self types luiskr_diagram"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/diagram/luiskr_diagram_bg.wasm",
-    "t": "Luiskr_diagram_bg",
-    "d": "Website Module — Luiskr_diagram_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_diagram_bg",
-      "public",
-      "wasm",
-      "diagram",
-      "asm luiskr_diagram_bg __wbindgen_generic_0000000000000001 memory render_diagram __abort_handler __instance_terminated __wbindgen_add_to_stack_pointer __wbindgen_export __wbindgen_export2 __wbindgen_export3 krj tja irj a0j a9f ja0 a6a a7a"
     ],
     "c": "docs"
   },
@@ -132908,21 +132758,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/divider-sheen/luiskr_divider_sheen_bg.wasm",
-    "t": "Luiskr_divider_sheen_bg",
-    "d": "Website Module — Luiskr_divider_sheen_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_divider_sheen_bg",
-      "public",
-      "wasm",
-      "divider-sheen",
-      "asm luiskr_divider_sheen_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/divider-sheen/luiskr_divider_sheen_bg.wasm.d.ts",
     "t": "Luiskr_divider_sheen_bg.wasm.d",
     "d": "Website Module — Luiskr_divider_sheen_bg.wasm.d",
@@ -132964,21 +132799,6 @@
     "t": "Luiskr_flag",
     "d": "Website Module — Luiskr_flag",
     "k": ["website", "source", "luiskr_flag", "public", "wasm", "flag", "self types luiskr_flag"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/flag/luiskr_flag_bg.wasm",
-    "t": "Luiskr_flag_bg",
-    "d": "Website Module — Luiskr_flag_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_flag_bg",
-      "public",
-      "wasm",
-      "flag",
-      "asm luiskr_flag_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
     "c": "docs"
   },
   {
@@ -133030,21 +132850,6 @@
       "wasm",
       "genie",
       "self types luiskr_genie"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/genie/luiskr_genie_bg.wasm",
-    "t": "Luiskr_genie_bg",
-    "d": "Website Module — Luiskr_genie_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_genie_bg",
-      "public",
-      "wasm",
-      "genie",
-      "asm luiskr_genie_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
     ],
     "c": "docs"
   },
@@ -133116,21 +132921,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/glitch/luiskr_glitch_bg.wasm",
-    "t": "Luiskr_glitch_bg",
-    "d": "Website Module — Luiskr_glitch_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_glitch_bg",
-      "public",
-      "wasm",
-      "glitch",
-      "asm luiskr_glitch_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/glitch/luiskr_glitch_bg.wasm.d.ts",
     "t": "Luiskr_glitch_bg.wasm.d",
     "d": "Website Module — Luiskr_glitch_bg.wasm.d",
@@ -133179,21 +132969,6 @@
       "wasm",
       "markdown",
       "self types luiskr_markdown"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/markdown/luiskr_markdown_bg.wasm",
-    "t": "Luiskr_markdown_bg",
-    "d": "Website Module — Luiskr_markdown_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_markdown_bg",
-      "public",
-      "wasm",
-      "markdown",
-      "asm memory markdown_to_html __abort_handler __instance_terminated __wbindgen_add_to_stack_pointer __wbindgen_export __wbindgen_export2 __wbindgen_export3 wxz ade 7777777777777777777 7777777777777 777777777777777777777777777777"
     ],
     "c": "docs"
   },
@@ -133250,21 +133025,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/media/luiskr_media_bg.wasm",
-    "t": "Luiskr_media_bg",
-    "d": "Website Module — Luiskr_media_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_media_bg",
-      "public",
-      "wasm",
-      "media",
-      "asm luiskr_media_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/media/luiskr_media_bg.wasm.d.ts",
     "t": "Luiskr_media_bg.wasm.d",
     "d": "Website Module — Luiskr_media_bg.wasm.d",
@@ -133313,21 +133073,6 @@
       "wasm",
       "menu-background",
       "self types luiskr_menu_background"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/menu-background/luiskr_menu_background_bg.wasm",
-    "t": "Luiskr_menu_background_bg",
-    "d": "Website Module — Luiskr_menu_background_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_menu_background_bg",
-      "public",
-      "wasm",
-      "menu-background",
-      "asm luiskr_menu_background_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
     ],
     "c": "docs"
   },
@@ -133384,21 +133129,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/ring-sheen/luiskr_ring_sheen_bg.wasm",
-    "t": "Luiskr_ring_sheen_bg",
-    "d": "Website Module — Luiskr_ring_sheen_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_sheen_bg",
-      "public",
-      "wasm",
-      "ring-sheen",
-      "asm luiskr_ring_sheen_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/ring-sheen/luiskr_ring_sheen_bg.wasm.d.ts",
     "t": "Luiskr_ring_sheen_bg.wasm.d",
     "d": "Website Module — Luiskr_ring_sheen_bg.wasm.d",
@@ -133447,21 +133177,6 @@
       "wasm",
       "scene3d",
       "self types luiskr_scene3d"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/scene3d/luiskr_scene3d_bg.wasm",
-    "t": "Luiskr_scene3d_bg",
-    "d": "Website Module — Luiskr_scene3d_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_scene3d_bg",
-      "public",
-      "wasm",
-      "scene3d",
-      "asm luiskr_scene3d_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
     ],
     "c": "docs"
   },
@@ -133518,21 +133233,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/switch-slider/luiskr_switch_slider_bg.wasm",
-    "t": "Luiskr_switch_slider_bg",
-    "d": "Website Module — Luiskr_switch_slider_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_switch_slider_bg",
-      "public",
-      "wasm",
-      "switch-slider",
-      "asm luiskr_switch_slider_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/switch-slider/luiskr_switch_slider_bg.wasm.d.ts",
     "t": "Luiskr_switch_slider_bg.wasm.d",
     "d": "Website Module — Luiskr_switch_slider_bg.wasm.d",
@@ -133585,21 +133285,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/text-draw/luiskr_text_draw_bg.wasm",
-    "t": "Luiskr_text_draw_bg",
-    "d": "Website Module — Luiskr_text_draw_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_text_draw_bg",
-      "public",
-      "wasm",
-      "text-draw",
-      "asm luiskr_text_draw_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/text-draw/luiskr_text_draw_bg.wasm.d.ts",
     "t": "Luiskr_text_draw_bg.wasm.d",
     "d": "Website Module — Luiskr_text_draw_bg.wasm.d",
@@ -133648,21 +133333,6 @@
       "wasm",
       "theme-slider",
       "self types luiskr_theme_slider"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/theme-slider/luiskr_theme_slider_bg.wasm",
-    "t": "Luiskr_theme_slider_bg",
-    "d": "Website Module — Luiskr_theme_slider_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_theme_slider_bg",
-      "public",
-      "wasm",
-      "theme-slider",
-      "asm luiskr_theme_slider_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
     ],
     "c": "docs"
   },
