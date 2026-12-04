@@ -35921,7 +35921,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/reports/a11y-baseline.json</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/reports/a11y-checker.json</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/reports/axe-report.json</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/reports/chunk-budget.json</loc>
     <priority>0.7</priority>
   </url>
   <url>

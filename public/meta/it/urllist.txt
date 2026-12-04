@@ -8774,7 +8774,10 @@ https://luiskr.com/docs/local-modules/sprintf-js/README.md
 https://luiskr.com/docs/local-modules/sprintf-js/index.js
 https://luiskr.com/docs/local-modules/sprintf-js/package.json
 https://luiskr.com/docs/reports
+https://luiskr.com/docs/reports/a11y-baseline.json
+https://luiskr.com/docs/reports/a11y-checker.json
 https://luiskr.com/docs/reports/axe-report.json
+https://luiskr.com/docs/reports/chunk-budget.json
 https://luiskr.com/docs/reports/console-scan.json
 https://luiskr.com/docs/reports/gate-result.json
 https://luiskr.com/docs/reports/mythos-report.json

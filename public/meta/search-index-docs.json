@@ -47012,7 +47012,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build mjs members runnode runyarn runasync production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal output param string"
+      "shared scripts build mjs members runnode runasync production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal output param string path"
     ],
     "c": "docs"
   },
@@ -47188,7 +47188,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build predeploy mjs members runnode runyarn firebase hosting chain the quality gate that source src surface boot surfaces what user sees first each bundle runs local node script with inherited terminal output param string"
+      "shared scripts build predeploy mjs members runnode firebase hosting chain the quality gate that source src surface boot surfaces what user sees first each bundle runs local node script with inherited terminal output param string path"
     ],
     "c": "docs"
   },
@@ -48050,7 +48050,7 @@
       "shared",
       "scripts",
       "verify",
-      "shared scripts verify a11y checker mjs members gating_levels baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample canonicalroutes servedist source src surface boot surfaces what the user sees first each"
+      "shared scripts verify a11y checker mjs members gating_levels shadow_xpath_marker shadow_unreliable_rules isshadowunreliablefinding baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample canonicalroutes"
     ],
     "c": "docs"
   },
@@ -59661,7 +59661,7 @@
       "patches",
       "carousel-media",
       "functions",
-      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide element node own tree and host safaripatchableel types interfaces"
+      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide _element node own tree and host element safaripatchableel types"
     ],
     "c": "docs"
   },
@@ -78089,7 +78089,7 @@
       "burn",
       "types",
       "interfaces",
-      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match extends element string"
+      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match _extends_ element string"
     ],
     "c": "docs"
   },
@@ -124810,6 +124810,25 @@
     "c": "docs"
   },
   {
+    "p": "/docs/reports/a11y-baseline.json",
+    "t": "A11y Baseline",
+    "d": "Quality Reports — A11y Baseline",
+    "k": [
+      "reports",
+      "reports",
+      "a11y-baseline",
+      "style_color_misuse element_tabbable_visible element_tabbable_unobscured style_focus_visible input_label_visible text_block_heading text_contrast_sufficient heading_content_exists text_sensory_misuse aria_keyboard_handler_exists"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/reports/a11y-checker.json",
+    "t": "A11y Checker",
+    "d": "Quality Reports — A11y Checker",
+    "k": ["reports", "reports", "a11y-checker"],
+    "c": "docs"
+  },
+  {
     "p": "/docs/reports/axe-report.json",
     "t": "Axe Report",
     "d": "Quality Reports — Axe Report",
@@ -124818,6 +124837,18 @@
       "reports",
       "axe-report",
       "generatedat engine totals violations criticalorserious incomplete passes surfaces surface impact description nodes"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/reports/chunk-budget.json",
+    "t": "Chunk Budget",
+    "d": "Quality Reports — Chunk Budget",
+    "k": [
+      "reports",
+      "reports",
+      "chunk-budget",
+      "budgets css preferred scanned violations exempted file size kind generatedat"
     ],
     "c": "docs"
   },
@@ -124860,7 +124891,7 @@
       "reports",
       "reports",
       "snyk-report",
-      "generatedat scanner totals critical high moderate low info total failseverities exceptions package advisory severity justification review vulnerabilities"
+      "generatedat scanner totals critical high moderate low info total failseverities exceptions package advisory severity justification review vulnerabilities packagename advisoryid title from range fixedin isupgradable ispatchable exploit url"
     ],
     "c": "docs"
   },
@@ -126200,7 +126231,7 @@
       "a11y-checker",
       "scripts",
       "verify",
-      "file scripts verify a11y checker mjs ibm equal access accessibility pass over every emitted page dist the drives real headless chrome via puppeteer custom elements render and shadow dom fully evaluated this production complement happy axe"
+      "file scripts verify a11y checker mjs ibm equal access accessibility pass over every emitted page dist the drives real headless chrome via puppeteer custom elements render production dom runtime complement happy axe governance suite shared"
     ],
     "c": "docs"
   },
