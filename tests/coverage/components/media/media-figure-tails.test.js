@@ -839,13 +839,20 @@ describe('media figure modal + mount tails', () => {
     }
 
     setMediaPageTitle(TEST_TEXT.HEADING, watchTitle, projectTitle)
-    setMediaPageTitle(TEST_TEXT.SECOND, watchTitle, projectTitle)
+
+    expect(document.title).toBe(watchTitle)
+    expect(document.head.querySelector(QUERY_STRINGS.META_OG_TITLE)?.content).toBe(watchTitle)
+
+    const nextProjectTitle = `${TEST_TEXT.LUIS_KROTZ} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.SECOND}`
+
+    setMediaPageTitle(TEST_TEXT.SECOND, watchTitle, nextProjectTitle)
     restoreMediaPageTitle()
 
-    expect(document.title).toBe(projectTitle)
-    expect(document.head.querySelector(QUERY_STRINGS.META_OG_TITLE)?.content).toBe(projectTitle)
-    expect(document.head.querySelector(QUERY_STRINGS.META_TW_TITLE)?.content).toBe(projectTitle)
-    expect(document.head.querySelector(QUERY_STRINGS.META_DC_TITLE)?.content).toBe(projectTitle)
+    expect(document.title).toBe(nextProjectTitle)
+
+    expect(document.head.querySelector(QUERY_STRINGS.META_OG_TITLE)?.content).toBe(nextProjectTitle)
+    expect(document.head.querySelector(QUERY_STRINGS.META_TW_TITLE)?.content).toBe(nextProjectTitle)
+    expect(document.head.querySelector(QUERY_STRINGS.META_DC_TITLE)?.content).toBe(nextProjectTitle)
 
     document.head.querySelector(QUERY_STRINGS.META_OG_TITLE)?.remove()
     document.head.querySelector(QUERY_STRINGS.META_TW_TITLE)?.remove()

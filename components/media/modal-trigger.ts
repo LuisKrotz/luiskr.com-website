@@ -37,6 +37,17 @@ export const restoreMediaModalTrigger = (): void => {
   _trigger = null
 }
 
+/** Writes the active document title into the tab and title-bearing social/DC metadata. */
+const writeMediaTitle = (title: string): void => {
+  document.title = title
+
+  setMetaContent(QUERY_STRINGS.META_OG_TITLE, title)
+
+  setMetaContent(QUERY_STRINGS.META_TW_TITLE, title)
+
+  setMetaContent(QUERY_STRINGS.META_DC_TITLE, title)
+}
+
 /**
  * Appends the media label to document.title while its deep-link URL is
  * in the address bar — a /portfolio/<p>/<media> URL names its own asset
@@ -54,9 +65,16 @@ export const setMediaPageTitle = (
 ): void => {
   if (!label) return
 
-  if (_pageTitle === null) _pageTitle = projectTitle || document.title
+  // A project-scoped open is authoritative: navigation away can bypass
+  // modal teardown, so keeping the first parked title across projects
+  // would restore the wrong page later.
+  if (projectTitle) {
+    _pageTitle = projectTitle
+  } else if (_pageTitle === null) {
+    _pageTitle = document.title
+  }
 
-  document.title = watchTitle || `${_pageTitle} ${CHAR_STRINGS.PIPE_SEP} ${label}`
+  writeMediaTitle(watchTitle || `${_pageTitle} ${CHAR_STRINGS.PIPE_SEP} ${label}`)
 }
 
 /**
@@ -66,13 +84,7 @@ export const setMediaPageTitle = (
 export const restoreMediaPageTitle = (): void => {
   if (_pageTitle === null) return
 
-  document.title = _pageTitle
-
-  setMetaContent(QUERY_STRINGS.META_OG_TITLE, document.title)
-
-  setMetaContent(QUERY_STRINGS.META_TW_TITLE, document.title)
-
-  setMetaContent(QUERY_STRINGS.META_DC_TITLE, document.title)
+  writeMediaTitle(_pageTitle)
 
   _pageTitle = null
 }
