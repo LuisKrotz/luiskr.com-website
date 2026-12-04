@@ -408,7 +408,8 @@ function renderIndex(host: CardStack, prevText: string, nextText: string) {
                           GENERIC_DIMENSIONS.DEFAULT_HEIGHT
                         )
                   }
-                  alt={ATTR_VALUES.EMPTY}
+                  alt={item.label || item.title || item.link || ATTR_VALUES.EMPTY}
+                  aria-hidden={ATTR_VALUES.TRUE}
                   loading={MEDIA_ATTRS.LOADING_LAZY}
                   decoding={MEDIA_ATTRS.DECODING_ASYNC}
                   width={GENERIC_DIMENSIONS.DEFAULT_WIDTH}

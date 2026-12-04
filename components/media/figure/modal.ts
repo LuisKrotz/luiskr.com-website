@@ -140,11 +140,16 @@ export function openMediaModal(c: MediaFigure, originFigure?: MediaFigure): void
 
     const newPath = `${basePath}${ROUTE_PATHS.ROOT}${slug}`
 
-    if (window.location.pathname !== newPath) {
+    const pathChanged = window.location.pathname !== newPath
+
+    if (pathChanged) {
       window.history.replaceState({}, ATTR_VALUES.EMPTY, newPath)
     }
 
-    // The URL is now the media's own watch page — the title names it.
-    setMediaPageTitle(c.label)
+    // A freshly rewritten URL is now the media's own watch page — the
+    // title names it. Auto-opening an already deep-linked asset leaves the
+    // watch-page title set by the project view intact instead of appending
+    // the same label twice.
+    if (pathChanged) setMediaPageTitle(c.label)
   }
 }

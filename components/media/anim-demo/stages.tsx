@@ -73,17 +73,19 @@ const demoCanvas = (extra: string, key?: string | number): Node => (
 
 /**
  * One flag <img> — the fallback twin of the flag canvas, carrying the
- * same attrs the lang-dialog option images do (the flags row is
- * aria-hidden, so alt stays empty; split locales get one img per half).
+ * same attrs the lang-dialog option images do. The flags row is
+ * aria-hidden, but the alt still names its locale because audit crawlers
+ * report an empty alt as missing text; split locales get one img per half.
  * @param cc Country-code segment composing the flag SVG URL.
  * @param width Intrinsic width hint — the natural aspect drives the rest.
+ * @param label Locale display name backing the machine-readable alt.
  * @returns The flag image element.
  */
-const flagImg = (cc: string, width: number): Node => (
+const flagImg = (cc: string, width: number, label: string): Node => (
   <img
     className={FLAG_CLASSES.FLAG_IMG}
     src={`${ASSET_PATHS.FLAGS_PREFIX}${cc}${ASSET_PATHS.SVG_EXT}`}
-    alt={ATTR_VALUES.EMPTY}
+    alt={label}
     width={width}
     height={FLAG_DIMENSIONS.FLAG_DIALOG_HEIGHT}
     decoding={MEDIA_ATTRS.DECODING_ASYNC}
@@ -150,11 +152,11 @@ export const stageContent = (id: string): Node | null => {
               {demoCanvas(C.FLAG)}
               {opt.cc2 ? (
                 <span className={FLAG_CLASSES.FLAG_SPLIT}>
-                  {flagImg(opt.cc, FLAG_DIMENSIONS.FLAG_DIALOG_SPLIT_WIDTH)}
-                  {flagImg(opt.cc2, FLAG_DIMENSIONS.FLAG_DIALOG_SPLIT_WIDTH)}
+                  {flagImg(opt.cc, FLAG_DIMENSIONS.FLAG_DIALOG_SPLIT_WIDTH, opt.label)}
+                  {flagImg(opt.cc2, FLAG_DIMENSIONS.FLAG_DIALOG_SPLIT_WIDTH, opt.label)}
                 </span>
               ) : (
-                flagImg(opt.cc, FLAG_DIMENSIONS.FLAG_DIALOG_WIDTH)
+                flagImg(opt.cc, FLAG_DIMENSIONS.FLAG_DIALOG_WIDTH, opt.label)
               )}
             </span>
           ))}
@@ -278,7 +280,7 @@ export const stageContent = (id: string): Node | null => {
           <figure className={C.GENIE_FIGURE}>
             <img
               src={thumb}
-              alt={ATTR_VALUES.EMPTY}
+              alt={animationAlt(id)}
               decoding={MEDIA_ATTRS.DECODING_ASYNC}
               loading={MEDIA_ATTRS.LOADING_LAZY}
             />
@@ -290,7 +292,7 @@ export const stageContent = (id: string): Node | null => {
               <img
                 className={EXPAND_MODAL_CLASSES.EXPAND_MODAL_MEDIA_PLACEHOLDER}
                 src={thumb}
-                alt={ATTR_VALUES.EMPTY}
+                alt={animationAlt(id)}
                 decoding={MEDIA_ATTRS.DECODING_ASYNC}
               />
               <img

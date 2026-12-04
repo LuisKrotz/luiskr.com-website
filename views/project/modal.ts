@@ -6,10 +6,12 @@
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { MODAL_CLASSES } from '@core/tokens/classes/modal.js'
 import { MODAL_MUTATIONS } from '@core/tokens/events/mutations.js'
-import { ROUTE_PATHS } from '@core/tokens/routes.js'
+import { BASE_TITLE, ROUTE_PATHS } from '@core/tokens/routes.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import store from '@core/store.js'
 import { mediaSlugSeq, buildMediaUrls, slugify } from '@core/utils/index.js'
+import { mediaTitleFor, toMetaDescription } from '@core/utils/string.js'
 import { setMediaPageTitle } from '@website/components/media/modal-trigger.js'
 import router from '@core/router/router.js'
 import type { ViewProject } from './Project.js'
@@ -24,12 +26,14 @@ import type { ProjectMediaItem } from './types.js'
  * @param label The resolved media label (both match passes require a
  * truthy label, so the empty fallback lives at the row builder).
  * @param item The matched project media item.
+ * @param projectTitle Project display title used for media watch pages.
  */
 const openModalForItem = (
   storage: string,
   folder: string,
   label: string,
-  item: ProjectMediaItem
+  item: ProjectMediaItem,
+  projectTitle?: string
 ): void => {
   const { source, thumb, isVideo } = buildMediaUrls(storage, folder, item)
 
@@ -52,8 +56,17 @@ const openModalForItem = (
     },
   })
 
-  // The route is the media's own watch page — the title names its asset.
-  setMediaPageTitle(label)
+  // Rewrite, never append: same-project media navigation starts from the
+  // previous asset's title, while an initial deep-linked load already has
+  // this exact value. The parked project title is what close restores.
+  if (projectTitle) {
+    const projectPageTitle = `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${projectTitle}`
+    const watchTitle = mediaTitleFor(toMetaDescription(projectTitle, 80), label, BASE_TITLE)
+
+    setMediaPageTitle(label, watchTitle, projectPageTitle)
+  } else {
+    setMediaPageTitle(label)
+  }
 }
 
 /**
@@ -77,6 +90,11 @@ export function checkAutoOpenModal(c: ViewProject): void {
   const seen = new Map<string, number>()
 
   const items: ProjectMediaItem[] = []
+
+  // The hero cover is the first <media-figure> in document order, before
+  // section assets — include it so its label consumes the first canonical
+  // slug slot exactly as figureSeqSlug/figureForUrl do.
+  if (c.translations.cover?.src) items.push(c.translations.cover)
 
   for (const section of c.translations.sections || []) {
     for (const group of section) {
@@ -106,7 +124,7 @@ export function checkAutoOpenModal(c: ViewProject): void {
   // later item's canonical slug.
   for (const { item, label, canonical } of rows) {
     if (canonical === slug) {
-      openModalForItem(storage, folder, label, item)
+      openModalForItem(storage, folder, label, item, c.translations.title)
       return
     }
   }
@@ -114,7 +132,7 @@ export function checkAutoOpenModal(c: ViewProject): void {
   // Pass 2 — legacy raw slugs; already-shared links keep resolving.
   for (const { item, label, raw, canonical } of rows) {
     if (canonical && raw === slug) {
-      openModalForItem(storage, folder, label, item)
+      openModalForItem(storage, folder, label, item, c.translations.title)
 
       // Canonicalize the address bar to the emitted slug — the raw
       // variant has no prerendered dist route and competing URLs split

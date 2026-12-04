@@ -599,7 +599,14 @@ describe('ViewSitemap', () => {
     }
 
     const real = globalThis.ResizeObserver
+    const realRaf = globalThis.requestAnimationFrame
+
     globalThis.ResizeObserver = RO
+    globalThis.requestAnimationFrame = (cb) => {
+      queueMicrotask(() => cb(0))
+
+      return 1
+    }
 
     el = new ViewSitemap()
     cleanup = mount(el)
@@ -607,8 +614,15 @@ describe('ViewSitemap', () => {
     expect(observed).toContain(el)
     expect(el._ro).not.toBeNull()
 
-    // The RO callback routes into _measureWall.
+    // The RO callback routes into _measureWall through the write-free rAF hop.
+    const measureSpy = jest.spyOn(el, '_measureWall')
+
     el._ro.cb()
+    el._ro.cb() // same-turn bursts coalesce into the queued rAF measure
+
+    await Promise.resolve()
+
+    expect(measureSpy).toHaveBeenCalledTimes(1)
     expect(el._wallW).toBe(0)
 
     el.onDestroy()
@@ -616,6 +630,7 @@ describe('ViewSitemap', () => {
     expect(el._ro).toBeNull()
 
     globalThis.ResizeObserver = real
+    globalThis.requestAnimationFrame = realRaf
     await flush()
   })
 

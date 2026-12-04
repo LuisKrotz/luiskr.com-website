@@ -19,7 +19,10 @@ import { GENIE_FALLBACK } from '@core/tokens/motion/genie.js'
 import { ROUTE_PATHS } from '@core/tokens/routes/paths.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
+import { SCHEMA_STRINGS } from '@core/tokens/strings/schema.js'
 import store from '@core/store.js'
+import { setMetaContent } from '@core/router/navigate.js'
 import { restoreMediaModalTrigger, restoreMediaPageTitle } from '../modal-trigger.js'
 import { startGenieClose } from './genie.js'
 import type { MediaExpanded } from '../MediaExpanded.js'
@@ -43,6 +46,10 @@ const teardownExpandedModal = (el: MediaExpanded): void => {
     const basePath = segments.slice(0, portIdx + 2).join(CHAR_STRINGS.SLASH)
 
     window.history.replaceState({}, ATTR_VALUES.EMPTY, basePath)
+
+    // The URL is the parent project again — undo the watch-page card type
+    // written when the media deep link resolved.
+    setMetaContent(QUERY_STRINGS.META_OG_TYPE, SCHEMA_STRINGS.SCHEMA_OG_ARTICLE)
   }
 
   // The media slug left the URL — the watch-page title leaves with it.
