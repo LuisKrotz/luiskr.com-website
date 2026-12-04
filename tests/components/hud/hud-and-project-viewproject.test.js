@@ -287,6 +287,28 @@ describe('ViewProject', () => {
     expect(store.getters.getModal()?.open).toBe(true)
     expect(store.getters.getModal()?.media?.source).toContain('second-dup')
 
+    // The hero cover is the first rendered media figure — its label owns
+    // the bare slug and pushes a duplicate section caption to `-2`.
+    el.translations = {
+      folder: 'vibra',
+      cover: { label: TEST_TEXT.HEADING, src: 'cover-first', isVideo: true, size: [800, 450] },
+      sections: [
+        [[{ label: TEST_TEXT.HEADING, src: 'second-dup', isVideo: false, size: [800, 450] }]],
+      ],
+    }
+
+    router.currentRoute = { params: { slug: 'sample-heading' } }
+    store.commit(MODAL_MUTATIONS.SET_MODAL, { open: false })
+    el.checkAutoOpenModal()
+
+    expect(store.getters.getModal()?.media?.source).toContain('cover-first')
+
+    router.currentRoute = { params: { slug: 'sample-heading-2' } }
+    store.commit(MODAL_MUTATIONS.SET_MODAL, { open: false })
+    el.checkAutoOpenModal()
+
+    expect(store.getters.getModal()?.media?.source).toContain('second-dup')
+
     router.currentRoute = prevRoute
 
     el.remove()

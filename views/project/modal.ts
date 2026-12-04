@@ -78,6 +78,11 @@ export function checkAutoOpenModal(c: ViewProject): void {
 
   const items: ProjectMediaItem[] = []
 
+  // The hero cover is the first <media-figure> in document order, before
+  // section assets — include it so its label consumes the first canonical
+  // slug slot exactly as figureSeqSlug/figureForUrl do.
+  if (c.translations.cover?.src) items.push(c.translations.cover)
+
   for (const section of c.translations.sections || []) {
     for (const group of section) {
       if (!Array.isArray(group) || typeof group[0] === TYPE_STRINGS.STRING) continue

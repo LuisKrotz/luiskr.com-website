@@ -219,6 +219,37 @@ describe('media figure modal + mount tails', () => {
     store.commit(MODAL_MUTATIONS.SET_MODAL, { open: false })
   })
 
+  test('openMediaModal leaves the precomputed watch-page title intact on an existing deep link', () => {
+    restoreMediaPageTitle()
+
+    const slug = slugify(TEST_TEXT.HEADING)
+    const deepPath = `${ROUTE_PATHS.PORTFOLIO}${TEST_PROJECTS.CICB}${ROUTE_PATHS.ROOT}${slug}`
+    const watchTitle = `${TEST_TEXT.HEADING} ${CHAR_STRINGS.PIPE_SEP} Project`
+
+    window.history.replaceState({}, '', deepPath)
+    document.title = watchTitle
+
+    const c = {
+      canExpand: true,
+      isVideo: false,
+      mediaSrc: TEST_URLS.IMG,
+      label: TEST_TEXT.HEADING,
+      mediaWidth: 800,
+      mediaHeight: 450,
+      getAttribute: (name) => (name === FORM_ATTRS.LABEL ? TEST_TEXT.HEADING : null),
+      getRootNode: () => ({ querySelectorAll: () => [c] }),
+      $: jest.fn(() => null),
+    }
+
+    openMediaModal(c)
+
+    expect(window.location.pathname).toBe(deepPath)
+    expect(document.title).toBe(watchTitle)
+
+    restoreMediaPageTitle()
+    store.commit(MODAL_MUTATIONS.SET_MODAL, { open: false })
+  })
+
   test('figureSeqSlug returns empty when the root is not queryable or the figure is absent', () => {
     window.history.replaceState({}, '', `${ROUTE_PATHS.PORTFOLIO}${TEST_PROJECTS.CICB}`)
 
