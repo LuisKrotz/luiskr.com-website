@@ -5,17 +5,17 @@
   <title>Luis Krötz</title>
   <link>https://luiskr.com/es/</link>
   <atom:link href="https://luiskr.com/es/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Hola, soy Luis. ingeniero de software enfocado en UX. Actualmente trabajo en Dell en el Dell Design System .</description>
+  <description>Hola, soy Luis. ingeniero de software enfocado en UX. Actualmente trabajo en Dell en el Dell Design System.</description>
   <language>es</language>
   <copyright>© 2026 Luis Krötz</copyright>
-  <lastBuildDate>Fri, 04 Dec 2026 23:35:59 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:40:55 GMT</lastBuildDate>
   <image><url>https://luiskr.com/assets/icons/share.png</url><title>Luis Krötz</title><link>https://luiskr.com/es/</link></image>
   <item>
     <title>Luis Krötz — Portfolio</title>
     <link>https://luiskr.com/es/</link>
     <guid isPermaLink="true">https://luiskr.com/es/</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Hola, soy Luis. ingeniero de software enfocado en UX. Actualmente trabajo en Dell en el Dell Design System .</description>
+    <description>Hola, soy Luis. ingeniero de software enfocado en UX. Actualmente trabajo en Dell en el Dell Design System.</description>
     <category>dell design system</category>
     <category>metcha</category>
     <category>melissa</category>
@@ -34,7 +34,7 @@
     <link>https://luiskr.com/es/acerca</link>
     <guid isPermaLink="true">https://luiskr.com/es/acerca</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Hola, soy Luis. ingeniero de software enfocado en UX. Actualmente trabajo en Dell en el Dell Design System .</description>
+    <description>Hola, soy Luis. ingeniero de software enfocado en UX. Actualmente trabajo en Dell en el Dell Design System.</description>
     <category>en la ufsm, entre los 40 mejores trabajos del 28.º jai</category>
     <category>premio cssda special kudos, otorgado a la primera versión de luiskr.com</category>
     <category>premio cssda innovation design, otorgado a la primera versión de luiskr.com</category>
@@ -72,7 +72,7 @@
     <link>https://luiskr.com/es/politica-de-privacidad</link>
     <guid isPermaLink="true">https://luiskr.com/es/politica-de-privacidad</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>En luiskr , accesible desde https://luiskr.com , una de mis principales prioridades es la privacidad de mis visitantes. Este documento de Política de Privacidad contiene los tipos de información que luiskr.com recoge y registra, y cómo la utilizo.</description>
+    <description>En luiskr, accesible desde https://luiskr.com, una de mis principales prioridades es la privacidad de mis visitantes. Este documento de Política de Privacidad contiene los tipos de información que luiskr.com recoge y registra, y cómo la utilizo.</description>
     <category>lo de siempre</category>
     <category>consentimiento</category>
     <category>información que recojo</category>
@@ -110,7 +110,7 @@
     <link>https://luiskr.com/es/terminos-de-uso</link>
     <guid isPermaLink="true">https://luiskr.com/es/terminos-de-uso</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>El sitio web luiskr.com, ubicado en luiskr.com , está bajo LICENCIA MIT. Luiskr.com fue creado por Luis Krötz; ciertas funciones del Sitio pueden estar sujetas a pautas, términos o reglas adicionales, que se publicarán en el Sitio en relación con dichas funciones.</description>
+    <description>El sitio web luiskr.com, ubicado en luiskr.com, está bajo LICENCIA MIT. Luiskr.com fue creado por Luis Krötz; ciertas funciones del Sitio pueden estar sujetas a pautas, términos o reglas adicionales, que se publicarán en el Sitio en relación con dichas funciones.</description>
     <category>versión 1.1</category>
     <category>acceso al sitio</category>
     <category>enlaces de terceros; otros usuarios</category>

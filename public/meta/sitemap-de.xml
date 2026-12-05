@@ -35991,6 +35991,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/scripts/build/html-text.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/api/shared/scripts/build/media-manifest.md</loc>
     <priority>0.7</priority>
   </url>
@@ -36024,10 +36028,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/api/shared/scripts/docs</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/api/shared/scripts/docs/canonicalize-typedoc-links.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -40083,6 +40083,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/html-text.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/media-manifest.md</loc>
     <priority>0.7</priority>
   </url>
@@ -40116,10 +40120,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs/canonicalize-typedoc-links.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -61771,6 +61771,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/shared/scripts/build/html-text.mjs</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/shared/scripts/build/media-manifest.mjs</loc>
     <priority>0.7</priority>
   </url>
@@ -61804,10 +61808,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/shared/scripts/docs</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/shared/scripts/docs/canonicalize-typedoc-links.mjs</loc>
     <priority>0.7</priority>
   </url>
   <url>

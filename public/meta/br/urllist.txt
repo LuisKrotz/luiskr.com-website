@@ -3074,6 +3074,7 @@ https://luiskr.com/docs/docs/api/shared/scripts/build/gen-onnx-models.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/generate-llm-pages.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/generate-search-index.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/generate-sitemap.md
+https://luiskr.com/docs/docs/api/shared/scripts/build/html-text.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/media-manifest.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/minify-wasm-glue.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/playground-share.md
@@ -3083,7 +3084,6 @@ https://luiskr.com/docs/docs/api/shared/scripts/build/stamp-content-signal.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/stamp-version.md
 https://luiskr.com/docs/docs/api/shared/scripts/build/submit-indexnow.md
 https://luiskr.com/docs/docs/api/shared/scripts/docs
-https://luiskr.com/docs/docs/api/shared/scripts/docs/canonicalize-typedoc-links.md
 https://luiskr.com/docs/docs/api/shared/scripts/docs/gen-docs.md
 https://luiskr.com/docs/docs/api/shared/scripts/docs/sassdoc-lite.md
 https://luiskr.com/docs/docs/api/shared/scripts/docs/sassdoc-vars.md
@@ -4097,6 +4097,7 @@ https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/gen-onnx-models.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/generate-llm-pages.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/generate-search-index.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/generate-sitemap.md
+https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/html-text.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/media-manifest.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/minify-wasm-glue.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/playground-share.md
@@ -4106,7 +4107,6 @@ https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/stamp-content-signal.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/stamp-version.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/build/submit-indexnow.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs
-https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs/canonicalize-typedoc-links.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs/gen-docs.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs/sassdoc-lite.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts/docs/sassdoc-vars.md
@@ -9519,6 +9519,7 @@ https://luiskr.com/docs/shared/scripts/build/gen-onnx-models.mjs
 https://luiskr.com/docs/shared/scripts/build/generate-llm-pages.mjs
 https://luiskr.com/docs/shared/scripts/build/generate-search-index.mjs
 https://luiskr.com/docs/shared/scripts/build/generate-sitemap.js
+https://luiskr.com/docs/shared/scripts/build/html-text.mjs
 https://luiskr.com/docs/shared/scripts/build/media-manifest.mjs
 https://luiskr.com/docs/shared/scripts/build/minify-wasm-glue.mjs
 https://luiskr.com/docs/shared/scripts/build/playground-share.mjs
@@ -9528,7 +9529,6 @@ https://luiskr.com/docs/shared/scripts/build/stamp-content-signal.mjs
 https://luiskr.com/docs/shared/scripts/build/stamp-version.mjs
 https://luiskr.com/docs/shared/scripts/build/submit-indexnow.mjs
 https://luiskr.com/docs/shared/scripts/docs
-https://luiskr.com/docs/shared/scripts/docs/canonicalize-typedoc-links.mjs
 https://luiskr.com/docs/shared/scripts/docs/gen-docs.mjs
 https://luiskr.com/docs/shared/scripts/docs/sassdoc-lite.mjs
 https://luiskr.com/docs/shared/scripts/docs/sassdoc-vars.mjs
