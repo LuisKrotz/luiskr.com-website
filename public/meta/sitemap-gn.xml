@@ -1905,10 +1905,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/core/sass/components/shell/app/_cookies.scss</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/core/sass/components/shell/app/_flag.scss</loc>
     <priority>0.7</priority>
   </url>
@@ -1938,10 +1934,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/core/sass/components/shell/app/_transitions.scss</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/core/sass/components/shell/app/cookies-banner.scss</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2117,10 +2109,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/core/tokens/classes/cookies.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/core/tokens/classes/docs.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -2258,10 +2246,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/core/tokens/css/carousel.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/core/tokens/css/cookies.ts</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2694,10 +2678,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/core/tokens/selectors/common.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/core/tokens/selectors/cookies.ts</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -8253,10 +8233,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/api/core/tokens/classes/cookies.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/api/core/tokens/classes/docs.md</loc>
     <priority>0.7</priority>
   </url>
@@ -8394,10 +8370,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/api/core/tokens/css/carousel.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/api/core/tokens/css/cookies.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -8826,10 +8798,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/api/core/tokens/selectors/common.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/api/core/tokens/selectors/cookies.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -10845,10 +10813,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/api/website/components/feedback/CookieBanner.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/api/website/components/feedback/SiteToast.md</loc>
     <priority>0.7</priority>
   </url>
@@ -11410,6 +11374,22 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/api/website/public/wasm/menu-background/luiskr_menu_background.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/nav-glyph</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/nav-glyph/luiskr_nav_glyph.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/ring-fill</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/website/public/wasm/ring-fill/luiskr_ring_fill.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -12345,10 +12325,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/core/tokens/classes/cookies.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/core/tokens/classes/docs.md</loc>
     <priority>0.7</priority>
   </url>
@@ -12486,10 +12462,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/core/tokens/css/carousel.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/core/tokens/css/cookies.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -12918,10 +12890,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/core/tokens/selectors/common.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/core/tokens/selectors/cookies.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -14937,10 +14905,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/website/components/feedback/CookieBanner.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/website/components/feedback/SiteToast.md</loc>
     <priority>0.7</priority>
   </url>
@@ -15502,6 +15466,22 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/menu-background/luiskr_menu_background.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/nav-glyph</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/nav-glyph/luiskr_nav_glyph.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/ring-fill</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/website/public/wasm/ring-fill/luiskr_ring_fill.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -18793,14 +18773,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/base/variables/B_COOKIES.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/base/variables/B_COOKIES_BUTTONS.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/base/variables/B_CURSOR.md</loc>
     <priority>0.7</priority>
   </url>
@@ -19421,22 +19393,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/classes/cookies</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/classes/cookies/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/classes/cookies/variables</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/classes/cookies/variables/COOKIE_CLASSES.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/classes/docs</loc>
     <priority>0.7</priority>
   </url>
@@ -20001,22 +19957,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/css/cookies</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/css/cookies/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/css/cookies/variables</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/css/cookies/variables/COOKIE_CSS_PROPS.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/css/field</loc>
     <priority>0.7</priority>
   </url>
@@ -20394,10 +20334,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/data/ui-keys/variables/CAROUSEL_UI_KEYS.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/data/ui-keys/variables/COOKIE_UI_KEYS.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -22062,22 +21998,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/selectors/common/variables/COMMON_SELECTORS.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/selectors/cookies</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/selectors/cookies/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/selectors/cookies/variables</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/selectors/cookies/variables/COOKIE_SELECTORS.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -29277,10 +29197,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/shared/src/app/types/type-aliases/CookieBannerEl.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/shared/src/app/types/type-aliases/LangDialogEl.md</loc>
     <priority>0.7</priority>
   </url>
@@ -30350,22 +30266,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/components/feedback</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/components/feedback/cookiebanner</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/components/feedback/cookiebanner/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/components/feedback/cookiebanner/classes</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/website/components/feedback/cookiebanner/classes/CookieBanner.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -32230,6 +32130,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/handleThumbError.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -34366,6 +34270,222 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/menu-background/luiskr_menu_background_bg.wasm/variables/wbindgen_export3.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes/GlyphFx.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/default.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/initSync.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces/InitOutput.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/InitInput.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/SyncInitInput.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_alive.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_len.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_ptr.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_energy.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_new.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_set_active.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_step.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/memory.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/wbg_glyphfx_free.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes/RingFill.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/default.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/initSync.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces/InitOutput.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/InitInput.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/SyncInitInput.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/memory.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_frame.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_init.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_new.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_resize.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_colors.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_size.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_tiles.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbg_ringfill_free.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_add_to_stack_pointer.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export2.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export3.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -37166,10 +37286,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/components/feedback</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/website/components/feedback/CookieBanner.tsx</loc>
     <priority>0.7</priority>
   </url>
   <url>

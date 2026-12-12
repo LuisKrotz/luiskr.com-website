@@ -633,11 +633,9 @@ rss {
   --z-overlay: 200;
   --z-hud: 500;
   --z-modal: 1000;
-  --z-cookies: 1000;
   --z-nav: 1100;
   --z-top: 9999;
   --z-print-veil: 100001;
-  --cookie-banner-h: 0px;
   --print-sheet-w: 210mm;
   --print-sheet-h: 297mm;
   --print-content-w: calc(var(--print-sheet-w) - var(--print-margin-h) * 2);
@@ -1259,7 +1257,6 @@ awards-carousel,
 custom-carousel,
 preferences-modal,
 lang-dialog,
-cookie-banner,
 portfolio-related,
 media-figure,
 media-expanded {
@@ -1267,9 +1264,6 @@ media-expanded {
 }
 draw-text {
   display: inline;
-}
-main {
-  padding-bottom: var(--cookie-banner-h);
 }
 #main {
   min-height: 100vh;
@@ -1667,7 +1661,7 @@ html.high-contrast [tabindex]:not([tabindex='-1']):focus-visible,
 }
 :focus {
   scroll-margin-top: var(--space-10xl);
-  scroll-margin-bottom: calc(var(--cookie-banner-h) + var(--space-lg));
+  scroll-margin-bottom: var(--space-lg);
 }
 @page {
   size: auto;
@@ -1715,7 +1709,6 @@ html.high-contrast [tabindex]:not([tabindex='-1']):focus-visible,
     display: none;
   }
   site-toast,
-  cookie-banner,
   stats-hud,
   search-modal,
   preferences-modal,
