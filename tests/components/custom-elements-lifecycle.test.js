@@ -13,7 +13,6 @@ const MODULES = [
   '@website/components/carousel/CustomCarousel.js',
   '@website/components/carousel/AwardsCarousel.js',
   '@website/components/feedback/SiteToast.js',
-  '@website/components/feedback/CookieBanner.js',
   '@website/components/dialogs/SearchModal.js',
   '@website/components/dialogs/LangDialog.js',
 ]

@@ -5,8 +5,8 @@
  * guaranteed fallback (API unavailable, permission denied, or platform
  * restrictions such as Android's service-worker-only notifications).
  *
- * Design: dark-glass pill stack matching the stats-HUD / cookie-banner
- * chrome language — bottom-right column on desktop, full-width bottom bar on
+ * Design: dark-glass pill stack matching the stats-HUD chrome language —
+ * bottom-right column on desktop, full-width bottom bar on
  * mobile (thumb-reach dismiss), safe-area aware, reduced-motion safe.
  *
  * Accessibility: the container is a live region; error items render

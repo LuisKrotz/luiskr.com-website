@@ -5,7 +5,6 @@
 import { describe, test, expect, beforeEach, afterEach } from '@jest/globals'
 import { AboutSection } from '@website/components/home/AboutSection.js'
 import { SCSS, TEST_TEXT, mount } from '@tests/fixtures/test-constants.js'
-import { COOKIE_CLASSES } from '@core/tokens/classes/cookies.js'
 import { COMPONENT_TAGS } from '@core/tokens/elements/components.js'
 import { AWC_CLASSES } from '@core/tokens/classes/awards-carousel.js'
 import { SKELETON_CLASSES } from '@core/tokens/classes/skeleton.js'
@@ -19,10 +18,6 @@ import { SECTION_UI_KEYS } from '@core/tokens/data/ui-keys.js'
 
 // ─── Local selector helpers (derived from CLASSES) ────────────────────────────
 const _S = {
-  COOKIES: `aside.${COOKIE_CLASSES.COOKIES}`,
-  COOKIES_INFO: `.${COOKIE_CLASSES.COOKIES_INFO}`,
-  COOKIES_ACCEPT: `.${COOKIE_CLASSES.COOKIES_BUTTONS_ACCEPT}`,
-  COOKIES_REFUSE: `.${COOKIE_CLASSES.COOKIES_BUTTONS_REFUSE}`,
   AWC_AWARDS: `${COMPONENT_TAGS.AWARDS_CAROUSEL}.${AWC_CLASSES.AWC_AWARDS}`,
   AWARDS_CAROUSEL: COMPONENT_TAGS.AWARDS_CAROUSEL,
 }

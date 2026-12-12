@@ -2,7 +2,7 @@
  * @file components.test.js
  * @description Cross-component integration suite — mounts the real App
  * shell plus every top-level component (nav, mosaic, dialogs, carousels,
- * media, cookie banner) against the real store + router and drives them
+ * media) against the real store + router and drives them
  * through locale switches, theme/preference mutations, modal open/close,
  * and keyboard events. Catches contract drift between components that
  * per-component suites can't see (e.g. store keys, shared classes,
@@ -23,7 +23,6 @@ import '@website/components/carousel/AwardsCarousel.js'
 import '@website/components/carousel/CustomCarousel.js'
 import '@website/components/media/MediaFigure.js'
 import '@website/components/media/MediaExpanded.js'
-import '@website/components/feedback/CookieBanner.js'
 import { KEYS, LOCALES, ROUTE_NAMES, THEME } from '@core/constants.js'
 import { LANG_OPTIONS } from '@core/i18n.js'
 import { TEST_PROJECTS, TEST_TEXT } from '@tests/fixtures/test-constants.js'
@@ -85,7 +84,7 @@ describe('Web Components Suite - Structure, Events & Reactive Fidelity (50+ Test
   })
 
   describe('1. AppShell & Root Container', () => {
-    test('AppRoot renders shell with progress bar, nav, modals, cookie banner and view outlet', () => {
+    test('AppRoot renders shell with progress bar, nav, modals, and view outlet', () => {
       const app = document.createElement(COMPONENT_TAGS.APP_ROOT)
       document.body.appendChild(app)
 
@@ -95,14 +94,7 @@ describe('Web Components Suite - Structure, Events & Reactive Fidelity (50+ Test
       expect(shadow.querySelector(COMPONENT_TAGS.APP_NAV)).not.toBeNull()
       expect(shadow.querySelector(COMPONENT_TAGS.PREFERENCES_MODAL)).not.toBeNull()
       expect(shadow.querySelector(COMPONENT_TAGS.LANG_DIALOG)).not.toBeNull()
-      expect(shadow.querySelector(COMPONENT_TAGS.COOKIE_BANNER)).not.toBeNull()
       expect(shadow.querySelector(S.VIEW_OUTLET)).not.toBeNull()
-    })
-
-    test('CookieBanner displays consent buttons and closes on accept', () => {
-      const banner = document.createElement(COMPONENT_TAGS.COOKIE_BANNER)
-      document.body.appendChild(banner)
-      expect(banner.shadowRoot).not.toBeNull()
     })
   })
 
