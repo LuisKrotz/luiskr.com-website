@@ -44,6 +44,9 @@ import type { MediaFigure } from '../MediaFigure.js'
  * exists, mp4 otherwise"), or the thumb URL for images.
  */
 export function resolveMediaSources(fig: MediaFigure): void {
+  fig._thumbFullTried = false
+  fig._thumbPlaceholderTried = false
+
   if (fig.classes) {
     fig.classes.split(/\s+/).forEach((cls) => {
       if (cls) fig.classList.add(cls)
@@ -100,19 +103,57 @@ export function resolveMediaSources(fig: MediaFigure): void {
       storage + fig.mediaSrc + MEDIA.MOZ + MEDIA.THUMB_SUFFIX + MEDIA.EXT
     )
 
-    // The -mozjpg3 thumb is a derived variant — only emitted when the
-    // manifest proves it (proven-gating like the video matrix above);
-    // unproven falls back to the source file itself, which always
-    // exists and is invisible under cover+blur anyway. An in-flight
-    // manifest resolves to the original too — the onMediaManifest
-    // refresh swaps in the proven thumb on arrival.
+    // The -mozjpg3 thumb is the correct first paint: tiny, blurred, and
+    // present for the pipeline's image corpus. Before the manifest lands
+    // it is emitted optimistically; once keys are known, an unproven thumb
+    // falls back to the compressed full image (or the SVG placeholder when
+    // no full image is proven). Never fall back to the bare `{stem}.jpg`:
+    // most converted media objects exist only in their mozjpg variants, so
+    // that URL is the broken-image flash seen before manifest arrival.
+    const full = encodeMediaUrl(storage + fig.mediaSrc + MEDIA.MOZ + MEDIA.Q100 + MEDIA.EXT)
+
     fig.thumbSrc = mediaKeyExists(thumb)
       ? thumb
-      : encodeMediaUrl(storage + fig.mediaSrc + MEDIA.EXT)
+      : mediaManifestReady()
+        ? mediaKeyExists(full)
+          ? full
+          : mediaPlaceholder(fig.displayWidth, fig.displayHeight)
+        : thumb
 
     // `longdesc` URL for the <img> layers — current locale's file when
     // the manifest proves it, English canonical otherwise.
     fig.longdescUrl = longdescUrl(stem, store.getters.getLang())
+  }
+}
+
+/**
+ * Recovers a failed thumb paint without ever leaving the browser's broken
+ * image glyph visible: an unproven optimistic thumb first falls back to the
+ * compressed full image, and a dead full image falls back to the figure's
+ * intrinsic SVG placeholder. One-shot stage flags make the handler
+ * idempotent — a placeholder failure cannot re-enter the error loop.
+ * @param fig Media figure owning the failed thumb.
+ * @param event Error event from the thumb image.
+ */
+export function handleThumbError(fig: MediaFigure, event: Event): void {
+  const img = event.target as HTMLImageElement | null
+
+  if (!img) return
+
+  const storage = store.getters.getStorage()
+  const full = encodeMediaUrl(storage + fig.mediaSrc + MEDIA.MOZ + MEDIA.Q100 + MEDIA.EXT)
+  const placeholder = mediaPlaceholder(fig.displayWidth, fig.displayHeight)
+
+  if (!fig._thumbFullTried) {
+    fig._thumbFullTried = true
+    img.src = full
+
+    return
+  }
+
+  if (!fig._thumbPlaceholderTried) {
+    fig._thumbPlaceholderTried = true
+    img.src = placeholder
   }
 }
 
@@ -194,7 +235,7 @@ export function refreshManifestMedia(fig: MediaFigure): void {
   if (thumbImg) {
     // `want` is guaranteed non-empty here — a video's under-layer only
     // mounts when posterSrc was non-empty (the same expression), and an
-    // image's thumbSrc always falls back to the source original.
+    // image's thumbSrc is at least the intrinsic SVG placeholder.
     const want = fig.isVideo ? poster : fig.thumbSrc
 
     if (thumbImg.getAttribute(MEDIA_ATTRS.SRC) !== want) thumbImg.src = want
@@ -361,12 +402,18 @@ export async function loadHighRes(fig: MediaFigure): Promise<void> {
     return
 
   if (!ladder.length) {
-    const q50 = encodeMediaUrl(`${stem}${MEDIA.MOZ}${MEDIA.Q50}${MEDIA.EXT}`)
+    // Manifest-absent fallback — probe the compressed ladder rather than
+    // the bare `{stem}.jpg` original (often absent for converted media).
+    // A missing q50/q75 simply climbs on; the uncompressed mozjpeg object
+    // is the canonical full-fidelity output and the final visible rung.
+    for (const suffix of [MEDIA.Q50, MEDIA.Q75, MEDIA.Q100]) {
+      const jpg = encodeMediaUrl(`${stem}${MEDIA.MOZ}${suffix}${MEDIA.EXT}`)
 
-    ladder.push({
-      jpg: q50,
-      webp: webpIfExists(q50),
-    })
+      ladder.push({
+        jpg,
+        webp: webpIfExists(jpg),
+      })
+    }
   }
 
   /** Highest confirmed probe — the bitmap handed to the GPU at chain end. */

@@ -22,6 +22,7 @@ import { componentText } from '@core/locale/ui-text.js'
 import store from '@core/store.js'
 import { prefersScaledVideo, videoAutoplayAllowed } from '@core/utils/media/policy.js'
 import type { MediaFigure } from '../MediaFigure.js'
+import { handleThumbError } from './load.js'
 import { MEDIA_COMPONENT_KEYS } from '@core/tokens/data/component-keys.js'
 import { INTERNAL_MOSAIC } from '@core/tokens/layout/masonry.js'
 
@@ -152,6 +153,7 @@ export function renderMediaFigure(c: MediaFigure) {
             height={mediaH}
             alt={c.label}
             src={c.thumbSrc}
+            onError={(event: Event) => handleThumbError(c, event)}
             // Extended description — the localized `_longdesc.txt`
             // sibling co-located with the image on the CDN (empty when
             // the manifest proves no file was generated).

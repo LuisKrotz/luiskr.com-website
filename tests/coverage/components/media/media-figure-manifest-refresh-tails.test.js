@@ -7,7 +7,7 @@
  * The pre-arrival mounts exercise the patch path (track attach, poster
  * stamp, thumb swap, longdesc stamp); the post-arrival mounts exercise the
  * skip arms (tracks already in markup, src already proven, hero poster
- * pre-stamped, scaled tier pick, unmanifested passthrough).
+ * pre-stamped, scaled tier pick, unmanifested placeholder fallback).
  */
 import { jest } from '@jest/globals'
 import '@website/components/media/MediaFigure.js'
@@ -26,6 +26,7 @@ describe('media-figure manifest refresh', () => {
   const STEM_V = 'vref'
   const STEM_I = 'iref'
   const STEM_NONE = 'unseeded'
+  const STEM_FULL = 'fullonly'
   const POSTER_URL = `${CDN_URLS.CDN_BASE}${STEM_V}${MEDIA.VIDEO_THUMB_EXT}`
   const THUMB_URL = `${CDN_URLS.CDN_BASE}${STEM_I}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`
   const LONGDESC_URL = `${CDN_URLS.CDN_BASE}${STEM_I}${MEDIA.LONGDESC_SUFFIX}${MEDIA.LONGDESC_EXT}`
@@ -53,7 +54,7 @@ describe('media-figure manifest refresh', () => {
   test('manifest arrival patches mounted figures in place', async () => {
     // Mount while the manifest is still in flight — the figures emit
     // originals-only markup (no under-layer, no poster, no description
-    // tracks, original thumb) and subscribe for the arrival refresh.
+    // tracks, optimistic thumb) and subscribe for the arrival refresh.
     const vidArrive = mkFigure(STEM_V, true)
     const vidBare = mkFigure(STEM_V, true)
     const imgArrive = mkFigure(STEM_I, false)
@@ -70,7 +71,7 @@ describe('media-figure manifest refresh', () => {
     expect(thumbEl(vidArrive)).toBeNull()
     expect(videoEl(vidArrive).getAttribute(MEDIA_ATTRS.POSTER)).toBe(ATTR_VALUES.EMPTY)
     expect(descTracks(videoEl(vidArrive)).length).toBe(0)
-    expect(thumbEl(imgArrive).src.endsWith(`${STEM_I}${MEDIA.EXT}`)).toBe(true)
+    expect(thumbEl(imgArrive).src).toBe(THUMB_URL)
 
     const realFetch = globalThis.fetch
 
@@ -84,6 +85,7 @@ describe('media-figure manifest refresh', () => {
         `${STEM_V}${MEDIA.VTT_EXT}`,
         `${STEM_I}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
         `${STEM_I}${MEDIA.LONGDESC_SUFFIX}${MEDIA.LONGDESC_EXT}`,
+        `${STEM_FULL}${MEDIA.MOZ}${MEDIA.Q100}${MEDIA.EXT}`,
       ],
     }))
 
@@ -189,9 +191,11 @@ describe('media-figure manifest refresh', () => {
   test('late images keep render-stamped attrs; unmanifested omits longdesc', () => {
     const imgLate = mkFigure(STEM_I, false)
     const imgNone = mkFigure(STEM_NONE, false)
+    const imgFull = mkFigure(STEM_FULL, false)
 
     document.body.appendChild(imgLate)
     document.body.appendChild(imgNone)
+    document.body.appendChild(imgFull)
 
     // Render already bound the proven thumb + longdesc — the refresh's
     // `!==` and `!getAttribute` guards take their already-set arms.
@@ -199,13 +203,22 @@ describe('media-figure manifest refresh', () => {
     expect(thumbEl(imgLate).getAttribute(MEDIA_ATTRS.LONGDESC)).toBe(LONGDESC_URL)
     expect(highEl(imgLate).getAttribute(MEDIA_ATTRS.LONGDESC)).toBe(LONGDESC_URL)
 
-    // Unmanifested — thumbSrc fell back to the original and the
-    // `fig.longdescUrl` guards stay false on both layers.
-    expect(thumbEl(imgNone).src.endsWith(`${STEM_NONE}${MEDIA.EXT}`)).toBe(true)
+    // Unmanifested — thumbSrc fell back to the intrinsic SVG placeholder
+    // and the `fig.longdescUrl` guards stay false on both layers.
+    expect(thumbEl(imgNone).src).toBe(
+      imgNone.placeholder(imgNone.displayWidth, imgNone.displayHeight)
+    )
     expect(thumbEl(imgNone).getAttribute(MEDIA_ATTRS.LONGDESC)).toBeNull()
     expect(highEl(imgNone).getAttribute(MEDIA_ATTRS.LONGDESC)).toBeNull()
 
+    // A proven full image with no thumb derivative becomes the painted
+    // fallback instead of the absent bare-stem original.
+    expect(thumbEl(imgFull).src).toBe(
+      `${CDN_URLS.CDN_BASE}${STEM_FULL}${MEDIA.MOZ}${MEDIA.Q100}${MEDIA.EXT}`
+    )
+
     imgLate.remove()
     imgNone.remove()
+    imgFull.remove()
   })
 })

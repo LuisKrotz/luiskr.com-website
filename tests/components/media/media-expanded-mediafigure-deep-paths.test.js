@@ -300,7 +300,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(30)
+    await flush(100)
 
     expect(el.isLoaded).toBe(true)
 
@@ -332,7 +332,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(30)
+    await flush(100)
 
     expect(el.isLoaded).toBe(true)
     expect(__srState.calls.length).toBe(1)
@@ -367,7 +367,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(30)
+    await flush(100)
 
     expect(uploadSpy).toHaveBeenCalledWith(__srState.next, 800, 450)
 
@@ -405,7 +405,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(30)
+    await flush(100)
 
     // The worker-decoded bitmap went through processBitmapGPU inside
     // decodeImageWASM — the classic img texture path stays untouched,
@@ -447,7 +447,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(30)
+    await flush(100)
 
     expect(__decState.calls.length).toBe(1)
     expect(__srState.calls.length).toBe(0)

@@ -70,6 +70,8 @@ export class MediaFigure extends BaseComponent {
   _domBlobs: Set<string> = new Set() // display-sized object URLs mounted into high layers — revoked when superseded or on destroy
   _expandBrackets: (() => void) | null = null // teardown for the open-1 corner-brackets WebGPU widget
   _unsubManifest: (() => void) | null = null // media-manifest arrival — re-resolves the proven URL matrix
+  _thumbFullTried = false // thumb error fallback already retried the compressed full image
+  _thumbPlaceholderTried = false // thumb error fallback already retried the intrinsic SVG placeholder
   isIntersecting = false // last observed viewport state
 
   constructor() {
