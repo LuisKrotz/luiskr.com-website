@@ -3687,7 +3687,6 @@ https://luiskr.com/docs/coverage-core/core/tokens/classes/card-stack.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/classes/carousel.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/classes/cms.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/classes/contact.ts.html
-https://luiskr.com/docs/coverage-core/core/tokens/classes/cookies.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/classes/docs.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/classes/draw-text.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/classes/effects.ts.html
@@ -3723,7 +3722,6 @@ https://luiskr.com/docs/coverage-core/core/tokens/css
 https://luiskr.com/docs/coverage-core/core/tokens/css/about.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/css/card-stack.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/css/carousel.ts.html
-https://luiskr.com/docs/coverage-core/core/tokens/css/cookies.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/css/field.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/css/genie.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/css/index.html
@@ -3834,7 +3832,6 @@ https://luiskr.com/docs/coverage-core/core/tokens/selectors
 https://luiskr.com/docs/coverage-core/core/tokens/selectors/card-stack.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/selectors/carousel.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/selectors/common.ts.html
-https://luiskr.com/docs/coverage-core/core/tokens/selectors/cookies.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/selectors/docs.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/selectors/draw-text.ts.html
 https://luiskr.com/docs/coverage-core/core/tokens/selectors/index.html
@@ -4274,7 +4271,6 @@ https://luiskr.com/docs/coverage-website/components/dialogs/preferences/sync.ts.
 https://luiskr.com/docs/coverage-website/components/dialogs/preferences/types.ts.html
 https://luiskr.com/docs/coverage-website/components/dialogs/preferences/webgl.ts.html
 https://luiskr.com/docs/coverage-website/components/feedback
-https://luiskr.com/docs/coverage-website/components/feedback/CookieBanner.tsx.html
 https://luiskr.com/docs/coverage-website/components/feedback/SiteToast.tsx.html
 https://luiskr.com/docs/coverage-website/components/feedback/StatsHud.tsx.html
 https://luiskr.com/docs/coverage-website/components/feedback/index.html

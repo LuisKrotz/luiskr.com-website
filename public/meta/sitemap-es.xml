@@ -4325,10 +4325,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/classes/cookies.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/classes/docs.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -4466,10 +4462,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/carousel.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/css/cookies.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -4910,10 +4902,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/tokens/selectors/common.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/tokens/selectors/cookies.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6670,10 +6658,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-website/components/feedback</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-website/components/feedback/CookieBanner.tsx.html</loc>
     <priority>0.7</priority>
   </url>
   <url>

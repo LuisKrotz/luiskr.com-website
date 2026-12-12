@@ -8628,7 +8628,7 @@
       "coverage-app",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 450 branches 252 functions lines 414 press the next uncovered block previous filter file src 180 163 app 270 172 251 generated"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 443 branches 248 functions lines 409 press the next uncovered block previous filter file src 176 160 app 267 170 249 generated"
     ],
     "c": "docs"
   },
@@ -8735,7 +8735,7 @@
       "index",
       "src",
       "app",
-      "code coverage report for src app summary sorter background image url sort arrow sprite png all files 100 statements 270 branches 172 functions lines 251 press the next uncovered block previous filter file boot data input modal scroll view"
+      "code coverage report for src app summary sorter background image url sort arrow sprite png all files 100 statements 267 branches 170 functions lines 249 press the next uncovered block previous filter file boot data input modal scroll view"
     ],
     "c": "docs"
   },
@@ -8763,7 +8763,7 @@
       "modal.ts",
       "src",
       "app",
-      "code coverage report for src app modal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 469x 467x 468x file description state"
+      "code coverage report for src app modal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 471x 469x 470x file description state"
     ],
     "c": "docs"
   },
@@ -8804,7 +8804,7 @@
       "coverage",
       "index",
       "src",
-      "code coverage report for src summary sorter background image url sort arrow sprite png all files 100 statements 180 branches functions lines 163 press the next uncovered block previous filter file app tsx main registerserviceworker"
+      "code coverage report for src summary sorter background image url sort arrow sprite png all files 100 statements 176 branches functions lines 160 press the next uncovered block previous filter file app tsx main registerserviceworker"
     ],
     "c": "docs"
   },
@@ -9080,7 +9080,7 @@
       "events.ts",
       "cms",
       "footer",
-      "code coverage report for cms footer events summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 92x 1104x file form wiring editor"
+      "code coverage report for cms footer events summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 93x 1116x file form wiring editor"
     ],
     "c": "docs"
   },
@@ -9135,7 +9135,7 @@
       "coverage",
       "index",
       "cms",
-      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 12t17 923z"
+      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 12t18 156z"
     ],
     "c": "docs"
   },
@@ -9351,7 +9351,7 @@
       "events.ts",
       "cms",
       "playground-editor",
-      "code coverage report for cms playground editor events summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 55x 165x 57x 332x 330x"
+      "code coverage report for cms playground editor events summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 56x 168x 192x 190x 338x"
     ],
     "c": "docs"
   },
@@ -9589,7 +9589,7 @@
       "types.ts",
       "cms",
       "projects",
-      "code coverage report for cms projects types summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 79x 70x file project editor model"
+      "code coverage report for cms projects types summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 94x 70x file project editor model"
     ],
     "c": "docs"
   },
@@ -9850,7 +9850,7 @@
       "index",
       "cms",
       "tokens",
-      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 12t17 923z"
+      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 12t18 156z"
     ],
     "c": "docs"
   },
@@ -10114,7 +10114,7 @@
       "index",
       "core",
       "debug",
-      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 12t17 644z"
+      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 12t18 589z"
     ],
     "c": "docs"
   },
@@ -10141,7 +10141,7 @@
       "coverage",
       "devlog.ts",
       "core",
-      "code coverage report for core devlog summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 634x 1461x 941x 97x file description zero"
+      "code coverage report for core devlog summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 634x 1460x 941x 97x file description zero"
     ],
     "c": "docs"
   },
@@ -10291,7 +10291,7 @@
       "cyrillic-font.ts",
       "core",
       "locale",
-      "code coverage report for core locale cyrillic font summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 23x 690x file description"
+      "code coverage report for core locale cyrillic font summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 23x 692x file description"
     ],
     "c": "docs"
   },
@@ -10500,7 +10500,7 @@
       "index",
       "core",
       "safari",
-      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 12t17 644z"
+      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 12t18 589z"
     ],
     "c": "docs"
   },
@@ -10702,7 +10702,7 @@
       "coverage",
       "store.ts",
       "core",
-      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 489x 4281x"
+      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 489x 4283x"
     ],
     "c": "docs"
   },
@@ -10716,7 +10716,7 @@
       "getters.ts",
       "core",
       "store",
-      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 489x 312x 1103x 2457x 1661x 1814x"
+      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 489x 318x 1110x 2463x 1663x 1815x"
     ],
     "c": "docs"
   },
@@ -10796,7 +10796,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations lang summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 489x 65x 896x 56x 31x 42x"
+      "code coverage report for core store mutations lang summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 489x 65x 896x 56x 31x 43x"
     ],
     "c": "docs"
   },
@@ -10884,7 +10884,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs aria summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 493x file description attribute"
+      "code coverage report for core tokens attrs aria summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 486x file description attribute"
     ],
     "c": "docs"
   },
@@ -10929,7 +10929,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs form summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 437x file description control"
+      "code coverage report for core tokens attrs form summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 429x file description control"
     ],
     "c": "docs"
   },
@@ -10959,7 +10959,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs link summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 498x file description anchor"
+      "code coverage report for core tokens attrs link summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 491x file description anchor"
     ],
     "c": "docs"
   },
@@ -11047,7 +11047,7 @@
       "base.ts",
       "core",
       "tokens",
-      "code coverage report for core tokens base summary sorter background image url sort arrow sprite png all files 100 statements 144 branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109"
+      "code coverage report for core tokens base summary sorter background image url sort arrow sprite png all files 100 statements 142 branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109"
     ],
     "c": "docs"
   },
@@ -11069,7 +11069,7 @@
       "core",
       "tokens",
       "canvas",
-      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 12t17"
+      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 12t18"
     ],
     "c": "docs"
   },
@@ -11106,7 +11106,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes a11y summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 445x file description"
+      "code coverage report for core tokens classes a11y summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 438x file description"
     ],
     "c": "docs"
   },
@@ -11272,21 +11272,6 @@
       "tokens",
       "classes",
       "code coverage report for core tokens classes contact summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 246x file description"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/classes/cookies.ts.html",
-    "t": "Cookies.ts",
-    "d": "Coverage — Core — Cookies.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "cookies.ts",
-      "core",
-      "tokens",
-      "classes",
-      "code coverage report for core tokens classes cookies summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 186x file description"
     ],
     "c": "docs"
   },
@@ -11691,7 +11676,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes skeleton summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 426x file description"
+      "code coverage report for core tokens classes skeleton summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 418x file description"
     ],
     "c": "docs"
   },
@@ -11751,7 +11736,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes toast summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 162x file description site"
+      "code coverage report for core tokens classes toast summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 163x file description site"
     ],
     "c": "docs"
   },
@@ -11804,21 +11789,6 @@
       "tokens",
       "css",
       "code coverage report for core tokens css carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 247x file description related"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/css/cookies.ts.html",
-    "t": "Cookies.ts",
-    "d": "Coverage — Core — Cookies.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "cookies.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css cookies summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 74x file description cookie"
     ],
     "c": "docs"
   },
@@ -12005,7 +11975,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data cms keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 465x file description"
+      "code coverage report for core tokens data cms keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 458x file description"
     ],
     "c": "docs"
   },
@@ -12020,7 +11990,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data component keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 477x file description"
+      "code coverage report for core tokens data component keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 470x file description"
     ],
     "c": "docs"
   },
@@ -12095,7 +12065,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 449x file description toast"
+      "code coverage report for core tokens data notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 450x file description toast"
     ],
     "c": "docs"
   },
@@ -12110,7 +12080,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data search themes summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 476x file description"
+      "code coverage report for core tokens data search themes summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 469x file description"
     ],
     "c": "docs"
   },
@@ -12125,7 +12095,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data storage summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 336x file description"
+      "code coverage report for core tokens data storage summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 572x file description"
     ],
     "c": "docs"
   },
@@ -12155,7 +12125,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data wasm summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 nbsp 459x 7803x"
+      "code coverage report for core tokens data wasm summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 nbsp 452x 7684x"
     ],
     "c": "docs"
   },
@@ -12192,7 +12162,7 @@
       "core",
       "tokens",
       "elements",
-      "code coverage report for core tokens elements components summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 293x file description"
+      "code coverage report for core tokens elements components summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 533x file description"
     ],
     "c": "docs"
   },
@@ -12259,7 +12229,7 @@
       "core",
       "tokens",
       "events",
-      "code coverage report for core tokens events app summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 172x file description custom"
+      "code coverage report for core tokens events app summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 255x file description custom"
     ],
     "c": "docs"
   },
@@ -12326,7 +12296,7 @@
       "core",
       "tokens",
       "ids",
-      "code coverage report for core tokens ids app summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 244x file description shell"
+      "code coverage report for core tokens ids app summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 398x file description shell"
     ],
     "c": "docs"
   },
@@ -12430,7 +12400,7 @@
       "index",
       "core",
       "tokens",
-      "code coverage report for core tokens summary sorter background image url sort arrow sprite png all files 100 statements 166 branches functions lines press the next uncovered block previous filter file base 144 indexnow locales playground"
+      "code coverage report for core tokens summary sorter background image url sort arrow sprite png all files 100 statements 164 branches functions lines press the next uncovered block previous filter file base 142 indexnow locales playground"
     ],
     "c": "docs"
   },
@@ -12481,7 +12451,7 @@
       "core",
       "tokens",
       "jsx",
-      "code coverage report for core tokens jsx props summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 440x file description prop"
+      "code coverage report for core tokens jsx props summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 429x file description prop"
     ],
     "c": "docs"
   },
@@ -12496,7 +12466,7 @@
       "core",
       "tokens",
       "jsx",
-      "code coverage report for core tokens jsx svg summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 440x file description vocabulary"
+      "code coverage report for core tokens jsx svg summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 429x file description vocabulary"
     ],
     "c": "docs"
   },
@@ -12533,7 +12503,7 @@
       "core",
       "tokens",
       "layout",
-      "code coverage report for core tokens layout css classes summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 396x file description"
+      "code coverage report for core tokens layout css classes summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 385x file description"
     ],
     "c": "docs"
   },
@@ -12771,7 +12741,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion animation summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 428x file description"
+      "code coverage report for core tokens motion animation summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 420x file description"
     ],
     "c": "docs"
   },
@@ -12936,7 +12906,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 448x file description"
+      "code coverage report for core tokens motion notify summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 449x file description"
     ],
     "c": "docs"
   },
@@ -12966,7 +12936,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion prefetch summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 451x file description"
+      "code coverage report for core tokens motion prefetch summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 446x file description"
     ],
     "c": "docs"
   },
@@ -13011,7 +12981,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion skeleton summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 425x file description"
+      "code coverage report for core tokens motion skeleton summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 417x file description"
     ],
     "c": "docs"
   },
@@ -13374,22 +13344,7 @@
       "core",
       "tokens",
       "selectors",
-      "code coverage report for core tokens selectors common summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 428x file description"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/selectors/cookies.ts.html",
-    "t": "Cookies.ts",
-    "d": "Coverage — Core — Cookies.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "cookies.ts",
-      "core",
-      "tokens",
-      "selectors",
-      "code coverage report for core tokens selectors cookies summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 185x file description"
+      "code coverage report for core tokens selectors common summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 420x file description"
     ],
     "c": "docs"
   },
@@ -13509,7 +13464,7 @@
       "core",
       "tokens",
       "selectors",
-      "code coverage report for core tokens selectors skeleton summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 425x file description"
+      "code coverage report for core tokens selectors skeleton summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 417x file description"
     ],
     "c": "docs"
   },
@@ -13870,7 +13825,7 @@
       "core",
       "tokens",
       "strings",
-      "code coverage report for core tokens strings debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 433x file description"
+      "code coverage report for core tokens strings debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 425x file description"
     ],
     "c": "docs"
   },
@@ -14301,7 +14256,7 @@
       "core",
       "utils",
       "burn",
-      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 97415x 81969x 81469x 81397x file"
+      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 101000x 84942x 84441x 84392x"
     ],
     "c": "docs"
   },
@@ -14458,7 +14413,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 321x 3000x 2994x 16x 2978x"
+      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 310x 2871x 2865x 16x 2849x"
     ],
     "c": "docs"
   },
@@ -14488,7 +14443,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 946x 21x 1929x 208x"
+      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 952x 21x 1940x 208x"
     ],
     "c": "docs"
   },
@@ -15412,7 +15367,7 @@
       "canvas",
       "widgets",
       "theme-slider",
-      "code coverage report for core utils canvas widgets theme slider math summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 62x 486x"
+      "code coverage report for core utils canvas widgets theme slider math summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 62x 494x"
     ],
     "c": "docs"
   },
@@ -16177,7 +16132,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 385x 16325x 16324x"
+      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 374x 16219x 16218x"
     ],
     "c": "docs"
   },
@@ -16192,7 +16147,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 163x 2210x 862x file"
+      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 163x 2210x 870x file"
     ],
     "c": "docs"
   },
@@ -16282,7 +16237,7 @@
       "utils",
       "perf",
       "stats",
-      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 328x 327x file"
+      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 169x 168x file"
     ],
     "c": "docs"
   },
@@ -16631,7 +16586,7 @@
       "coverage-core",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10677 branches 5832 functions 1484 lines 9706 press the next uncovered block previous filter file core 480 309 440 browser debug"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10674 branches 5832 functions 1484 lines 9703 press the next uncovered block previous filter file core 480 309 440 browser debug"
     ],
     "c": "docs"
   },
@@ -16786,7 +16741,7 @@
       "coverage-docs",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 910 branches 472 functions 234 lines 817 press the next uncovered block previous filter file docs tsx 280 155 261 copy guard nav"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 907 branches 470 functions 234 lines 814 press the next uncovered block previous filter file docs tsx 280 155 261 copy guard nav"
     ],
     "c": "docs"
   },
@@ -16884,7 +16839,7 @@
       "coverage-docs",
       "coverage",
       "telemetry.ts",
-      "code coverage report for telemetry summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 18x 13x 15x 14x file docs description copy"
+      "code coverage report for telemetry summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 17x 13x 14x file docs description copy"
     ],
     "c": "docs"
   },
@@ -18747,7 +18702,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 28x 24x 121x 178x"
+      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 28x 24x 121x 184x"
     ],
     "c": "docs"
   },
@@ -18807,7 +18762,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 16x 15x 11x 13x"
+      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 17x 16x 12x 13x"
     ],
     "c": "docs"
   },
@@ -19045,7 +19000,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 192x"
+      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 204x"
     ],
     "c": "docs"
   },
@@ -19060,7 +19015,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 527x 525x"
+      "code coverage report for components carousel mentions deck observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 529x 527x"
     ],
     "c": "docs"
   },
@@ -19302,7 +19257,7 @@
       "components",
       "dialogs",
       "preferences",
-      "code coverage report for components dialogs preferences sync summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 271x 109x 162x"
+      "code coverage report for components dialogs preferences sync summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 272x 110x 162x"
     ],
     "c": "docs"
   },
@@ -19317,7 +19272,7 @@
       "components",
       "dialogs",
       "preferences",
-      "code coverage report for components dialogs preferences types summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 39x 141x file"
+      "code coverage report for components dialogs preferences types summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 39x 144x file"
     ],
     "c": "docs"
   },
@@ -19341,20 +19296,6 @@
     "t": "Feedback",
     "d": "",
     "k": ["docs", "feedback", "/docs/coverage-website/components/feedback"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/feedback/CookieBanner.tsx.html",
-    "t": "CookieBanner.tsx",
-    "d": "Coverage — Website — CookieBanner.tsx",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "cookiebanner.tsx",
-      "components",
-      "feedback",
-      "code coverage report for components feedback cookiebanner tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
-    ],
     "c": "docs"
   },
   {
@@ -20521,7 +20462,7 @@
       "components",
       "media",
       "figure",
-      "code coverage report for components media figure summary sorter background image url sort arrow sprite png all files 100 statements 415 branches 409 functions lines 366 press the next uncovered block previous filter file load 226 179 198"
+      "code coverage report for components media figure summary sorter background image url sort arrow sprite png all files 100 statements 433 branches 419 functions lines 383 press the next uncovered block previous filter file load 243 189 214"
     ],
     "c": "docs"
   },
@@ -20536,7 +20477,7 @@
       "components",
       "media",
       "figure",
-      "code coverage report for components media figure load summary sorter background image url sort arrow sprite png all files 100 statements 226 branches 179 functions lines 198 press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for components media figure load summary sorter background image url sort arrow sprite png all files 100 statements 243 branches 189 functions lines 214 press the next uncovered block previous filter 101 102 103 104"
     ],
     "c": "docs"
   },
@@ -20610,7 +20551,7 @@
       "index",
       "components",
       "media",
-      "code coverage report for components media summary sorter background image url sort arrow sprite png all files 100 statements 344 branches 206 functions 105 lines 327 press the next uncovered block previous filter file animdemo tsx drawtext"
+      "code coverage report for components media summary sorter background image url sort arrow sprite png all files 100 statements 346 branches 206 functions 105 lines 329 press the next uncovered block previous filter file animdemo tsx drawtext"
     ],
     "c": "docs"
   },
@@ -21094,7 +21035,7 @@
       "coverage-website",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 9403 branches 6457 functions 1829 lines 8415 press the next uncovered block previous filter file components carousel 294 101 108"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 9423 branches 6467 functions 1831 lines 8434 press the next uncovered block previous filter file components carousel 294 101 108"
     ],
     "c": "docs"
   },
@@ -21174,7 +21115,7 @@
       "index",
       "views",
       "animations",
-      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t17"
+      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18"
     ],
     "c": "docs"
   },
@@ -21300,7 +21241,7 @@
       "index",
       "views",
       "legal",
-      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t17 823z"
+      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18 021z"
     ],
     "c": "docs"
   },
@@ -21489,7 +21430,7 @@
       "index",
       "views",
       "search",
-      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t17 823z"
+      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18 021z"
     ],
     "c": "docs"
   },
@@ -59550,7 +59491,7 @@
       "patches",
       "carousel-media",
       "functions",
-      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide element node own tree and host safaripatchableel types interfaces"
+      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide _element node own tree and host element safaripatchableel types"
     ],
     "c": "docs"
   },
@@ -77779,7 +77720,7 @@
       "burn",
       "types",
       "interfaces",
-      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match extends element string"
+      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match _extends_ element string"
     ],
     "c": "docs"
   },
@@ -91782,7 +91723,7 @@
       "setup",
       "scene-setup",
       "functions",
-      "parameters three orbitcontrols returns luiskr com readme experiments earth playground setup scene setupscenecamera function void defined perspective camera orbit controls earthstate runtime state interfaces __module typeof"
+      "parameters three orbitcontrols returns luiskr com readme experiments earth playground setup scene setupscenecamera function void defined perspective camera orbit controls earthstate runtime state interfaces __module _typeof_"
     ],
     "c": "docs"
   },
@@ -96285,7 +96226,7 @@
       "engine",
       "materials",
       "functions",
-      "type parameters opts returns luiskr com readme experiments star field engine materials matparams function defined copy without keys whose value undefined safe spread into any material parameter object extends record string unknown possibly"
+      "type parameters opts returns luiskr com readme experiments star field engine materials matparams function defined copy without keys whose value undefined safe spread into any material parameter object _extends_ record string unknown"
     ],
     "c": "docs"
   },
