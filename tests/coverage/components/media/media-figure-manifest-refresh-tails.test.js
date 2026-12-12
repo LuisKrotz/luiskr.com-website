@@ -58,10 +58,12 @@ describe('media-figure manifest refresh', () => {
     const vidArrive = mkFigure(STEM_V, true)
     const vidBare = mkFigure(STEM_V, true)
     const imgArrive = mkFigure(STEM_I, false)
+    const imgSwap = mkFigure(STEM_FULL, false)
 
     document.body.appendChild(vidArrive)
     document.body.appendChild(vidBare)
     document.body.appendChild(imgArrive)
+    document.body.appendChild(imgSwap)
 
     // The no-captions placeholder is pulled from this copy pre-arrival so
     // the refresh takes the placeholderTrack-absent arm — the attach must
@@ -120,9 +122,17 @@ describe('media-figure manifest refresh', () => {
     expect(thumbEl(imgArrive).getAttribute(MEDIA_ATTRS.LONGDESC)).toBe(LONGDESC_URL)
     expect(highEl(imgArrive).getAttribute(MEDIA_ATTRS.LONGDESC)).toBe(LONGDESC_URL)
 
+    // A thumbless full-only asset starts on the optimistic thumb before
+    // arrival, then the refresh swaps the live paint to the proven full
+    // compressed derivative.
+    expect(thumbEl(imgSwap).src).toBe(
+      `${CDN_URLS.CDN_BASE}${STEM_FULL}${MEDIA.MOZ}${MEDIA.Q100}${MEDIA.EXT}`
+    )
+
     vidArrive.remove()
     vidBare.remove()
     imgArrive.remove()
+    imgSwap.remove()
   })
 
   test('late mounts render proven markup and the refresh stays a no-op', () => {
