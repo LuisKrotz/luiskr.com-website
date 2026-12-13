@@ -59,6 +59,7 @@ export class ViewProject extends BaseComponent {
   _descFitObserver: ResizeObserver | null = null // refits description promotions on reveal/resize
   _descFitRaf = 0 // pending rAF hop that keeps RO notifications write-free
   _descFontsWired = false // fonts.ready refit armed once — font metrics can flip the verdict
+  _postRenderPassesPending = false // coalesces chained post-render layout passes
 
   constructor() {
     super(mergeTiered(internalStyles, modalStyles))
@@ -238,18 +239,45 @@ export class ViewProject extends BaseComponent {
     return renderProject(this)
   }
 
-  /** Lifecycle: re-binds carousels/modal after re-render. */
+  /**
+   * Lifecycle: re-binds carousels/modal after re-render. Each layout pass
+   * gets its own frame so the combined reads/writes cannot monopolize a
+   * 240Hz frame budget on large projects.
+   */
 
   override onUpdated() {
-    requestAnimationFrame(() => {
-      this._bindCarousels()
+    if (this._postRenderPassesPending) return
 
-      this._updateModalDOM()
+    this._postRenderPassesPending = true
 
-      this._syncTitleMarquee()
+    let passIndex = 0
 
-      this._fitDescriptionSizes()
-    })
+    const passes = [
+      () => this._bindCarousels(),
+      () => this._updateModalDOM(),
+      () => this._syncTitleMarquee(),
+      () => this._fitDescriptionSizes(),
+    ]
+
+    const runPass = () => {
+      if (!this.isConnected) {
+        this._postRenderPassesPending = false
+
+        return
+      }
+
+      passes[passIndex]()
+
+      passIndex++
+
+      if (passIndex < passes.length) {
+        requestAnimationFrame(runPass)
+      } else {
+        this._postRenderPassesPending = false
+      }
+    }
+
+    requestAnimationFrame(runPass)
   }
 }
 
