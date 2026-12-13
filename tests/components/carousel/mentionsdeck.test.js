@@ -28,6 +28,7 @@ import {
 } from '@website/components/carousel/mentions-deck/autoplay.js'
 import {
   forceBadgeMediaLoad,
+  onResize,
   setupObserver,
 } from '@website/components/carousel/mentions-deck/observer.js'
 import store from '@core/store.js'
@@ -643,5 +644,36 @@ describe('MentionsDeck', () => {
     globalThis.IntersectionObserver = OrigIO
     store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, false)
     stopAutoplay(el)
+  })
+
+  test('promotes badges that become horizontally visible across a resize', () => {
+    const card = document.createElement(HTML_TAGS.ARTICLE)
+    const badge = document.createElement(HTML_TAGS.IMG)
+
+    card.className = C.MENTIONS_DECK_CARD
+    card.style.visibility = ATTR_VALUES.VISIBLE
+    badge.className = C.MENTIONS_DECK_CARD_IMG
+    badge.setAttribute(DATA_ATTRS.DATA_SRC, TEST_AWARDS.AI_READY_MEDIA_PATH)
+    card.appendChild(badge)
+
+    const host = {
+      isEnteredViewport: false,
+      measure: jest.fn(),
+      applyPoses: jest.fn(),
+      $$: () => [badge],
+    }
+
+    onResize(host)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBe(TEST_AWARDS.AI_READY_MEDIA_PATH)
+
+    host.isEnteredViewport = true
+    card.style.visibility = ATTR_VALUES.HIDDEN
+    onResize(host)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBe(TEST_AWARDS.AI_READY_MEDIA_PATH)
+
+    card.style.visibility = ATTR_VALUES.VISIBLE
+    onResize(host)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBeNull()
+    expect(badge.getAttribute(MEDIA_ATTRS.SRC)).toBe(TEST_AWARDS.AI_READY_MEDIA_PATH)
   })
 })

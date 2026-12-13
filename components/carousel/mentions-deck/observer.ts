@@ -103,4 +103,10 @@ export function onResize(host: MentionsDeck): void {
   host.measure()
 
   host.applyPoses()
+
+  // Widening the strip can flip edge cards from hidden to visible without
+  // any vertical intersection or active-index change. Re-run the horizontal
+  // promotion after the pose write so newly revealed badges do not remain
+  // transparent placeholders when autoplay is paused/off.
+  if (host.isEnteredViewport) forceBadgeMediaLoad(host, true)
 }
