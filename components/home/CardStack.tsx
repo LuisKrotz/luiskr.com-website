@@ -130,7 +130,8 @@ export class CardStack extends BaseComponent {
   _settleTimer: ReturnType<typeof setTimeout> | null = null // RO-less reveal fallback — fires SETTLE_FALLBACK_MS after the first items-bearing pose pass when no ResizeObserver delivery can arrive
   _firstPoseLanded = false // a measured pose pass completed (RO delivery or the fallback timer) — the reveal's measurement half
   _fontsArmed = false // the document.fonts.ready wait is armed — set once so repeated onUpdated passes don't pile up .then callbacks
-  _fontsReady = false // webfonts resolved — the reveal's metric half: the front card's copy height, the header/foot chrome, and every line-wrap input is font-dependent, so revealing before fonts.ready settles lets the font swap re-pose the pile in view (the load flicker); engines without the Font Loading API treat it as resolved
+  _fontsReady = false // webfonts resolved or the bounded font wait elapsed — the reveal's metric half: the front card's copy height, the header/foot chrome, and every line-wrap input is font-dependent, so revealing immediately re-poses the pile in view when the swap lands; engines without the Font Loading API treat it as resolved
+  _fontsTimer: ReturnType<typeof setTimeout> | null = null // bounded font-wait timeout — keeps a slow multi-family stylesheet from holding the whole coverflow hidden for seconds
   _revealArmed = false // the final hidden measure/pose/fit ran — the reveal waits for the deck box to go quiet before lifting
   _fitMovedDeck = false // the last fitDeckToFront's min-height write resized the deck — its rAF-hopped _deckResize is still in flight, so lifting now would let that re-pose paint post-reveal
   _revealForced = false // the quiesce timer fired — the armed reveal lifts on the next delivery regardless of band stability (bounded wait; a late RO hop re-poses after, same as today)
@@ -306,6 +307,12 @@ export class CardStack extends BaseComponent {
       this._revealTimer = null
     }
 
+    if (this._fontsTimer) {
+      clearTimeout(this._fontsTimer)
+
+      this._fontsTimer = null
+    }
+
     // A re-mount re-pends only while the document is unproven — once a
     // settle landed here, a remounted deck poses synchronously at first
     // paint, so the gate stays lifted and the deck never flashes out.
@@ -424,11 +431,28 @@ export class CardStack extends BaseComponent {
           if (!fontSet) {
             this._fontsReady = true
           } else {
-            fontSet.ready.then(() => {
+            const markFontsReady = () => {
+              if (this._fontsTimer) {
+                clearTimeout(this._fontsTimer)
+
+                this._fontsTimer = null
+              }
+
+              if (this._fontsReady) return
+
               this._fontsReady = true
 
               this._maybeReveal()
-            })
+            }
+
+            fontSet.ready.then(markFontsReady)
+
+            // document.fonts.ready settles only after every face in the
+            // large multi-family stylesheet finishes. On a slow network
+            // that hides the already-measured coverflow for seconds even
+            // though the fallback metric delta is small, so the font wait
+            // is bounded and the fit observer absorbs a late swap.
+            this._fontsTimer = setTimeout(markFontsReady, CARD_STACK_LAYOUT.FONT_REVEAL_TIMEOUT_MS)
           }
         }
       }

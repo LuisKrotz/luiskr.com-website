@@ -68,6 +68,24 @@ function coverSrc(host: CardStack, item: CardStackItem): string {
   return encodeMediaUrl(`${host.storage}${DB_PATHS.COVERS}${item.image}${host.ext}`)
 }
 
+/**
+ * Whether a card belongs to the initially visible ring neighbourhood.
+ * Raw low indices miss the wrap-around previous card — on a fresh 0-based
+ * deck that is the LAST item — so a lazy previous sliver can become the
+ * mobile LCP while the eager slots fetch cards that project smaller.
+ * Ring distance priorities active ±(EAGER_TILES−1), independent of array
+ * position.
+ * @param host The CardStack element.
+ * @param i Card index inside deckItems.
+ * @returns True when the card may start its media fetch immediately.
+ */
+function isEagerCard(host: CardStack, i: number): boolean {
+  const len = host.deckItems.length
+  const linear = Math.abs(i - host.activeIdx)
+
+  return Math.min(linear, len - linear) < CARD_STACK_LAYOUT.EAGER_TILES
+}
+
 /** One coverflow card — a stretched-link cover over the in-card project
  *  copy. Geometry arrives via applyPoses() writes (translate3d + tilt in
  *  the deck's perspective). The media fills the whole card on fan tiers
@@ -80,7 +98,7 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
 
   const covers = coverVariants(src)
 
-  const isEager = i < CARD_STACK_LAYOUT.EAGER_TILES
+  const isEager = isEagerCard(host, i)
 
   const decoding = isEager ? MEDIA_ATTRS.DECODING_SYNC : MEDIA_ATTRS.DECODING_ASYNC
 
@@ -156,14 +174,16 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
               draggable={ATTR_VALUES.FALSE}
               decoding={decoding}
               // The LQIP is the painted cover until the high ladder
-              // confirms its first rung. Because deep fan cards can still
-              // project larger than the active card, any lazy thumb can
-              // become the LCP image and sit unloaded for seconds; thumbs
-              // are the tiny kodak tier, so every visible card may start
-              // this layer immediately while the heavy high layers keep
-              // their per-index priority.
-              loading={MEDIA_ATTRS.LOADING_EAGER}
-              fetchpriority={MEDIA_ATTRS.FETCH_PRIORITY_HIGH}
+              // confirms its first rung. Only the visible ring
+              // neighbourhood may fetch eagerly: every card is absolutely
+              // stacked over the same origin before the pose pass, so
+              // browser visibility heuristics cannot tell a meaningful
+              // side sliver from a covered deep card. Prioritizing every
+              // thumb made the wrap-around previous card queue behind a
+              // dozen tiny but irrelevant fetches even though it can be
+              // the mobile LCP.
+              loading={loading}
+              fetchpriority={fetchpriority}
               className={`${C.CARD_STACK_CARD_IMG} ${C.CARD_STACK_CARD_IMG_THUMB}`}
               src={
                 mediaManifestReady() || mediaManifestFailed()

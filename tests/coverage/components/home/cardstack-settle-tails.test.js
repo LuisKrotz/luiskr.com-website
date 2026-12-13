@@ -179,6 +179,66 @@ describe('CardStack mount settle gate', () => {
     await waitFor(() => el2._settled === true)
   })
 
+  test('the bounded font wait reveals when document fonts stay pending', async () => {
+    jest.useFakeTimers()
+
+    let resolveFonts
+    const ready = new Promise((res) => {
+      resolveFonts = res
+    })
+
+    Object.defineProperty(document, 'fonts', { value: { ready }, configurable: true })
+    cleanups.push(() => delete document.fonts)
+
+    const el = new CardStack()
+    cleanups.push(mount(el))
+
+    el._settled = false
+
+    el.processedItems = [item(0), item(1)]
+
+    expect(el._fontsTimer).not.toBeNull()
+
+    el._settleDeck()
+
+    jest.advanceTimersByTime(CARD_STACK_LAYOUT.FONT_REVEAL_TIMEOUT_MS)
+
+    expect(el._fontsReady).toBe(true)
+    expect(el._fontsTimer).toBeNull()
+    expect(el._settled).toBe(false)
+
+    jest.advanceTimersByTime(CARD_STACK_LAYOUT.SETTLE_FALLBACK_MS)
+
+    expect(el._settled).toBe(true)
+
+    // The late promise edge lands after the timeout arm — it must be an
+    // idempotent no-op rather than re-posing or re-arming the reveal.
+    resolveFonts()
+    await Promise.resolve()
+
+    expect(el._settled).toBe(true)
+  })
+
+  test('onDestroy clears a pending bounded font wait', () => {
+    const ready = new Promise(() => {})
+
+    Object.defineProperty(document, 'fonts', { value: { ready }, configurable: true })
+    cleanups.push(() => delete document.fonts)
+
+    const el = new CardStack()
+    const unmount = mount(el)
+
+    el._settled = false
+
+    el.processedItems = [item(0)]
+
+    expect(el._fontsTimer).not.toBeNull()
+
+    unmount()
+
+    expect(el._fontsTimer).toBeNull()
+  })
+
   test('_maybeReveal on a detached element is a no-op', () => {
     const el = new CardStack()
 
