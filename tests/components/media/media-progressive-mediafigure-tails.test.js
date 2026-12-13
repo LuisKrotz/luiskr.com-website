@@ -244,7 +244,7 @@ describe('MediaFigure tails', () => {
       configurable: true,
     })
 
-    const el = mount(videoAttrs())
+    const el = mount({ ...videoAttrs(), [MEDIA_ATTRS.WIDTH]: '4000' })
     const vid = el.$(HTML_TAGS.VIDEO)
 
     expect(el.observer).toBeTruthy()

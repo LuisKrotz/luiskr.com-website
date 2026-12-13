@@ -184,7 +184,7 @@ describe('MediaFigure — Progressive Loading & Media', () => {
         json: async () => [
           `${SRC}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
           `${SRC}${MEDIA.VIDEO_THUMB_EXT}`,
-          `${SRC}${MEDIA.VIDEO_SCALE}${MEDIA.VIDEO_THUMB_EXT}`,
+          `${SRC}${MEDIA.VIDEO_SCALE_BARE}${MEDIA.VIDEO_THUMB_EXT}`,
           `${SRC}${MEDIA.WEBM_EXT}`,
           `${SRC}${MEDIA.VIDEO_SCALE}${MEDIA.WEBM_EXT}`,
           `${SRC}${MEDIA.VIDEO_SCALE}${MEDIA.VIDEO_EXT}`,
@@ -232,10 +232,10 @@ describe('MediaFigure — Progressive Loading & Media', () => {
       expect(expected).toBe('https://storage.example.com/projects/test/image.mp4-scaledown-2x.mp4')
     })
 
-    test('video scale-down poster: MEDIA.VIDEO_SCALE + VIDEO_THUMB_EXT', () => {
-      const expected = BASE_STORAGE + SRC + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_THUMB_EXT
+    test('video scale-down poster: MEDIA.VIDEO_SCALE_BARE + VIDEO_THUMB_EXT', () => {
+      const expected = BASE_STORAGE + SRC + MEDIA.VIDEO_SCALE_BARE + MEDIA.VIDEO_THUMB_EXT
       expect(expected).toBe(
-        'https://storage.example.com/projects/test/image.mp4-scaledown-2x.mp4.jpg-thumb.jpg'
+        'https://storage.example.com/projects/test/image-scaledown-2x.mp4.jpg-thumb.jpg'
       )
     })
 
@@ -266,7 +266,7 @@ describe('MediaFigure — Progressive Loading & Media', () => {
       el.setAttribute(MEDIA_ATTRS.IS_VIDEO, STATE_STRINGS.TRUE)
       el.setAttribute(MEDIA_ATTRS.SRC, SRC)
       el.onInit()
-      const expectedPoster1 = ACTUAL_STORAGE + SRC + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_THUMB_EXT
+      const expectedPoster1 = ACTUAL_STORAGE + SRC + MEDIA.VIDEO_SCALE_BARE + MEDIA.VIDEO_THUMB_EXT
       expect(el.poster[1]).toBe(expectedPoster1)
     })
 

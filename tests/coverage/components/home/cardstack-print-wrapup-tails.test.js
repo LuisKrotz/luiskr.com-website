@@ -19,6 +19,8 @@ import { PRINT_CLASSES } from '@core/tokens/classes/print.js'
 import { CACHE_STORAGE_KEYS } from '@core/tokens/data/storage.js'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
+import { WINDOW_EVENTS } from '@core/tokens/events/dom.js'
+import { STATE_STRINGS } from '@core/tokens/strings/state.js'
 import { mount, waitFor } from '@tests/fixtures/test-constants.js'
 
 /** Card-item factory — unique link/image/label per index, overrides merge in. */
@@ -57,6 +59,36 @@ afterEach(() => {
 })
 
 describe('cardstack/print wrapup tails', () => {
+  test('the paper-copy warm waits for window load before taking an idle slice', () => {
+    const readyState = Object.getOwnPropertyDescriptor(document, 'readyState')
+    let idleCalls = 0
+
+    Object.defineProperty(document, 'readyState', {
+      configurable: true,
+      get: () => STATE_STRINGS.LOADING,
+    })
+
+    window.requestIdleCallback = (cb) => {
+      idleCalls += 1
+      cb()
+
+      return 1
+    }
+
+    try {
+      warmPrintCopy(stubHost([]))
+
+      expect(idleCalls).toBe(0)
+
+      window.dispatchEvent(new window.Event(WINDOW_EVENTS.LOAD))
+
+      expect(idleCalls).toBe(1)
+    } finally {
+      if (readyState) Object.defineProperty(document, 'readyState', readyState)
+      else delete document.readyState
+    }
+  })
+
   test('the idle fallback schedules warm on setTimeout and resolves copy', async () => {
     // No requestIdleCallback → the else arm schedules the warm loop on
     // setTimeout(FALLBACK_DELAY) instead of the idle slice.

@@ -20,10 +20,12 @@ import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
 import { h, Fragment } from '@core/jsx.js'
 import { appText, indexedText } from '@core/locale/ui-text.js'
 import { excerptHeading, stripHtml, svgPlaceholder } from '@core/utils/index.js'
-import type { ProjectMediaItem, SectionChild } from './types.js'
+import { readerHeroDimsOr } from '@core/utils/reader-hero-dims.js'
+import type { CustomCarouselElement, ProjectMediaItem, SectionChild } from './types.js'
 import type { ViewProject } from './Project.js'
 import { COVER_DIMENSIONS, GENERIC_DIMENSIONS } from '@core/tokens/media/dimensions.js'
-import { CAROUSEL_LAYOUT } from '@core/tokens/motion/carousel.js'
+import { CAROUSEL_LAYOUT, CAROUSEL_LOADING } from '@core/tokens/motion/carousel.js'
+import { configureProjectCarousel } from './carousels.js'
 import { TITLE_MARQUEE } from '@core/tokens/motion/marquee.js'
 
 /**
@@ -65,6 +67,11 @@ export function renderProject(c: ViewProject) {
   const carouselNums = (t?.sections ?? []).map((section) =>
     section.map((child) => (typeof child[0] === TYPE_STRINGS.STRING ? 0 : ++carouselSeq))
   )
+
+  // Direct prerendered landings hand the live skeleton the hero's real
+  // intrinsic ratio; client-side navigation simply keeps the generic
+  // fallback until the CMS object arrives.
+  const heroDims = readerHeroDimsOr(COVER_DIMENSIONS.COVER_WIDTH, COVER_DIMENSIONS.COVER_HEIGHT)
 
   return (
     <article>
@@ -120,9 +127,9 @@ export function renderProject(c: ViewProject) {
               <img
                 decoding={MEDIA_ATTRS.DECODING_ASYNC}
                 className={MEDIA_CLASSES.RENDER_PLACEHOLDER}
-                src={svgPlaceholder(COVER_DIMENSIONS.COVER_WIDTH, COVER_DIMENSIONS.COVER_HEIGHT)}
-                width={COVER_DIMENSIONS.COVER_WIDTH}
-                height={COVER_DIMENSIONS.COVER_HEIGHT}
+                src={svgPlaceholder(heroDims[0], heroDims[1])}
+                width={heroDims[0]}
+                height={heroDims[1]}
                 // Skeleton paint — no project copy is loaded yet, so the
                 // route slug stands in as the crawler-visible alt (the
                 // layer is aria-hidden; AT never hears it).
@@ -197,6 +204,18 @@ export function renderProject(c: ViewProject) {
                           // masonry wall on desktop; <media-mosaic> swaps to
                           // the carousel itself at ≤640px.
                           <media-mosaic
+                            ref={(el) => {
+                              // Eager media rows receive their data before
+                              // insertion: the first connected render is
+                              // already populated, so the host never paints
+                              // as a zero-height box and then pushes the
+                              // column down (the residual project CLS).
+                              if (
+                                carouselNums[parentKey][childKey] <= CAROUSEL_LOADING.EAGER_COUNT
+                              ) {
+                                configureProjectCarousel(c, el as CustomCarouselElement, mediaItems)
+                              }
+                            }}
                             {...{
                               [DATA_ATTRS.DATA_SEC_IDX]: parentKey,
                               [DATA_ATTRS.DATA_CAROUSEL_IDX]: childKey,
@@ -204,6 +223,13 @@ export function renderProject(c: ViewProject) {
                           />
                         ) : (
                           <custom-carousel
+                            ref={(el) => {
+                              if (
+                                carouselNums[parentKey][childKey] <= CAROUSEL_LOADING.EAGER_COUNT
+                              ) {
+                                configureProjectCarousel(c, el as CustomCarouselElement, mediaItems)
+                              }
+                            }}
                             {...{
                               [DATA_ATTRS.DATA_SEC_IDX]: parentKey,
                               [DATA_ATTRS.DATA_CAROUSEL_IDX]: childKey,

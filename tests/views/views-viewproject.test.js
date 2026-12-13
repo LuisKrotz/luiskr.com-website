@@ -9,6 +9,7 @@ import { COMPONENT_TAGS } from '@core/tokens/elements/components.js'
 import { HOME_MOSAIC_CLASSES } from '@core/tokens/classes/mosaic.js'
 import { SKELETON_CLASSES } from '@core/tokens/classes/skeleton.js'
 import { INTERNAL_CLASSES } from '@core/tokens/classes/project.js'
+import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
 import { LABEL_TEXT } from '@core/tokens/strings/text.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
 import { COVER_DIMENSIONS } from '@core/tokens/media/dimensions.js'
@@ -18,6 +19,8 @@ import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { TITLE_MARQUEE } from '@core/tokens/motion/marquee.js'
 import { WINDOW_EVENTS } from '@core/tokens/events/dom.js'
+import { CAROUSEL_LOADING } from '@core/tokens/motion/carousel.js'
+import { READER_STRINGS } from '@core/tokens/strings/reader.js'
 
 // ─── Local selector helpers (derived from TAGS/CLASSES) ───────────────────────
 const S = {
@@ -56,6 +59,21 @@ describe('ViewProject', () => {
     expect(skeletonTitle).not.toBeNull()
     expect(skeletonCover).not.toBeNull()
     expect(projectEl.shadowRoot.textContent).not.toContain(LABEL_TEXT.LOADING)
+  })
+
+  test('reserves the prerendered hero ratio while project data resolves', () => {
+    window[READER_STRINGS.WINDOW_HERO_DIMS] = [1920, 693]
+
+    try {
+      projectEl._updateDom()
+
+      const placeholder = projectEl.shadowRoot.querySelector(`.${MEDIA_CLASSES.RENDER_PLACEHOLDER}`)
+
+      expect(placeholder.getAttribute(MEDIA_ATTRS.WIDTH)).toBe('1920')
+      expect(placeholder.getAttribute(MEDIA_ATTRS.HEIGHT)).toBe('693')
+    } finally {
+      delete window[READER_STRINGS.WINDOW_HERO_DIMS]
+    }
   })
 
   test('renders title marquee and cover media when translations are provided', () => {
@@ -232,10 +250,12 @@ describe('ViewProject', () => {
       ],
     }
     projectEl._updateDom()
-    projectEl._bindCarousels()
 
     const carousel = projectEl.shadowRoot.querySelector(COMPONENT_TAGS.CUSTOM_CAROUSEL)
     expect(carousel).not.toBeNull()
+    expect(carousel.items.length).toBe(2)
+
+    projectEl._bindCarousels()
     expect(carousel.items.length).toBe(2)
   })
 
@@ -254,13 +274,60 @@ describe('ViewProject', () => {
       ],
     }
     projectEl._updateDom()
-    projectEl._bindCarousels()
 
     const mosaic = projectEl.shadowRoot.querySelector(COMPONENT_TAGS.MEDIA_MOSAIC)
     const carousel = projectEl.shadowRoot.querySelector(COMPONENT_TAGS.CUSTOM_CAROUSEL)
     expect(mosaic).not.toBeNull()
     expect(carousel).toBeNull()
     expect(mosaic.items.length).toBe(2)
+
+    projectEl._bindCarousels()
+    expect(mosaic.items.length).toBe(2)
+  })
+
+  test('configures only the eager carousel ordinals before insertion', () => {
+    const media = (n) => [{ src: `slide${n}`, size: [1920, 1080], label: `Slide ${n}` }]
+
+    projectEl.translations = {
+      title: 'Deferred Gallery',
+      folder: 'gallery/',
+      cover: { src: 'cover', size: [1920, 1080] },
+      sections: [[media(1)], [media(2)], [media(3)]],
+    }
+    projectEl._updateDom()
+
+    const carousels = projectEl.shadowRoot.querySelectorAll(COMPONENT_TAGS.CUSTOM_CAROUSEL)
+
+    expect(carousels.length).toBe(3)
+    ;[...carousels].forEach((carousel, index) => {
+      expect(carousel.items.length).toBe(index < CAROUSEL_LOADING.EAGER_COUNT ? 1 : 0)
+    })
+  })
+
+  test('leaves a deferred mosaic unconfigured before insertion', () => {
+    const media = (n) => [{ src: `slide${n}`, size: [1920, 1080], label: `Slide ${n}` }]
+
+    projectEl.translations = {
+      title: 'Deferred Mosaic Gallery',
+      folder: 'gallery/',
+      cover: { src: 'cover', size: [1920, 1080] },
+      sections: [
+        [media(1)],
+        [media(2)],
+        [
+          [
+            { src: 'wide', size: [1920, 1080], label: 'Wide shot' },
+            { src: 'tall', size: [900, 1800], label: 'Tall shot' },
+          ],
+        ],
+      ],
+    }
+    projectEl._updateDom()
+
+    const mosaic = projectEl.shadowRoot.querySelector(COMPONENT_TAGS.MEDIA_MOSAIC)
+
+    expect(mosaic).not.toBeNull()
+    expect(mosaic.items.length).toBe(0)
   })
 
   test('keeps custom-carousel for uniform-height sections', () => {

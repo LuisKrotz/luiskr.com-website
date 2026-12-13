@@ -52,6 +52,7 @@ import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
 import { COMMON_ATTRS } from '@core/tokens/attrs/common.js'
 import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
+import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
 import { KEYS } from '@core/tokens/primitives.js'
 import { MEDIA } from '@core/tokens/media/suffixes.js'
@@ -67,6 +68,7 @@ import {
 } from '@core/tokens/events/dom.js'
 import { PRINT_CLASSES } from '@core/tokens/classes/print.js'
 import { preparePrint, restorePrint } from '@website/components/home/cardstack/print.js'
+import { isEagerCard, primeIndexMedia } from '@website/components/home/cardstack/media.js'
 import { PREF_MUTATIONS } from '@core/tokens/events/mutations.js'
 import { resetViewportCache } from '@core/utils/dom.js'
 import store from '@core/store.js'
@@ -146,9 +148,9 @@ describe('CardStack facade tails', () => {
     el.onPointerDown(evt({}, deckEl(el)))
     el.onPointerMove(evt({ clientX: -40, timeStamp: 20 }, deckEl(el)))
     el.onPointerEnd(evt({ clientX: -40, timeStamp: 40 }, deckEl(el)))
-    el._unsubManifest = 'not-a-function'
+    el._unsubCoverManifest = 'not-a-function'
     el.onDestroy()
-    expect(el._unsubManifest).toBe('not-a-function')
+    expect(el._unsubCoverManifest).toBe('not-a-function')
     el.toggleIndex()
     expect(el.indexOpen).toBe(true)
     el.closeIndex()
@@ -1031,6 +1033,107 @@ describe('render tails — manifest + variants', () => {
     expect(subs.length).toBe(2)
     const idxItems = el.shadowRoot.querySelectorAll(`.${C.CARD_STACK_INDEX_ITEM}`)
     expect(idxItems.length).toBe(3)
+  })
+
+  test('deep fan cards defer high media until navigation primes their ring', async () => {
+    const wOrig = Object.getOwnPropertyDescriptor(window, 'innerWidth')
+
+    Object.defineProperty(window, 'innerWidth', { value: 1024, configurable: true })
+    resetViewportCache()
+
+    try {
+      const el = await mountItems(
+        Array.from({ length: 7 }, (_, n) => item(n, { image: n === 3 ? 'img-1' : 'img-0' }))
+      )
+      const highs = [...el.shadowRoot.querySelectorAll(SELS.HIGH)]
+
+      expect(highs.length).toBe(7)
+      expect(isEagerCard(el, 0)).toBe(true)
+      expect(isEagerCard(el, 1)).toBe(true)
+      expect(isEagerCard(el, 6)).toBe(true)
+      expect(isEagerCard(el, 3)).toBe(false)
+      expect(highs[0].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-0')
+      expect(highs[1].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-0')
+      expect(highs[6].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-0')
+      expect(highs[2].getAttribute(MEDIA_ATTRS.SRC)).not.toContain('img-0')
+      expect(highs[2].getAttribute(DATA_ATTRS.DATA_SRC)).toContain('img-0')
+      expect(highs[5].getAttribute(MEDIA_ATTRS.SRC)).not.toContain('img-0')
+
+      const indexThumbs = [...el.shadowRoot.querySelectorAll(`.${C.CARD_STACK_INDEX_THUMB}`)]
+
+      expect(indexThumbs[0].getAttribute(MEDIA_ATTRS.SRC)).not.toContain('img-0')
+      expect(indexThumbs[0].getAttribute(DATA_ATTRS.DATA_SRC)).toContain('img-0')
+
+      // copyDeferred's unusual edges: empty deferred values never promote,
+      // and a non-img data-src carrier copies src without media priority.
+      const emptyImg = document.createElement(HTML_TAGS.IMG)
+      emptyImg.setAttribute(DATA_ATTRS.DATA_SRC, ATTR_VALUES.EMPTY)
+      el._cardEls[2].appendChild(emptyImg)
+      const straySource = document.createElement(HTML_TAGS.SOURCE)
+      straySource.setAttribute(DATA_ATTRS.DATA_SRC, 'edge')
+      el._cardEls[2].appendChild(straySource)
+
+      highs[2].dispatchEvent(new Event('load'))
+      expect(highs[2].getAttribute(DATA_ATTRS.DATA_SRC)).toContain('img-0')
+
+      goTo(el, 2)
+
+      expect(highs[2].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-0')
+      expect(highs[2].getAttribute(DATA_ATTRS.DATA_SRC)).toBeNull()
+      expect(highs[2].getAttribute(MEDIA_ATTRS.LOADING)).toBe(MEDIA_ATTRS.LOADING_EAGER)
+      expect(highs[2].getAttribute(MEDIA_ATTRS.FETCH_PRIORITY)).toBe(
+        MEDIA_ATTRS.FETCH_PRIORITY_HIGH
+      )
+      expect(el._cardEls[2].querySelector(`[${DATA_ATTRS.DATA_SRCSET}]`)).toBeNull()
+      expect(emptyImg.getAttribute(DATA_ATTRS.DATA_SRC)).toBe(ATTR_VALUES.EMPTY)
+      expect(straySource.getAttribute(MEDIA_ATTRS.SRC)).toBe('edge')
+      expect(straySource.getAttribute(MEDIA_ATTRS.LOADING)).toBeNull()
+      expect(highs[5].getAttribute(MEDIA_ATTRS.SRC)).not.toContain('img-0')
+      expect(highs[5].getAttribute(DATA_ATTRS.DATA_SRC)).toContain('img-0')
+
+      el.toggleIndex()
+
+      expect(indexThumbs[0].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-0')
+      expect(indexThumbs[0].getAttribute(DATA_ATTRS.DATA_SRC)).toBeNull()
+
+      primeIndexMedia(new CardStack())
+    } finally {
+      if (wOrig) Object.defineProperty(window, 'innerWidth', wOrig)
+      resetViewportCache()
+    }
+  })
+
+  test('deep phone cards defer even the cover-stem fallback until their ring primes', async () => {
+    const wOrig = Object.getOwnPropertyDescriptor(window, 'innerWidth')
+
+    Object.defineProperty(window, 'innerWidth', { value: 390, configurable: true })
+    resetViewportCache()
+
+    try {
+      const el = await mountItems(
+        Array.from({ length: 7 }, (_, n) =>
+          item(n, { image: n === 2 ? 'img-9' : n === 3 ? 'img-0' : 'img-1' })
+        )
+      )
+      const highs = [...el.shadowRoot.querySelectorAll(SELS.HIGH)]
+
+      expect(highs.length).toBe(7)
+      expect(highs[2].getAttribute(MEDIA_ATTRS.SRC)).not.toContain('img-9')
+      expect(highs[2].getAttribute(DATA_ATTRS.DATA_SRC)).toContain('img-9')
+      expect(highs[3].getAttribute(MEDIA_ATTRS.SRC)).not.toContain('img-0')
+      expect(highs[3].getAttribute(DATA_ATTRS.DATA_SRC)).toContain('img-0')
+      expect(el._cardEls[3].querySelector(`[${DATA_ATTRS.DATA_SRCSET}]`)).toBeTruthy()
+
+      goTo(el, 2)
+
+      expect(highs[2].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-9')
+      expect(highs[2].getAttribute(DATA_ATTRS.DATA_SRC)).toBeNull()
+      expect(highs[3].getAttribute(MEDIA_ATTRS.SRC)).toContain('img-0')
+      expect(el._cardEls[3].querySelector(`[${DATA_ATTRS.DATA_SRCSET}]`)).toBeNull()
+    } finally {
+      if (wOrig) Object.defineProperty(window, 'innerWidth', wOrig)
+      resetViewportCache()
+    }
   })
 
   test('phone viewport mounts the high layer pre-resolved to covers.src when no rungs are proven', async () => {

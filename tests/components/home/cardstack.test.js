@@ -387,13 +387,13 @@ describe('CardStack — mount + data contract', () => {
   test('onDestroy clears raf + manifest sub', () => {
     el._rafId = requestAnimationFrame(() => {})
     const unsub = jest.fn()
-    el._unsubManifest = unsub
+    el._unsubCoverManifest = unsub
     el.onDestroy()
     expect(el._rafId).toBeNull()
-    expect(unsub).toHaveBeenCalled()
+    expect(unsub).toHaveBeenCalledTimes(1)
   })
 
-  test('a loaded media manifest fires the re-render subscriber on mount', async () => {
+  test('a loaded covers-only manifest fires the re-render subscriber on mount', async () => {
     const realFetch = globalThis.fetch
 
     globalThis.fetch = jest.fn(async () => ({
@@ -403,7 +403,7 @@ describe('CardStack — mount + data contract', () => {
 
     const m = await import('@core/utils/media/manifest.js')
 
-    await m.initMediaManifest()
+    await m.initCoverManifest()
 
     const fresh = new CardStack()
     const unmount = mount(fresh)
@@ -412,9 +412,7 @@ describe('CardStack — mount + data contract', () => {
 
     await waitFor(() => fresh._cardEls.length === ITEMS.length)
 
-    // keys were already resident → onMediaManifest invoked the arrow
-    // synchronously inside connectedCallback (one-shot _updateDom).
-    expect(fresh._unsubManifest).toEqual(expect.any(Function))
+    expect(fresh._unsubCoverManifest).toEqual(expect.any(Function))
 
     unmount()
 

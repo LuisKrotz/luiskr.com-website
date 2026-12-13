@@ -161,9 +161,16 @@ export function loadData(view: ViewProject, wait: number | false = false): void 
 
         view._updateDom()
 
-        requestAnimationFrame(() => {
-          view._bindCarousels()
+        // Configure the eager carousels in the same task as the data
+        // render. Waiting one frame paints their custom-element hosts as
+        // zero-height boxes first; when the track/control chrome lands a
+        // frame later the whole below-hero column shifts (the residual
+        // project-route CLS measured by Lighthouse). bindProjectCarousels
+        // still defers every below-fold carousel in idle batches — only
+        // the potentially visible eager pair pays the synchronous cost.
+        view._bindCarousels()
 
+        requestAnimationFrame(() => {
           view.checkAutoOpenModal()
         })
       }

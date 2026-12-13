@@ -13,6 +13,7 @@
  */
 
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { MEDIA_QUERIES } from '@core/tokens/primitives.js'
 import {
   coverVariants,
@@ -75,6 +76,18 @@ const renderCard = (
   // crawlers counting alt="" as missing still see text on every <img>.
   const altText = project.description || project.link || ATTR_VALUES.EMPTY
 
+  const placeholderSrc = svgPlaceholder(
+    project.imageW || GENERIC_DIMENSIONS.DEFAULT_WIDTH,
+    project.imageH || GENERIC_DIMENSIONS.DEFAULT_HEIGHT
+  )
+
+  const thumbSrc = mediaManifestReady() || mediaManifestFailed() ? covers.src : placeholderSrc
+
+  const highSrc =
+    reached ||
+    (covers.rungs[0]?.jpg === project.imageSrc ? covers.src : covers.rungs[0]?.jpg) ||
+    ATTR_VALUES.EMPTY
+
   return (
     <a
       href={project.fullPath}
@@ -110,12 +123,23 @@ const renderCard = (
                 {(covers.mobileWebp || covers.mobileJpg) && (
                   <source
                     media={MEDIA_QUERIES.MAX_WIDTH_768}
-                    srcset={covers.mobileWebp || covers.mobileJpg}
+                    srcset={closed ? undefined : covers.mobileWebp || covers.mobileJpg}
+                    {...{
+                      [DATA_ATTRS.DATA_SRCSET]: closed
+                        ? covers.mobileWebp || covers.mobileJpg
+                        : undefined,
+                    }}
                     type={covers.mobileWebp ? MEDIA_ATTRS.IMAGE_WEBP : undefined}
                   />
                 )}
 
-                {covers.webp && <source srcset={covers.webp} type={MEDIA_ATTRS.IMAGE_WEBP} />}
+                {covers.webp && (
+                  <source
+                    srcset={closed ? undefined : covers.webp}
+                    {...{ [DATA_ATTRS.DATA_SRCSET]: closed ? covers.webp : undefined }}
+                    type={MEDIA_ATTRS.IMAGE_WEBP}
+                  />
+                )}
 
                 {/* The manifest is boot-idle-deferred: until it settles the
                     real URL stays off the wire — the LQIP placeholder owns
@@ -123,14 +147,8 @@ const renderCard = (
                     jpg into the LCP/first-payload budget. On arrival the
                     manifest listener re-renders with proven thumbs/webp. */}
                 <img
-                  src={
-                    mediaManifestReady() || mediaManifestFailed()
-                      ? covers.src
-                      : svgPlaceholder(
-                          project.imageW || GENERIC_DIMENSIONS.DEFAULT_WIDTH,
-                          project.imageH || GENERIC_DIMENSIONS.DEFAULT_HEIGHT
-                        )
-                  }
+                  src={closed ? placeholderSrc : thumbSrc}
+                  {...{ [DATA_ATTRS.DATA_SRC]: closed ? thumbSrc : undefined }}
                   alt={altText}
                   className={`${RELATED_CLASSES.RELATED_LIST_IMG} ${RELATED_CLASSES.RELATED_LIST_IMG_THUMB}`}
                   loading={MEDIA_ATTRS.LOADING_LAZY}
@@ -154,20 +172,29 @@ const renderCard = (
                   {!reached && covers.mobileRungs.length > 0 && (
                     <source
                       media={MEDIA_QUERIES.MAX_WIDTH_768}
-                      srcset={covers.mobileRungs[0].webp || covers.mobileRungs[0].jpg}
+                      srcset={
+                        closed ? undefined : covers.mobileRungs[0].webp || covers.mobileRungs[0].jpg
+                      }
+                      {...{
+                        [DATA_ATTRS.DATA_SRCSET]: closed
+                          ? covers.mobileRungs[0].webp || covers.mobileRungs[0].jpg
+                          : undefined,
+                      }}
                       type={covers.mobileRungs[0].webp ? MEDIA_ATTRS.IMAGE_WEBP : undefined}
                     />
                   )}
 
                   {!reached && covers.rungs[0].jpg !== project.imageSrc && covers.rungs[0].webp && (
-                    <source srcset={covers.rungs[0].webp} type={MEDIA_ATTRS.IMAGE_WEBP} />
+                    <source
+                      srcset={closed ? undefined : covers.rungs[0].webp}
+                      {...{ [DATA_ATTRS.DATA_SRCSET]: closed ? covers.rungs[0].webp : undefined }}
+                      type={MEDIA_ATTRS.IMAGE_WEBP}
+                    />
                   )}
 
                   <img
-                    src={
-                      reached ||
-                      (covers.rungs[0].jpg === project.imageSrc ? covers.src : covers.rungs[0].jpg)
-                    }
+                    src={closed ? placeholderSrc : highSrc}
+                    {...{ [DATA_ATTRS.DATA_SRC]: closed ? highSrc : undefined }}
                     alt={altText}
                     aria-hidden={ATTR_VALUES.TRUE}
                     className={`${RELATED_CLASSES.RELATED_LIST_IMG} ${RELATED_CLASSES.RELATED_LIST_IMG_HIGH} ${alreadyLoaded ? RELATED_CLASSES.RELATED_LIST_IMG_LOADED : ATTR_VALUES.EMPTY}`}
@@ -176,16 +203,24 @@ const renderCard = (
                     width={project.imageW || GENERIC_DIMENSIONS.DEFAULT_WIDTH}
                     height={project.imageH || GENERIC_DIMENSIONS.DEFAULT_HEIGHT}
                     sizes={IMAGE_SIZES.RELATED_LIST}
-                    onLoad={(e: Event) =>
+                    onLoad={(e: Event) => {
+                      const img = e.currentTarget as HTMLImageElement
+
+                      // A folded row's transparent SVG placeholder fires
+                      // load too; without this gate the quality ladder
+                      // would immediately replace it and fetch the very
+                      // cover the fold exists to defer.
+                      if (img.hasAttribute(DATA_ATTRS.DATA_SRC)) return
+
                       coverLadderStep(
                         host._loadedCovers,
                         project.imageSrc,
-                        e.currentTarget as HTMLImageElement,
+                        img,
                         covers.rungs,
                         RELATED_CLASSES.RELATED_LIST_IMG_LOADED,
                         covers.mobileRungs
                       )
-                    }
+                    }}
                   />
                 </picture>
               )}

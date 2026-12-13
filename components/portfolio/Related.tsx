@@ -25,6 +25,7 @@ import router from '@core/router/router.js'
 import { buildProjectsList } from './related/match.js'
 import { fetchData, storedTranslations } from './related/data.js'
 import { renderRelated } from './related/render.js'
+import { promoteRelatedCardMedia } from './related/media.js'
 import { onMediaManifest } from '@core/utils/media/manifest.js'
 import { mountRingSheen } from '@core/utils/gpu/ring-sheen.js'
 import { applyAnimationDesc } from '@core/utils/a11y/animation-desc.js'
@@ -153,6 +154,8 @@ export class PortfolioRelated extends BaseComponent {
     entering.removeAttribute(COMMON_ATTRS.INERT)
     entering.removeAttribute(ARIA_ATTRS.ARIA_HIDDEN)
 
+    promoteRelatedCardMedia(entering)
+
     this._scheduleListReorder(list, leaving)
   }
 
@@ -234,6 +237,8 @@ export class PortfolioRelated extends BaseComponent {
     tailEnd.classList.remove(RELATED_CLASSES.RELATED_LIST_ITEM_CLOSED)
     tailEnd.removeAttribute(COMMON_ATTRS.INERT)
     tailEnd.removeAttribute(ARIA_ATTRS.ARIA_HIDDEN)
+
+    promoteRelatedCardMedia(tailEnd)
   }
 
   /** Lands the pending collapsed-node move (watchdog or early flush). */

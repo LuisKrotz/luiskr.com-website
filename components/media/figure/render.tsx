@@ -7,6 +7,7 @@ import { COMMON_ATTRS } from '@core/tokens/attrs/common.js'
 import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
 import { FORM_ATTRS } from '@core/tokens/attrs/form.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { EXPAND_MODAL_CLASSES } from '@core/tokens/classes/modal.js'
 import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
@@ -20,7 +21,11 @@ import { LANG_STRINGS } from '@core/tokens/strings/langs.js'
 import { VENDOR_STRINGS } from '@core/tokens/strings/vendor.js'
 import { componentText } from '@core/locale/ui-text.js'
 import store from '@core/store.js'
-import { prefersScaledVideo, videoAutoplayAllowed } from '@core/utils/media/policy.js'
+import {
+  carouselThumbNeedsEager,
+  prefersScaledVideo,
+  videoAutoplayAllowed,
+} from '@core/utils/media/policy.js'
 import type { MediaFigure } from '../MediaFigure.js'
 import { handleThumbError } from './load.js'
 import { MEDIA_COMPONENT_KEYS } from '@core/tokens/data/component-keys.js'
@@ -96,7 +101,24 @@ export function renderMediaFigure(c: MediaFigure) {
     c.classes.includes(INTERNAL_CLASSES.INTERNAL_EXTRA_ITEM) ||
     Boolean(c.parentElement?.classList.contains(INTERNAL_CLASSES.INTERNAL_EXTRA_ITEM))
 
-  const initialPoster = isHeroItem || inExtraItem ? posterSrc : ATTR_VALUES.EMPTY
+  const eagerCarouselThumb = inExtraItem && carouselThumbNeedsEager()
+
+  const initialPoster = isHeroItem || eagerCarouselThumb ? posterSrc : ATTR_VALUES.EMPTY
+
+  // Below the hero, every non-WebKit thumb mounts as a dimension-correct
+  // transparent SVG plus data-src. Native lazy loading still schedules
+  // horizontally/vertically near media inside the browser's generous
+  // slow-network margin, which turned project pages into a multi-MB
+  // initial image wave; the figure's own IntersectionObserver promotes
+  // data-src only when the box is actually near the viewport. WebKit's
+  // transformed-strip bug keeps the eager real-src workaround.
+  const deferThumb = !isHeroItem && !eagerCarouselThumb
+
+  // The eager carousel workaround is scoped to WebKit/iOS form factors;
+  // everywhere else the IO/data-src gate correctly bounds the strip's
+  // initial thumb wave instead of decoding every slide at mount.
+  const thumbLoading =
+    isHeroItem || eagerCarouselThumb ? MEDIA_ATTRS.LOADING_EAGER : MEDIA_ATTRS.LOADING_LAZY
 
   return (
     <figure
@@ -133,18 +155,16 @@ export function renderMediaFigure(c: MediaFigure) {
 
       {!c.isVideo ? (
         <Fragment>
-          {/* Carousel thumbs go eager: on iOS — worst under Low Power
-              Mode — lazy <img>s inside the transformed strip can stay
-              deferred forever (Safari never schedules their fetch
-              against the nested scroll region), leaving the whole
-              carousel blank. The slide wrapper carries
-              internal-extra-item, so inExtraItem scopes eagerness to
-              strips only — long media lists keep lazy loading. */}
+          {/* iOS/iPadOS carousel thumbs go eager: WebKit — worst under
+              Low Power Mode — can leave lazy <img>s inside the transformed
+              strip deferred forever, leaving the whole carousel blank.
+              Other engines keep the thumb deferred behind the figure's
+              viewport observer so an offscreen strip never decodes its
+              whole catalogue during the critical boot window; long media
+              lists use the same gate. */}
           <img
             decoding={MEDIA_ATTRS.DECODING_ASYNC}
-            loading={
-              isHeroItem || inExtraItem ? MEDIA_ATTRS.LOADING_EAGER : MEDIA_ATTRS.LOADING_LAZY
-            }
+            loading={thumbLoading}
             fetchpriority={
               isHeroItem ? MEDIA_ATTRS.FETCH_PRIORITY_HIGH : MEDIA_ATTRS.FETCH_PRIORITY_LOW
             }
@@ -152,7 +172,8 @@ export function renderMediaFigure(c: MediaFigure) {
             width={mediaW}
             height={mediaH}
             alt={c.label}
-            src={c.thumbSrc}
+            src={deferThumb ? c.placeholder(mediaW, mediaH) : c.thumbSrc}
+            {...{ [DATA_ATTRS.DATA_SRC]: deferThumb ? c.thumbSrc || undefined : undefined }}
             onError={(event: Event) => handleThumbError(c, event)}
             // Extended description — the localized `_longdesc.txt`
             // sibling co-located with the image on the CDN (empty when
@@ -181,9 +202,7 @@ export function renderMediaFigure(c: MediaFigure) {
           {posterSrc !== ATTR_VALUES.EMPTY && (
             <img
               decoding={MEDIA_ATTRS.DECODING_ASYNC}
-              loading={
-                isHeroItem || inExtraItem ? MEDIA_ATTRS.LOADING_EAGER : MEDIA_ATTRS.LOADING_LAZY
-              }
+              loading={thumbLoading}
               fetchpriority={
                 isHeroItem ? MEDIA_ATTRS.FETCH_PRIORITY_HIGH : MEDIA_ATTRS.FETCH_PRIORITY_LOW
               }
@@ -191,7 +210,8 @@ export function renderMediaFigure(c: MediaFigure) {
               width={mediaW}
               height={mediaH}
               alt={c.label}
-              src={posterSrc}
+              src={deferThumb ? c.placeholder(mediaW, mediaH) : posterSrc}
+              {...{ [DATA_ATTRS.DATA_SRC]: deferThumb ? posterSrc : undefined }}
             />
           )}
 
@@ -230,7 +250,10 @@ export function renderMediaFigure(c: MediaFigure) {
                 carry it). */}
             <track
               kind={MEDIA_ATTRS.CAPTIONS}
-              src={ASSET_PATHS.EMPTY_CAPTIONS}
+              src={isHeroItem ? ASSET_PATHS.EMPTY_CAPTIONS : undefined}
+              {...{
+                [DATA_ATTRS.DATA_SRC]: isHeroItem ? undefined : ASSET_PATHS.EMPTY_CAPTIONS,
+              }}
               srcLang={LANG_STRINGS.EN}
               label={DOM_STRINGS.NO_AUDIO_LABEL}
               default={!c.descriptionTracks.some((t) => t.isDefault)}
@@ -241,12 +264,15 @@ export function renderMediaFigure(c: MediaFigure) {
                 the mp4, generated by shared/scripts/media/a11y). The
                 default follows the current UI locale so a screen-reader
                 visitor hears frame/shot descriptions + on-screen text in
-                the language they browse in. Lazy: browsers fetch only
-                the selected track. */}
+                the language they browse in. Offscreen tracks stay in
+                data-src: measured Chromium behavior fetches every mounted
+                track file, even unselected ones, before the lazy video
+                source exists. */}
             {c.descriptionTracks.map((t) => (
               <track
                 kind={MEDIA_ATTRS.DESCRIPTIONS}
-                src={t.src}
+                src={isHeroItem ? t.src : undefined}
+                {...{ [DATA_ATTRS.DATA_SRC]: isHeroItem ? undefined : t.src }}
                 srcLang={t.srclang}
                 label={t.label}
                 default={t.isDefault}

@@ -8,11 +8,13 @@
  */
 
 import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
+import { INTERNAL_CLASSES } from '@core/tokens/classes/project.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { ANIMATION_EVENTS, WINDOW_EVENTS } from '@core/tokens/events/dom.js'
 import { ANIMATION_DURATIONS } from '@core/tokens/motion/animation.js'
-import { IMAGE_DIMENSIONS } from '@core/tokens/media/dimensions.js'
+import { GENERIC_DIMENSIONS, IMAGE_DIMENSIONS } from '@core/tokens/media/dimensions.js'
 import { MEDIA } from '@core/tokens/media/suffixes.js'
 import { CACHE_CONFIG } from '@core/tokens/media/cache.js'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
@@ -64,10 +66,22 @@ export function resolveMediaSources(fig: MediaFigure): void {
     // attributes already emission-safe (bucket keys may carry spaces).
     const base = stem
 
+    // Poster frames and video transcodes use different scaled-key
+    // spellings in the bucket: the transcode keeps the `.mp4` marker
+    // (`.mp4-scaledown-2x.mp4`), while the poster drops it
+    // (`-scaledown-2x.mp4.jpg-thumb.jpg`). Probe the legacy marker-bearing
+    // poster first for older assets, then the current bare spelling —
+    // without the fallback small viewports silently fell back to the
+    // full-size poster even though the half-size frame existed.
+    const scaledPoster = [
+      base + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_THUMB_EXT,
+      base + MEDIA.VIDEO_SCALE_BARE + MEDIA.VIDEO_THUMB_EXT,
+    ].find((url) => mediaKeyExists(url))
+
     const urls = [
       [base + MEDIA.VIDEO_THUMB_EXT, base + MEDIA.WEBM_EXT, base + MEDIA.VIDEO_EXT],
       [
-        base + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_THUMB_EXT,
+        scaledPoster || ATTR_VALUES.EMPTY,
         base + MEDIA.VIDEO_SCALE + MEDIA.WEBM_EXT,
         base + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_EXT,
       ],
@@ -189,7 +203,22 @@ export function refreshManifestMedia(fig: MediaFigure): void {
         const tr = document.createElement(MEDIA_ATTRS.TRACK)
 
         tr.kind = MEDIA_ATTRS.DESCRIPTIONS
-        tr.src = t.src
+
+        // Same viewport gate as the render pass: a manifest arriving
+        // while the video is still offscreen must not fan out every
+        // locale's vtt file. Hero/currently-visible figures stamp the
+        // live src immediately because their playback surface is already
+        // consumable.
+        if (
+          fig.isIntersecting ||
+          !fig.observer ||
+          (fig.classes || ATTR_VALUES.EMPTY).includes(INTERNAL_CLASSES.INTERNAL_MAIN_ITEM)
+        ) {
+          tr.src = t.src
+        } else {
+          tr.setAttribute(DATA_ATTRS.DATA_SRC, t.src)
+        }
+
         tr.srclang = t.srclang
         tr.label = t.label
         tr.default = t.isDefault
@@ -207,20 +236,15 @@ export function refreshManifestMedia(fig: MediaFigure): void {
       if (placeholderTrack) placeholderTrack.default = false
     }
 
-    // The IO path only re-reads fig.poster until attach — stamping the
-    // attribute directly covers videos that already bound it empty.
-    // Under reduced-motion the poster stays IO-gated: onMediaManifest
-    // runs this synchronously on mount once the manifest is ready, and
-    // an unconditional stamp would fetch the poster off-viewport where
-    // the RM contract defers it to first intersect (the mount arms an
-    // observer whenever a proven poster exists, so the lazy path lands
-    // it). setAttribute (not the IDL property): envs that don't reflect
+    // The IO path re-reads fig.poster at attach time, so an off-viewport
+    // video keeps poster deferred when the manifest lands — stamping it
+    // unconditionally would refetch the whole offscreen poster wave this
+    // gate exists to prevent. A figure already intersecting when the
+    // matrix resolves (or one without an observer) needs the direct
+    // stamp because no future intersection entry is guaranteed.
+    // setAttribute (not the IDL property): envs that don't reflect
     // video.poster still carry the frame markup crawlers/print read.
-    if (
-      poster &&
-      !vid.getAttribute(MEDIA_ATTRS.POSTER) &&
-      !(fig.observer && store.getters.getReducedMotion())
-    ) {
+    if (poster && !vid.getAttribute(MEDIA_ATTRS.POSTER) && (!fig.observer || fig.isIntersecting)) {
       vid.setAttribute(MEDIA_ATTRS.POSTER, poster)
     }
   }
@@ -238,7 +262,11 @@ export function refreshManifestMedia(fig: MediaFigure): void {
     // image's thumbSrc is at least the intrinsic SVG placeholder.
     const want = fig.isVideo ? poster : fig.thumbSrc
 
-    if (thumbImg.getAttribute(MEDIA_ATTRS.SRC) !== want) thumbImg.src = want
+    if (thumbImg.hasAttribute(DATA_ATTRS.DATA_SRC)) {
+      thumbImg.setAttribute(DATA_ATTRS.DATA_SRC, want)
+    } else if (thumbImg.getAttribute(MEDIA_ATTRS.SRC) !== want) {
+      thumbImg.src = want
+    }
 
     if (fig.longdescUrl && !thumbImg.getAttribute(MEDIA_ATTRS.LONGDESC)) {
       thumbImg.setAttribute(MEDIA_ATTRS.LONGDESC, fig.longdescUrl)
@@ -265,6 +293,50 @@ export function mediaPlaceholder(w: number, h: number): string {
 }
 
 /**
+ * Promotes a viewport-gated thumb from its transparent intrinsic SVG to the
+ * real CDN URL carried in `data-src`. The observer owns the timing; once
+ * promoted, the attribute leaves so repeated print/load paths can't restart
+ * or downgrade the same request.
+ * @param fig Media figure whose thumb layer may be deferred.
+ */
+export function promoteDeferredThumb(fig: MediaFigure): void {
+  const thumb =
+    typeof fig.$ === TYPE_STRINGS.FUNCTION
+      ? fig.$<HTMLImageElement>(`.${MEDIA_CLASSES.RENDER_MEDIA_THUMB}`)
+      : null
+
+  const deferred = thumb?.getAttribute(DATA_ATTRS.DATA_SRC)
+
+  if (!thumb || !deferred) return
+
+  thumb.src = deferred
+  thumb.removeAttribute(DATA_ATTRS.DATA_SRC)
+}
+
+/**
+ * Promotes a video's deferred text tracks. Offscreen figures carry the
+ * track URLs in `data-src` because Chromium fetches every manifested
+ * caption/description file at mount even when the video itself has no
+ * source and may never be reached; the viewport/playback gates copy them
+ * into `src` only when the video can actually be consumed.
+ * @param fig Media figure whose video tracks should become live.
+ */
+export function promoteDeferredTracks(fig: MediaFigure): void {
+  const vid =
+    typeof fig.$ === TYPE_STRINGS.FUNCTION ? fig.$<HTMLVideoElement>(HTML_TAGS.VIDEO) : null
+
+  if (!vid) return
+
+  vid.querySelectorAll(`${MEDIA_ATTRS.TRACK}[${DATA_ATTRS.DATA_SRC}]`).forEach((track) => {
+    track.setAttribute(
+      MEDIA_ATTRS.SRC,
+      track.getAttribute(DATA_ATTRS.DATA_SRC) || ATTR_VALUES.EMPTY
+    )
+    track.removeAttribute(DATA_ATTRS.DATA_SRC)
+  })
+}
+
+/**
  * CDN warm ordering — fires a detached fetch of the FIRST ladder rung
  * while the figure is still ~600px outside the viewport. The request
  * itself warms the CDN edge and the browser HTTP cache (decodeImageWASM
@@ -284,6 +356,12 @@ export function warmFirstRung(fig: MediaFigure): void {
 
   const ladder = figureLadder(stem, ladderBoxWidth(fig))
   const first = ladder[0]
+
+  // The warm band is wider than the load band; without the same extreme-
+  // capture ceiling it would fetch the multi-MB rung the climb itself
+  // correctly refuses, defeating the byte saving hundreds of pixels before
+  // the card is even near the viewport.
+  if (extremeThumbOutresolvesBox(fig)) return
 
   // A degenerate ladder's entry rung IS the uncompressed original —
   // warming it pays a full-res fetch for a warm benefit the box can't
@@ -358,6 +436,35 @@ function figureLadder(stem: string, boxWidthCssPx: number): CoverRung[] {
 }
 
 /**
+ * Whether an extreme full-page capture's painted q3 thumb already
+ * out-resolves its rendered device box enough that climbing compression
+ * quality cannot add visible detail. The ladder rungs keep full source
+ * dimensions, so the source/box ratio — not the qNN suffix — decides the
+ * ceiling. Heroes are excluded because their first-paint surface is large.
+ * @param fig Media figure whose natural and rendered boxes are compared.
+ * @returns true when the thumb is already visually sufficient.
+ */
+const extremeThumbOutresolvesBox = (fig: MediaFigure): boolean => {
+  // MediaFigure is a browser custom element — its lifecycle never reaches
+  // this ladder decision without a window, so the device-pixel fallback is
+  // the only environment guard needed here.
+  const dpr = window.devicePixelRatio || 1
+
+  const boxW = ladderBoxWidth(fig) * dpr
+
+  const boxH = fig.clientHeight * dpr
+
+  return (
+    fig.naturalHeight > GENERIC_DIMENSIONS.MAX_NATURAL_HEIGHT &&
+    !(fig.classes || ATTR_VALUES.EMPTY).includes(INTERNAL_CLASSES.INTERNAL_MAIN_ITEM) &&
+    boxW > 0 &&
+    boxH > 0 &&
+    Math.min(fig.naturalWidth / boxW, fig.naturalHeight / boxH) >=
+      IMAGE_DIMENSIONS.DOWNSCALE_QUALITY_SKIP
+  )
+}
+
+/**
  * Thumb → high-res quality ladder. Detached Image probes climb the
  * manifest-proven rungs (q50 → q75 → raw original → uncompressed) — webp
  * first, jpg on 404 (the "if webp exists" check is the request itself, no
@@ -370,6 +477,9 @@ function figureLadder(stem: string, boxWidthCssPx: number): CoverRung[] {
  * shimmer forever.
  */
 export async function loadHighRes(fig: MediaFigure): Promise<void> {
+  promoteDeferredThumb(fig)
+  promoteDeferredTracks(fig)
+
   if (fig.isVideo || fig.isLoaded) return
 
   const height = fig.mediaHeight || 0
@@ -709,6 +819,37 @@ export async function loadHighRes(fig: MediaFigure): Promise<void> {
   // high the climb may go; rungs past it (original/uncompressed) can
   // never be resolved by this card and are pure transfer waste.
   const ceiling = ladderCeiling(ladder.length, ladderBoxWidth(fig))
+
+  // Extreme full-page captures are the pathological case: their q50/q75
+  // files are multi-MB even though the painted q3 thumb already
+  // out-resolves the small card after browser downsampling. Ordinary
+  // cards keep the quality climb; heroes keep it too because their
+  // first-paint surface is large.
+  if (extremeThumbOutresolvesBox(fig)) {
+    fig.isLoaded = true
+
+    // Skip means the thumb is the terminal paint, so the loaded class
+    // waits for that thumb's own load/error instead of dropping the
+    // skeleton the moment the fetch starts. The isLoaded flag stays
+    // immediate — it only prevents a duplicate climb.
+    const thumb =
+      typeof fig.$ === TYPE_STRINGS.FUNCTION
+        ? fig.$<HTMLImageElement>(`.${MEDIA_CLASSES.RENDER_MEDIA_THUMB}`)
+        : null
+
+    const markLoaded = () => {
+      onScrollStop(() => fig.classList.add(MEDIA_CLASSES.MEDIA_FIGURE_LOADED))
+    }
+
+    if (!thumb || (thumb.complete && thumb.naturalWidth > 0)) {
+      markLoaded()
+    } else {
+      thumb.addEventListener(WINDOW_EVENTS.LOAD, markLoaded, { once: true })
+      thumb.addEventListener(WINDOW_EVENTS.ERROR, markLoaded, { once: true })
+    }
+
+    return
+  }
 
   if (!ImageClass) {
     publish(ladder[Math.min(ladder.length - 1, ceiling)].jpg)

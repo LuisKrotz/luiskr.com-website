@@ -10,6 +10,7 @@ import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { MENTIONS_DECK_SELECTORS } from '@core/tokens/selectors/mentions-deck.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { applyPoses, updateChrome } from './deck.js'
+import { forceBadgeMediaLoad } from './observer.js'
 import type { MentionItem } from './types.js'
 import type { MentionsDeck } from '../MentionsDeck.js'
 
@@ -50,6 +51,8 @@ export function goTo(host: MentionsDeck, idx: number): void {
   host.autoplayStart = performance.now()
 
   applyPoses(host)
+
+  if (host.isEnteredViewport) forceBadgeMediaLoad(host, true)
 
   updateChrome(host)
 }

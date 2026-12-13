@@ -12,6 +12,7 @@ import { HomeMosaic } from '@website/components/home/HomeMosaic.js'
 import { renderMosaic } from '@website/components/home/mosaic/render.js'
 import { PortfolioRelated } from '@website/components/portfolio/Related.js'
 import { renderRelated } from '@website/components/portfolio/related/render.js'
+import { promoteRelatedCardMedia } from '@website/components/portfolio/related/media.js'
 import { initMediaManifest } from '@core/utils/media/manifest.js'
 import { MediaExpanded } from '@website/components/media/MediaExpanded.js'
 import { CDN_URLS } from '@core/tokens/media/urls.js'
@@ -20,6 +21,7 @@ import { ROUTE_PATHS } from '@core/tokens/routes/paths.js'
 import { mount } from '@tests/fixtures/test-constants.js'
 import { COMPONENT_TAGS } from '@core/tokens/elements/components.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { HOME_MOSAIC_CLASSES } from '@core/tokens/classes/mosaic.js'
@@ -50,6 +52,7 @@ describe('media-manifest webp sources', () => {
         // The -mobile stem proves one ladder tier so the high layer's
         // <source media> emits and ≤768px boxes climb the mobile stem.
         `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
+        `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.WEBP_EXT}`,
         `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.Q50}${MEDIA.EXT}`,
         `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.Q50}${MEDIA.WEBP_EXT}`,
         `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.Q75}${MEDIA.EXT}`,
@@ -59,6 +62,9 @@ describe('media-manifest webp sources', () => {
         `covers/mob2${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
         `covers/mob2${MEDIA.MOBILE_SUFFIX}${MEDIA.MOZ}${MEDIA.Q50}${MEDIA.EXT}`,
         `covers/mob2${MEDIA.MOBILE_SUFFIX}${MEDIA.MOZ}${MEDIA.Q50}${MEDIA.WEBP_EXT}`,
+        `covers/mob2${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.MOBILE_SUFFIX}${MEDIA.EXT}`,
+        `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.MOBILE_SUFFIX}${MEDIA.EXT}`,
+        `${LADDER_KEY}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.MOBILE_SUFFIX}${MEDIA.WEBP_EXT}`,
         // covers/lad2 — same ladder minus the q50 webp sibling so the
         // rung-0 <source> gate takes its webp-absent arm.
         `${JPG_ONLY_KEY}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
@@ -395,6 +401,8 @@ describe('media-manifest webp sources', () => {
       { link: 'rel', image: 'lad', label: 'Rel Lad' },
       { link: 'rel2', image: 'lad2', label: 'Rel Lad2' },
       { link: 'rel3', image: 'mob2', label: 'Rel Mob2' },
+      { link: 'rel4', image: 'mob2', label: 'Rel Folded' },
+      { link: 'rel5', image: 'lad', label: 'Rel Folded Webp' },
     ]
 
     const related = new PortfolioRelated()
@@ -407,6 +415,8 @@ describe('media-manifest webp sources', () => {
         { link: '/portfolio/rel', page: 'Rel' },
         { link: '/portfolio/rel2', page: 'Rel2' },
         { link: '/portfolio/rel3', page: 'Rel3' },
+        { link: '/portfolio/rel4', page: 'Rel4' },
+        { link: '/portfolio/rel5', page: 'Rel5' },
       ],
     }
     related._updateDom()
@@ -415,7 +425,7 @@ describe('media-manifest webp sources', () => {
       `img.${RELATED_CLASSES.RELATED_LIST_IMG_HIGH}`
     )
 
-    expect(highs.length).toBe(3)
+    expect(highs.length).toBe(5)
     expect(highs[0].parentElement.querySelector('source')).not.toBeNull()
     expect(highs[1].parentElement.querySelector('source')).toBeNull()
     // covers/mob2's proven mobile webp → the media-scoped <source>
@@ -423,6 +433,23 @@ describe('media-manifest webp sources', () => {
     expect(highs[2].parentElement.querySelector('source[media]').getAttribute('type')).toBe(
       MEDIA_ATTRS.IMAGE_WEBP
     )
+
+    // The fourth row is the folded tail: its high layer still owns the
+    // exact box, but carries only data-src until the conveyor opens it.
+    // Its placeholder's load event must not start the quality ladder.
+    const foldedHigh = highs[3]
+    const foldedSrc = foldedHigh.getAttribute(MEDIA_ATTRS.SRC)
+    const foldedDeferred = foldedHigh.getAttribute(DATA_ATTRS.DATA_SRC)
+
+    expect(foldedSrc).toMatch(/^data:image\/svg\+xml/)
+    expect(foldedDeferred).toBeTruthy()
+
+    foldedHigh.dispatchEvent(new Event(WINDOW_EVENTS.LOAD))
+    expect(foldedHigh.getAttribute(MEDIA_ATTRS.SRC)).toBe(foldedSrc)
+
+    promoteRelatedCardMedia(highs[3].closest(`.${RELATED_CLASSES.RELATED_LIST_ITEM}`))
+    expect(foldedHigh.getAttribute(MEDIA_ATTRS.SRC)).toBe(foldedDeferred)
+    expect(foldedHigh.hasAttribute(DATA_ATTRS.DATA_SRC)).toBe(false)
 
     const origImage = window.Image
     const probes = []

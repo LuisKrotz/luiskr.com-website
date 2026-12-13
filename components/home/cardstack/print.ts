@@ -36,6 +36,8 @@ import { CARD_STACK_SELECTORS } from '@core/tokens/selectors/card-stack.js'
 import { LOCALES } from '@core/tokens/locales.js'
 import { PREFETCH_CONFIG } from '@core/tokens/motion/prefetch.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { STATE_STRINGS } from '@core/tokens/strings/state.js'
+import { WINDOW_EVENTS } from '@core/tokens/events/dom.js'
 import { fetchFirebaseDb } from '@core/utils/data/db.js'
 import store from '@core/store.js'
 import type { CardStack } from '../CardStack.js'
@@ -66,8 +68,9 @@ const sectionsText = (data: unknown): string[] => {
  * Idle-warms each deck item's `projects/<slug>` node into
  * `host._printCopy` — one boot chunk resolves every project, and the
  * db layer dedups the reads, so the loop costs a single lazy import.
- * Runs off the critical path (idle slice): the fill falls back to the
- * card blurb whenever the feature copy hasn't resolved by print time.
+ * Runs off the critical path (window load, then an idle slice): the fill
+ * falls back to the card blurb whenever the feature copy hasn't resolved
+ * by print time.
  * Re-arms on every call — a locale swap clears resolved entries so
  * paper never mixes languages.
  * @param host The CardStack element.
@@ -100,13 +103,26 @@ export function warmPrintCopy(host: CardStack): void {
     }
   }
 
-  if (
-    typeof window !== TYPE_STRINGS.UNDEFINED &&
-    typeof window.requestIdleCallback === TYPE_STRINGS.FUNCTION
-  ) {
-    window.requestIdleCallback(warm, { timeout: PREFETCH_CONFIG.IDLE_TIMEOUT })
+  const scheduleWarm = () => {
+    if (
+      typeof window !== TYPE_STRINGS.UNDEFINED &&
+      typeof window.requestIdleCallback === TYPE_STRINGS.FUNCTION
+    ) {
+      window.requestIdleCallback(warm, { timeout: PREFETCH_CONFIG.IDLE_TIMEOUT })
+    } else {
+      setTimeout(warm, PREFETCH_CONFIG.FALLBACK_DELAY)
+    }
+  }
+
+  // Every project read resolves instantly from the boot snapshot, but the
+  // SWR layer still revalidates each node over the network. Waiting for
+  // window load before taking the idle slice keeps those dozen paper-only
+  // revalidations out of the initial LCP waterfall; requestIdleCallback's
+  // timeout alone can fire while first paint is still competing for data.
+  if (document.readyState === STATE_STRINGS.COMPLETE) {
+    scheduleWarm()
   } else {
-    setTimeout(warm, PREFETCH_CONFIG.FALLBACK_DELAY)
+    window.addEventListener(WINDOW_EVENTS.LOAD, scheduleWarm, { once: true })
   }
 }
 

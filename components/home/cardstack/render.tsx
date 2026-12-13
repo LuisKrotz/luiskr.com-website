@@ -6,6 +6,7 @@
  */
 
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
 import { FORM_ATTRS } from '@core/tokens/attrs/form.js'
@@ -16,12 +17,11 @@ import { DB_PATHS } from '@core/tokens/routes/paths.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { IMAGE_SIZES } from '@core/tokens/media/sizes.js'
 import { MEDIA_QUERIES } from '@core/tokens/primitives.js'
-import { CARD_STACK_LAYOUT } from '@core/tokens/motion/card-stack.js'
 import { GENERIC_DIMENSIONS } from '@core/tokens/media/dimensions.js'
 import {
   coverVariants,
-  mediaManifestReady,
-  mediaManifestFailed,
+  coverManifestReady,
+  coverManifestFailed,
 } from '@core/utils/media/manifest.js'
 import { ladderCeiling } from '@core/utils/media/policy.js'
 import { IMAGE_DIMENSIONS } from '@core/tokens/media/dimensions.js'
@@ -36,6 +36,7 @@ import store from '@core/store.js'
 import { h, Fragment } from '@core/jsx.js'
 import { padNum, tierPose } from './deck.js'
 import { cardInfo, projectHref } from './info.js'
+import { isEagerCard } from './media.js'
 import type { CardStackItem, CardStackTranslations } from './types.js'
 import type { CardStack } from '../CardStack.js'
 
@@ -63,27 +64,18 @@ function titleLineHalves(line: string): string[] {
   ]
 }
 
+/**
+ * Whether the scoped cover probe has enough information to emit real cover
+ * URLs. Full-inventory arrival/failure is included in both cover states —
+ * the probe's job is only to keep the heavy original out of the DOM while
+ * a tiny manifest can still prove the light derivative ladder.
+ * @returns true once cover variants are known or probing failed.
+ */
+const coverProbeSettled = (): boolean => coverManifestReady() || coverManifestFailed()
+
 /** Emission-encoded original cover URL for one item stem. */
 function coverSrc(host: CardStack, item: CardStackItem): string {
   return encodeMediaUrl(`${host.storage}${DB_PATHS.COVERS}${item.image}${host.ext}`)
-}
-
-/**
- * Whether a card belongs to the initially visible ring neighbourhood.
- * Raw low indices miss the wrap-around previous card — on a fresh 0-based
- * deck that is the LAST item — so a lazy previous sliver can become the
- * mobile LCP while the eager slots fetch cards that project smaller.
- * Ring distance priorities active ±(EAGER_TILES−1), independent of array
- * position.
- * @param host The CardStack element.
- * @param i Card index inside deckItems.
- * @returns True when the card may start its media fetch immediately.
- */
-function isEagerCard(host: CardStack, i: number): boolean {
-  const len = host.deckItems.length
-  const linear = Math.abs(i - host.activeIdx)
-
-  return Math.min(linear, len - linear) < CARD_STACK_LAYOUT.EAGER_TILES
 }
 
 /** One coverflow card — a stretched-link cover over the in-card project
@@ -174,19 +166,18 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
               draggable={ATTR_VALUES.FALSE}
               decoding={decoding}
               // The LQIP is the painted cover until the high ladder
-              // confirms its first rung. Only the visible ring
-              // neighbourhood may fetch eagerly: every card is absolutely
-              // stacked over the same origin before the pose pass, so
-              // browser visibility heuristics cannot tell a meaningful
-              // side sliver from a covered deep card. Prioritizing every
-              // thumb made the wrap-around previous card queue behind a
-              // dozen tiny but irrelevant fetches even though it can be
-              // the mobile LCP.
+              // confirms its first rung. Every fan card keeps this light
+              // thumb live: even deep cards project a narrow visible
+              // sliver in the coverflow, unlike their expensive high
+              // rungs which stay deferred until ring navigation. Loading
+              // priority still separates the active neighbourhood from
+              // the long tail because the wrap-around previous card can
+              // be the mobile LCP.
               loading={loading}
               fetchpriority={fetchpriority}
               className={`${C.CARD_STACK_CARD_IMG} ${C.CARD_STACK_CARD_IMG_THUMB}`}
               src={
-                mediaManifestReady() || mediaManifestFailed()
+                coverProbeSettled()
                   ? covers.src
                   : svgPlaceholder(
                       GENERIC_DIMENSIONS.DEFAULT_WIDTH,
@@ -207,10 +198,14 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
               soon as the fetch decodes. Until the manifest resolves the
               layer stays unmounted: pre-manifest covers.src is the
               multi-MB original and would be an immediate heavy fetch. */}
-          {phoneVp && (mediaManifestReady() || mediaManifestFailed()) && (
+          {phoneVp && coverProbeSettled() && (
             <picture>
               {!reached && phoneRung?.webp && (
-                <source srcset={phoneRung.webp} type={MEDIA_ATTRS.IMAGE_WEBP} />
+                <source
+                  srcset={isEager ? phoneRung.webp : undefined}
+                  type={MEDIA_ATTRS.IMAGE_WEBP}
+                  {...{ [DATA_ATTRS.DATA_SRCSET]: isEager ? undefined : phoneRung.webp }}
+                />
               )}
 
               <img
@@ -219,7 +214,19 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
                 loading={loading}
                 fetchpriority={fetchpriority}
                 className={`${C.CARD_STACK_CARD_IMG} ${C.CARD_STACK_CARD_IMG_HIGH} ${C.CARD_STACK_CARD_IMG_LOADED}`}
-                src={reached || phoneRung?.jpg || covers.src}
+                src={
+                  isEager
+                    ? reached || phoneRung?.jpg || covers.src
+                    : svgPlaceholder(
+                        GENERIC_DIMENSIONS.DEFAULT_WIDTH,
+                        GENERIC_DIMENSIONS.DEFAULT_HEIGHT
+                      )
+                }
+                {...{
+                  [DATA_ATTRS.DATA_SRC]: isEager
+                    ? undefined
+                    : reached || phoneRung?.jpg || covers.src,
+                }}
                 alt={altText}
                 aria-hidden={ATTR_VALUES.TRUE}
                 width={GENERIC_DIMENSIONS.DEFAULT_WIDTH}
@@ -235,7 +242,11 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
           {covers.rungs.length > 0 && !phoneVp && (
             <picture>
               {!reached && covers.rungs[0].jpg !== src && covers.rungs[0].webp && (
-                <source srcset={covers.rungs[0].webp} type={MEDIA_ATTRS.IMAGE_WEBP} />
+                <source
+                  srcset={isEager ? covers.rungs[0].webp : undefined}
+                  type={MEDIA_ATTRS.IMAGE_WEBP}
+                  {...{ [DATA_ATTRS.DATA_SRCSET]: isEager ? undefined : covers.rungs[0].webp }}
+                />
               )}
 
               <img
@@ -244,23 +255,43 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
                 loading={loading}
                 fetchpriority={fetchpriority}
                 className={`${C.CARD_STACK_CARD_IMG} ${C.CARD_STACK_CARD_IMG_HIGH} ${alreadyLoaded ? C.CARD_STACK_CARD_IMG_LOADED : ATTR_VALUES.EMPTY}`}
-                src={reached || (covers.rungs[0].jpg === src ? covers.src : covers.rungs[0].jpg)}
+                src={
+                  isEager
+                    ? reached || (covers.rungs[0].jpg === src ? covers.src : covers.rungs[0].jpg)
+                    : svgPlaceholder(
+                        GENERIC_DIMENSIONS.DEFAULT_WIDTH,
+                        GENERIC_DIMENSIONS.DEFAULT_HEIGHT
+                      )
+                }
+                {...{
+                  [DATA_ATTRS.DATA_SRC]: isEager
+                    ? undefined
+                    : reached || (covers.rungs[0].jpg === src ? covers.src : covers.rungs[0].jpg),
+                }}
                 alt={altText}
                 aria-hidden={ATTR_VALUES.TRUE}
                 width={GENERIC_DIMENSIONS.DEFAULT_WIDTH}
                 height={GENERIC_DIMENSIONS.DEFAULT_HEIGHT}
                 sizes={IMAGE_SIZES.CARD_STACK}
-                onLoad={(e: Event) =>
+                onLoad={(e: Event) => {
+                  const img = e.currentTarget as HTMLImageElement
+
+                  // Deferred cards paint a network-free SVG placeholder so
+                  // an unprimed layer never renders as a broken image. Its
+                  // load event is not cover progress; only the promoted
+                  // data-src load may climb the quality ladder.
+                  if (img.hasAttribute(DATA_ATTRS.DATA_SRC)) return
+
                   coverLadderStep(
                     host._loadedCovers,
                     src,
-                    e.currentTarget as HTMLImageElement,
+                    img,
                     covers.rungs,
                     C.CARD_STACK_CARD_IMG_LOADED,
                     mobileRungs,
                     viewportWidth()
                   )
-                }
+                }}
               />
             </picture>
           )}
@@ -427,14 +458,13 @@ function renderIndex(host: CardStack, prevText: string, nextText: string) {
                 <img
                   draggable={ATTR_VALUES.FALSE}
                   className={C.CARD_STACK_INDEX_THUMB}
-                  src={
-                    mediaManifestReady() || mediaManifestFailed()
-                      ? thumbSrc
-                      : svgPlaceholder(
-                          GENERIC_DIMENSIONS.DEFAULT_WIDTH,
-                          GENERIC_DIMENSIONS.DEFAULT_HEIGHT
-                        )
-                  }
+                  src={svgPlaceholder(
+                    GENERIC_DIMENSIONS.DEFAULT_WIDTH,
+                    GENERIC_DIMENSIONS.DEFAULT_HEIGHT
+                  )}
+                  {...{
+                    [DATA_ATTRS.DATA_SRC]: coverProbeSettled() ? thumbSrc : undefined,
+                  }}
                   alt={item.label || item.title || item.link || ATTR_VALUES.EMPTY}
                   aria-hidden={ATTR_VALUES.TRUE}
                   loading={MEDIA_ATTRS.LOADING_LAZY}

@@ -34,7 +34,7 @@ import store from '@core/store.js'
 import { predictiveLoader } from '@core/predictive-loader.js'
 import { h } from '@core/jsx.js'
 import { FALLBACK_PAGES } from '@core/locale/fallback.js'
-import { onMediaManifest } from '@core/utils/media/manifest.js'
+import { onCoverManifest } from '@core/utils/media/manifest.js'
 import { applyAnimationDesc } from '@core/utils/a11y/animation-desc.js'
 import { ANIMATION_IDS } from '@core/tokens/data/animation-ids.js'
 import { teardownBurn } from '@core/utils/burn/loop.js'
@@ -114,7 +114,7 @@ export class CardStack extends BaseComponent {
   _fitFront: Element | null = null // the card node _fitRO currently watches
   _frontExtra = 0 // px the tallest stacked card's natural height exceeds the ratio height (pileH input — ≥0: the biggest description sizes EVERY card's box, never truncates, and the page absorbs the overflow)
   _loadedCovers = new Map<string, string>() // cover key → highest confirmed painted tier
-  _unsubManifest: (() => void) | null = null // media-manifest arrival — re-renders with proven rungs
+  _unsubCoverManifest: (() => void) | null = null // tiny cover-probe arrival — re-renders the first visible covers without waiting for the full inventory
   _autoOn = false // autoplay armed — the 10s border-light countdown is live (running or paused)
   _autoPaused = false // user-paused via the play/pause transport (resumes only through it)
   _autoHeld = false // visibility-held — IO/visibilitychange froze the clock; resumes by itself
@@ -240,10 +240,12 @@ export class CardStack extends BaseComponent {
   override onMounted() {
     bindEvents(this)
 
-    // The covers manifest is boot-idle-deferred — first render emits
-    // originals-only <img>s; on arrival the cards rebuild with proven
-    // thumb/webp rungs and the browser re-fetches the light variants.
-    this._unsubManifest = onMediaManifest(() => {
+    // The tiny covers-only probe rides the critical boot wave while the
+    // multi-MB full inventory stays idle-deferred. First render emits
+    // network-free placeholders; the first proven cover knowledge — probe
+    // or full inventory, whichever wins — rebuilds the cards with light
+    // thumb/webp rungs instead of multi-MB originals.
+    this._unsubCoverManifest = onCoverManifest(() => {
       this._updateDom()
     })
 
@@ -348,10 +350,10 @@ export class CardStack extends BaseComponent {
       teardownBurn(s)
     })
 
-    if (typeof this._unsubManifest === TYPE_STRINGS.FUNCTION) {
-      this._unsubManifest?.()
+    if (typeof this._unsubCoverManifest === TYPE_STRINGS.FUNCTION) {
+      this._unsubCoverManifest?.()
 
-      this._unsubManifest = null
+      this._unsubCoverManifest = null
     }
 
     // Drain the autoplay surfaces — a detached deck can't tick a dead
