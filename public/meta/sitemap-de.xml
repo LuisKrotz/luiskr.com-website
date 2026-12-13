@@ -29087,6 +29087,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/core/utils/reader-hero-dims.ts</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/core/utils/responsive-css.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -31411,6 +31415,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/coverage-core/core/utils/reader-hero-dims.ts.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/coverage-core/core/utils/responsive-css.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -32479,6 +32487,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/coverage-website/components/home/cardstack/media.ts.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/coverage-website/components/home/cardstack/print.ts.html</loc>
     <priority>0.7</priority>
   </url>
@@ -32808,6 +32820,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-website/components/portfolio/related/match.ts.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/coverage-website/components/portfolio/related/media.ts.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -35187,6 +35203,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/api/core/utils/reader-hero-dims.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/api/core/utils/responsive-css.md</loc>
     <priority>0.7</priority>
   </url>
@@ -36595,6 +36615,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/api/website/components/home/cardstack/media.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/api/website/components/home/cardstack/print.md</loc>
     <priority>0.7</priority>
   </url>
@@ -36880,6 +36904,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/api/website/components/portfolio/related/match.md</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/website/components/portfolio/related/media.md</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -39279,6 +39307,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/core/utils/reader-hero-dims.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/core/utils/responsive-css.md</loc>
     <priority>0.7</priority>
   </url>
@@ -40687,6 +40719,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/media.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/print.md</loc>
     <priority>0.7</priority>
   </url>
@@ -40972,6 +41008,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/match.md</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/media.md</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -51027,11 +51067,23 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverManifestFailed.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverManifestReady.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverRungs.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverVariants.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/initCoverManifest.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -51052,6 +51104,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/mediaRungs.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/onCoverManifest.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -51088,6 +51144,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions/carouselThumbNeedsEager.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -51604,6 +51664,38 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/print/qr/functions/qrSvg.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions/readerHeroDims.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions/readerHeroDimsOr.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions/stampReaderHeroDims.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/type-aliases</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/type-aliases/ReaderHeroDims.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -56759,6 +56851,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions/isEagerCard.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions/primeIndexMedia.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions/primeRingMedia.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/print</loc>
     <priority>0.7</priority>
   </url>
@@ -57819,6 +57935,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/promoteDeferredThumb.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/promoteDeferredTracks.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/refreshManifestMedia.md</loc>
     <priority>0.7</priority>
   </url>
@@ -58416,6 +58540,22 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/match/functions/buildProjectsList.md</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media/README.md</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media/functions</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media/functions/promoteRelatedCardMedia.md</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -61143,6 +61283,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/carouselItemsForViewport.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/configureProjectCarousel.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/scaleCarouselItem.md</loc>
     <priority>0.7</priority>
   </url>
@@ -63079,6 +63227,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/website/components/home/cardstack/media.ts</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/website/components/home/cardstack/print.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -63376,6 +63528,10 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/website/components/portfolio/related/match.ts</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/website/components/portfolio/related/media.ts</loc>
     <priority>0.6</priority>
   </url>
   <url>

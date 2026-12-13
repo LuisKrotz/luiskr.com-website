@@ -1348,6 +1348,7 @@ https://luiskr.com/docs/core/utils/perf/stats/network.ts
 https://luiskr.com/docs/core/utils/print
 https://luiskr.com/docs/core/utils/print/print.ts
 https://luiskr.com/docs/core/utils/print/qr.ts
+https://luiskr.com/docs/core/utils/reader-hero-dims.ts
 https://luiskr.com/docs/core/utils/responsive-css.ts
 https://luiskr.com/docs/core/utils/schema.ts
 https://luiskr.com/docs/core/utils/service-worker.ts
@@ -1929,6 +1930,7 @@ https://luiskr.com/docs/coverage-core/core/utils/print
 https://luiskr.com/docs/coverage-core/core/utils/print/index.html
 https://luiskr.com/docs/coverage-core/core/utils/print/print.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/print/qr.ts.html
+https://luiskr.com/docs/coverage-core/core/utils/reader-hero-dims.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/responsive-css.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/schema.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/service-worker.ts.html
@@ -2196,6 +2198,7 @@ https://luiskr.com/docs/coverage-website/components/home/cardstack/gestures.ts.h
 https://luiskr.com/docs/coverage-website/components/home/cardstack/index.html
 https://luiskr.com/docs/coverage-website/components/home/cardstack/info.ts.html
 https://luiskr.com/docs/coverage-website/components/home/cardstack/interactions.ts.html
+https://luiskr.com/docs/coverage-website/components/home/cardstack/media.ts.html
 https://luiskr.com/docs/coverage-website/components/home/cardstack/print.ts.html
 https://luiskr.com/docs/coverage-website/components/home/cardstack/render.tsx.html
 https://luiskr.com/docs/coverage-website/components/home/cardstack/timer.ts.html
@@ -2279,6 +2282,7 @@ https://luiskr.com/docs/coverage-website/components/portfolio/related
 https://luiskr.com/docs/coverage-website/components/portfolio/related/data.ts.html
 https://luiskr.com/docs/coverage-website/components/portfolio/related/index.html
 https://luiskr.com/docs/coverage-website/components/portfolio/related/match.ts.html
+https://luiskr.com/docs/coverage-website/components/portfolio/related/media.ts.html
 https://luiskr.com/docs/coverage-website/components/portfolio/related/render.tsx.html
 https://luiskr.com/docs/coverage-website/components/search
 https://luiskr.com/docs/coverage-website/components/search/RouteSearch.tsx.html
@@ -2873,6 +2877,7 @@ https://luiskr.com/docs/docs/api/core/utils/perf/stats/network.md
 https://luiskr.com/docs/docs/api/core/utils/print
 https://luiskr.com/docs/docs/api/core/utils/print/print.md
 https://luiskr.com/docs/docs/api/core/utils/print/qr.md
+https://luiskr.com/docs/docs/api/core/utils/reader-hero-dims.md
 https://luiskr.com/docs/docs/api/core/utils/responsive-css.md
 https://luiskr.com/docs/docs/api/core/utils/schema.md
 https://luiskr.com/docs/docs/api/core/utils/service-worker.md
@@ -3225,6 +3230,7 @@ https://luiskr.com/docs/docs/api/website/components/home/cardstack/events.md
 https://luiskr.com/docs/docs/api/website/components/home/cardstack/gestures.md
 https://luiskr.com/docs/docs/api/website/components/home/cardstack/info.md
 https://luiskr.com/docs/docs/api/website/components/home/cardstack/interactions.md
+https://luiskr.com/docs/docs/api/website/components/home/cardstack/media.md
 https://luiskr.com/docs/docs/api/website/components/home/cardstack/print.md
 https://luiskr.com/docs/docs/api/website/components/home/cardstack/render.md
 https://luiskr.com/docs/docs/api/website/components/home/cardstack/timer.md
@@ -3297,6 +3303,7 @@ https://luiskr.com/docs/docs/api/website/components/portfolio/Related.md
 https://luiskr.com/docs/docs/api/website/components/portfolio/related
 https://luiskr.com/docs/docs/api/website/components/portfolio/related/data.md
 https://luiskr.com/docs/docs/api/website/components/portfolio/related/match.md
+https://luiskr.com/docs/docs/api/website/components/portfolio/related/media.md
 https://luiskr.com/docs/docs/api/website/components/portfolio/related/render.md
 https://luiskr.com/docs/docs/api/website/components/portfolio/related/types.md
 https://luiskr.com/docs/docs/api/website/components/search
@@ -3896,6 +3903,7 @@ https://luiskr.com/docs/docs/jsdocs/core/utils/perf/stats/network.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/print
 https://luiskr.com/docs/docs/jsdocs/core/utils/print/print.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/print/qr.md
+https://luiskr.com/docs/docs/jsdocs/core/utils/reader-hero-dims.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/responsive-css.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/schema.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/service-worker.md
@@ -4248,6 +4256,7 @@ https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/events.md
 https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/gestures.md
 https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/info.md
 https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/interactions.md
+https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/media.md
 https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/print.md
 https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/render.md
 https://luiskr.com/docs/docs/jsdocs/website/components/home/cardstack/timer.md
@@ -4320,6 +4329,7 @@ https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/Related.md
 https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related
 https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/data.md
 https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/match.md
+https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/media.md
 https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/render.md
 https://luiskr.com/docs/docs/jsdocs/website/components/portfolio/related/types.md
 https://luiskr.com/docs/docs/jsdocs/website/components/search
@@ -6833,13 +6843,17 @@ https://luiskr.com/docs/docs/typedoc/core/utils/media/local-media-cache/variable
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/README.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions
+https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverManifestFailed.md
+https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverManifestReady.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverRungs.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/coverVariants.md
+https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/initCoverManifest.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/initMediaManifest.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/mediaKeyExists.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/mediaManifestFailed.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/mediaManifestReady.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/mediaRungs.md
+https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/onCoverManifest.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/onMediaManifest.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/webmIfExists.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/functions/webpIfExists.md
@@ -6849,6 +6863,7 @@ https://luiskr.com/docs/docs/typedoc/core/utils/media/manifest/interfaces/CoverV
 https://luiskr.com/docs/docs/typedoc/core/utils/media/policy
 https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/README.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions
+https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions/carouselThumbNeedsEager.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions/ladderCeiling.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions/mediaBudget.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/policy/functions/prefersScaledVideo.md
@@ -6978,6 +6993,14 @@ https://luiskr.com/docs/docs/typedoc/core/utils/print/qr/README.md
 https://luiskr.com/docs/docs/typedoc/core/utils/print/qr/functions
 https://luiskr.com/docs/docs/typedoc/core/utils/print/qr/functions/encodeQr.md
 https://luiskr.com/docs/docs/typedoc/core/utils/print/qr/functions/qrSvg.md
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/README.md
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions/readerHeroDims.md
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions/readerHeroDimsOr.md
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/functions/stampReaderHeroDims.md
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/type-aliases
+https://luiskr.com/docs/docs/typedoc/core/utils/reader-hero-dims/type-aliases/ReaderHeroDims.md
 https://luiskr.com/docs/docs/typedoc/core/utils/responsive-css
 https://luiskr.com/docs/docs/typedoc/core/utils/responsive-css/README.md
 https://luiskr.com/docs/docs/typedoc/core/utils/responsive-css/functions
@@ -8266,6 +8289,12 @@ https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/interacti
 https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/interactions/functions/onPrevClick.md
 https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/interactions/functions/scrollIndexRail.md
 https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/interactions/functions/toggleIndex.md
+https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media
+https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/README.md
+https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions
+https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions/isEagerCard.md
+https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions/primeIndexMedia.md
+https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/media/functions/primeRingMedia.md
 https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/print
 https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/print/README.md
 https://luiskr.com/docs/docs/typedoc/website/components/home/cardstack/print/functions
@@ -8531,6 +8560,8 @@ https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functi
 https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/handleThumbError.md
 https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/loadHighRes.md
 https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/mediaPlaceholder.md
+https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/promoteDeferredThumb.md
+https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/promoteDeferredTracks.md
 https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/refreshManifestMedia.md
 https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/releaseDomBlobs.md
 https://luiskr.com/docs/docs/typedoc/website/components/media/figure/load/functions/resolveMediaSources.md
@@ -8681,6 +8712,10 @@ https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/match
 https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/match/README.md
 https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/match/functions
 https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/match/functions/buildProjectsList.md
+https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media
+https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media/README.md
+https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media/functions
+https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/media/functions/promoteRelatedCardMedia.md
 https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/render
 https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/render/README.md
 https://luiskr.com/docs/docs/typedoc/website/components/portfolio/related/render/functions
@@ -9362,6 +9397,8 @@ https://luiskr.com/docs/docs/typedoc/website/views/project/carousels
 https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/README.md
 https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions
 https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/bindProjectCarousels.md
+https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/carouselItemsForViewport.md
+https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/configureProjectCarousel.md
 https://luiskr.com/docs/docs/typedoc/website/views/project/carousels/functions/scaleCarouselItem.md
 https://luiskr.com/docs/docs/typedoc/website/views/project/data
 https://luiskr.com/docs/docs/typedoc/website/views/project/data/README.md
@@ -9846,6 +9883,7 @@ https://luiskr.com/docs/website/components/home/cardstack/events.ts
 https://luiskr.com/docs/website/components/home/cardstack/gestures.ts
 https://luiskr.com/docs/website/components/home/cardstack/info.ts
 https://luiskr.com/docs/website/components/home/cardstack/interactions.ts
+https://luiskr.com/docs/website/components/home/cardstack/media.ts
 https://luiskr.com/docs/website/components/home/cardstack/print.ts
 https://luiskr.com/docs/website/components/home/cardstack/render.tsx
 https://luiskr.com/docs/website/components/home/cardstack/timer.ts
@@ -9921,6 +9959,7 @@ https://luiskr.com/docs/website/components/portfolio/Related.tsx
 https://luiskr.com/docs/website/components/portfolio/related
 https://luiskr.com/docs/website/components/portfolio/related/data.ts
 https://luiskr.com/docs/website/components/portfolio/related/match.ts
+https://luiskr.com/docs/website/components/portfolio/related/media.ts
 https://luiskr.com/docs/website/components/portfolio/related/render.tsx
 https://luiskr.com/docs/website/components/portfolio/related/types.ts
 https://luiskr.com/docs/website/components/search
