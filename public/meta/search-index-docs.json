@@ -9135,7 +9135,7 @@
       "coverage",
       "index",
       "cms",
-      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 12t18 156z"
+      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 12t18 423z"
     ],
     "c": "docs"
   },
@@ -9850,7 +9850,7 @@
       "index",
       "cms",
       "tokens",
-      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 12t18 156z"
+      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 12t18 423z"
     ],
     "c": "docs"
   },
@@ -10114,7 +10114,7 @@
       "index",
       "core",
       "debug",
-      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 12t18 589z"
+      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 12t18 104z"
     ],
     "c": "docs"
   },
@@ -10500,7 +10500,7 @@
       "index",
       "core",
       "safari",
-      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 12t18 589z"
+      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 12t18 104z"
     ],
     "c": "docs"
   },
@@ -10702,7 +10702,7 @@
       "coverage",
       "store.ts",
       "core",
-      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 489x 4283x"
+      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 489x 4282x"
     ],
     "c": "docs"
   },
@@ -10716,7 +10716,7 @@
       "getters.ts",
       "core",
       "store",
-      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 489x 318x 1110x 2463x 1663x 1815x"
+      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 489x 318x 1110x 2463x 1663x 1809x"
     ],
     "c": "docs"
   },
@@ -14256,7 +14256,7 @@
       "core",
       "utils",
       "burn",
-      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 101000x 84942x 84441x 84392x"
+      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 101101x 85007x 84508x 84468x"
     ],
     "c": "docs"
   },
@@ -14443,7 +14443,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 952x 21x 1940x 208x"
+      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 153x 953x 21x 1941x 208x"
     ],
     "c": "docs"
   },
@@ -15455,7 +15455,7 @@
       "core",
       "utils",
       "data",
-      "code coverage report for core utils data footer links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 126x 2137x 2140x 2132x"
+      "code coverage report for core utils data footer links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 126x 2136x 2139x 2131x"
     ],
     "c": "docs"
   },
@@ -15485,7 +15485,7 @@
       "core",
       "utils",
       "data",
-      "code coverage report for core utils data legal links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 123x 11482x 2307x 2073x"
+      "code coverage report for core utils data legal links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 123x 11477x 2306x 2072x"
     ],
     "c": "docs"
   },
@@ -15566,7 +15566,7 @@
       "core",
       "utils",
       "dom",
-      "code coverage report for core utils dom orphan seps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 2124x file description"
+      "code coverage report for core utils dom orphan seps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 2123x file description"
     ],
     "c": "docs"
   },
@@ -16132,7 +16132,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 374x 16219x 16218x"
+      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 374x 16217x 16216x"
     ],
     "c": "docs"
   },
@@ -16147,7 +16147,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 163x 2210x 870x file"
+      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 163x 2211x 873x file"
     ],
     "c": "docs"
   },
@@ -18702,7 +18702,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 28x 24x 121x 184x"
+      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 27x 23x 121x 185x"
     ],
     "c": "docs"
   },
@@ -18762,7 +18762,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 17x 16x 12x 13x"
+      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 16x 15x 11x 12x"
     ],
     "c": "docs"
   },
@@ -19000,7 +19000,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 204x"
+      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 240x"
     ],
     "c": "docs"
   },
@@ -20565,7 +20565,7 @@
       "modal-trigger.ts",
       "components",
       "media",
-      "code coverage report for components media modal trigger summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 78x 24x 28x 26x 25x 20x"
+      "code coverage report for components media modal trigger summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 78x 24x 27x 25x 20x 14x"
     ],
     "c": "docs"
   },
@@ -21241,7 +21241,7 @@
       "index",
       "views",
       "legal",
-      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18 021z"
+      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18 314z"
     ],
     "c": "docs"
   },
@@ -21367,7 +21367,7 @@
       "modal-dom.tsx",
       "views",
       "project",
-      "code coverage report for views project modal dom tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 171x 57x 55x 30x 34x 114x"
+      "code coverage report for views project modal dom tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 169x 55x 53x 30x 34x 114x"
     ],
     "c": "docs"
   },
@@ -21430,7 +21430,7 @@
       "index",
       "views",
       "search",
-      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18 021z"
+      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 12t18 314z"
     ],
     "c": "docs"
   },
@@ -28474,7 +28474,7 @@
       "core",
       "utils",
       "data",
-      "core utils data members module scope _snapshot _frombootstrap warmbootstrap _readlocalcache _sortedstringify _writelocalcache _fetchnetwork fetchfirebasedb swr style layer over firebase rtdb source src surface shared primitives every"
+      "core utils data members module scope _snapshot _frombootstrap warmbootstrappart warmbootstrap warmbootstrapprojects _readlocalcache _sortedstringify _writelocalcache _fetchnetwork fetchfirebasedb swr style layer over firebase rtdb source"
     ],
     "c": "docs"
   },
@@ -31934,7 +31934,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build mjs members runnode runasync production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal output param string path"
+      "shared scripts build mjs members runnode runasync printlighthousefailuredetails production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal"
     ],
     "c": "docs"
   },
@@ -32950,7 +32950,7 @@
       "shared",
       "scripts",
       "serve",
-      "shared scripts serve security headers mjs members coep site_coop_value site_coep_value cms_coop_value cms_coep_value cms_path_re site_security_headers cms_security_headers sitesecurityheadersmiddleware cross origin isolation every site"
+      "shared scripts serve security headers mjs members coep site_coop_value site_coep_value cms_coop_value cms_coep_value cms_path_re site_security_headers cms_security_headers sitesecurityheadersmiddleware indexdistfiles lookupdistfile cross"
     ],
     "c": "docs"
   },
@@ -32988,7 +32988,7 @@
       "shared",
       "scripts",
       "verify",
-      "shared scripts verify a11y checker mjs members gating_levels shadow_xpath_marker shadow_unreliable_rules isshadowunreliablefinding baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample canonicalroutes"
+      "shared scripts verify a11y checker mjs members gating_levels shadow_xpath_marker app_shell_selector shadow_unreliable_rules isshadowunreliablefinding baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample"
     ],
     "c": "docs"
   },
@@ -33100,7 +33100,7 @@
       "shared",
       "scripts",
       "verify",
-      "shared scripts verify print check mjs members resolvechrome has_pdftoppm source src surface boot surfaces what the user sees first each bundle chrome binary same discovery scroll fps gate uses pdftoppm magick come from poppler imagemagick"
+      "shared scripts verify print check mjs members resolvechrome has_pdftoppm servedist source src surface boot surfaces what the user sees first each bundle chrome binary same discovery scroll fps gate uses pdftoppm magick come from poppler"
     ],
     "c": "docs"
   },
@@ -33234,7 +33234,7 @@
       "api",
       "shared",
       "src",
-      "shared src app tsx members approot _scrollh _pagebackdrop _docobserver _scrollraf _bootcleanups modal locale module scope _updatemodalstate initinputlisteners loaddata updatesectiontops checkscroll _updateviewcontent _fliptoview root the"
+      "shared src app tsx members approot _scrollh _pagebackdrop _docobserver _scrollraf _docraf _bootcleanups modal locale module scope _updatemodalstate initinputlisteners loaddata updatesectiontops checkscroll _updateviewcontent _fliptoview"
     ],
     "c": "docs"
   },
@@ -33779,7 +33779,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "website components carousel mentions deck observer members setupobserver onresize source src surface boot surfaces what the user sees first each bundle autoplay only runs while screen threshold gives clean two state signal below that under"
+      "website components carousel mentions deck observer members forcebadgemediaload setupobserver onresize source src surface boot surfaces what the user sees first each bundle forces already lazy badge images through native loader once itself"
     ],
     "c": "docs"
   },
@@ -43330,7 +43330,7 @@
       "core",
       "utils",
       "data",
-      "core utils data members module scope _snapshot _frombootstrap warmbootstrap _readlocalcache _sortedstringify _writelocalcache _fetchnetwork fetchfirebasedb swr style layer over firebase rtdb source src surface shared primitives every"
+      "core utils data members module scope _snapshot _frombootstrap warmbootstrappart warmbootstrap warmbootstrapprojects _readlocalcache _sortedstringify _writelocalcache _fetchnetwork fetchfirebasedb swr style layer over firebase rtdb source"
     ],
     "c": "docs"
   },
@@ -46794,7 +46794,7 @@
       "shared",
       "scripts",
       "build",
-      "shared scripts build mjs members runnode runasync production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal output param string path"
+      "shared scripts build mjs members runnode runasync printlighthousefailuredetails production orchestrator the package lifecycle runs source src surface boot surfaces what user sees first each bundle local node script with inherited terminal"
     ],
     "c": "docs"
   },
@@ -47810,7 +47810,7 @@
       "shared",
       "scripts",
       "serve",
-      "shared scripts serve security headers mjs members coep site_coop_value site_coep_value cms_coop_value cms_coep_value cms_path_re site_security_headers cms_security_headers sitesecurityheadersmiddleware cross origin isolation every site"
+      "shared scripts serve security headers mjs members coep site_coop_value site_coep_value cms_coop_value cms_coep_value cms_path_re site_security_headers cms_security_headers sitesecurityheadersmiddleware indexdistfiles lookupdistfile cross"
     ],
     "c": "docs"
   },
@@ -47848,7 +47848,7 @@
       "shared",
       "scripts",
       "verify",
-      "shared scripts verify a11y checker mjs members gating_levels shadow_xpath_marker shadow_unreliable_rules isshadowunreliablefinding baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample canonicalroutes"
+      "shared scripts verify a11y checker mjs members gating_levels shadow_xpath_marker app_shell_selector shadow_unreliable_rules isshadowunreliablefinding baselineroute mime collectroutes en_fanout_re docs_deep_re excluded_re fanout_sample"
     ],
     "c": "docs"
   },
@@ -47960,7 +47960,7 @@
       "shared",
       "scripts",
       "verify",
-      "shared scripts verify print check mjs members resolvechrome has_pdftoppm source src surface boot surfaces what the user sees first each bundle chrome binary same discovery scroll fps gate uses pdftoppm magick come from poppler imagemagick"
+      "shared scripts verify print check mjs members resolvechrome has_pdftoppm servedist source src surface boot surfaces what the user sees first each bundle chrome binary same discovery scroll fps gate uses pdftoppm magick come from poppler"
     ],
     "c": "docs"
   },
@@ -48094,7 +48094,7 @@
       "jsdocs",
       "shared",
       "src",
-      "shared src app tsx members approot _scrollh _pagebackdrop _docobserver _scrollraf _bootcleanups modal locale module scope _updatemodalstate initinputlisteners loaddata updatesectiontops checkscroll _updateviewcontent _fliptoview root the"
+      "shared src app tsx members approot _scrollh _pagebackdrop _docobserver _scrollraf _docraf _bootcleanups modal locale module scope _updatemodalstate initinputlisteners loaddata updatesectiontops checkscroll _updateviewcontent _fliptoview"
     ],
     "c": "docs"
   },
@@ -48647,7 +48647,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "website components carousel mentions deck observer members setupobserver onresize source src surface boot surfaces what the user sees first each bundle autoplay only runs while screen threshold gives clean two state signal below that under"
+      "website components carousel mentions deck observer members forcebadgemediaload setupobserver onresize source src surface boot surfaces what the user sees first each bundle forces already lazy badge images through native loader once itself"
     ],
     "c": "docs"
   },
@@ -59491,7 +59491,7 @@
       "patches",
       "carousel-media",
       "functions",
-      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide _element node own tree and host element safaripatchableel types"
+      "parameters returns luiskr com readme core safari patches carousel media iscarouselhosted function boolean defined whether figure hosted inside the shadow root owned slide element node own tree and host safaripatchableel types interfaces"
     ],
     "c": "docs"
   },
@@ -77720,7 +77720,7 @@
       "burn",
       "types",
       "interfaces",
-      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match _extends_ element string"
+      "methods type parameters sel returns luiskr com readme core utils burn types burnhost defined minimal host contract the shadow root selector query method null queries for first match extends element string"
     ],
     "c": "docs"
   },
@@ -82586,7 +82586,7 @@
       "utils",
       "data",
       "db",
-      "interfaces functions luiskr com readme core utils data dbsnapshot warmbootstrap fetchfirebasedb"
+      "interfaces functions luiskr com readme core utils data dbsnapshot warmbootstrap warmbootstrapprojects fetchfirebasedb"
     ],
     "c": "docs"
   },
@@ -82611,7 +82611,7 @@
       "data",
       "db",
       "functions",
-      "parameters path onupdate returns luiskr com readme core utils data fetchfirebasedb function promise dbsnapshot defined 184 reads database node static first translation paths resolve instantly from the build time snapshot json then"
+      "parameters path onupdate returns luiskr com readme core utils data fetchfirebasedb function promise dbsnapshot defined 207 reads database node static first translation paths resolve instantly from the build time snapshot json then"
     ],
     "c": "docs"
   },
@@ -82629,7 +82629,25 @@
       "data",
       "db",
       "functions",
-      "parameters locale returns luiskr com readme core utils data warmbootstrap function void defined 100 starts downloading the snapshot chunk for right away first render does not wait extra network hop after route string"
+      "parameters locale returns luiskr com readme core utils data warmbootstrap function void defined 124 starts downloading the snapshot chunk for right away first render does not wait extra network hop after route string whose should load"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/core/utils/data/db/functions/warmBootstrapProjects.md",
+    "t": "WarmBootstrapProjects",
+    "d": "Documentation — WarmBootstrapProjects",
+    "k": [
+      "docs",
+      "docs",
+      "warmbootstrapprojects",
+      "typedoc",
+      "core",
+      "utils",
+      "data",
+      "db",
+      "functions",
+      "parameters locale returns luiskr com readme core utils data warmbootstrapprojects function void defined 136 starts downloading the projects snapshot chunk for right away project part critical render path home routes warming beside route"
     ],
     "c": "docs"
   },
@@ -91723,7 +91741,7 @@
       "setup",
       "scene-setup",
       "functions",
-      "parameters three orbitcontrols returns luiskr com readme experiments earth playground setup scene setupscenecamera function void defined perspective camera orbit controls earthstate runtime state interfaces __module _typeof_"
+      "parameters three orbitcontrols returns luiskr com readme experiments earth playground setup scene setupscenecamera function void defined perspective camera orbit controls earthstate runtime state interfaces __module typeof"
     ],
     "c": "docs"
   },
@@ -96226,7 +96244,7 @@
       "engine",
       "materials",
       "functions",
-      "type parameters opts returns luiskr com readme experiments star field engine materials matparams function defined copy without keys whose value undefined safe spread into any material parameter object _extends_ record string unknown"
+      "type parameters opts returns luiskr com readme experiments star field engine materials matparams function defined copy without keys whose value undefined safe spread into any material parameter object extends record string unknown possibly"
     ],
     "c": "docs"
   },
@@ -98611,7 +98629,7 @@
       "App",
       "boot",
       "functions",
-      "parameters returns luiskr com readme shared src app boot deferidle function void defined schedules non urgent work during idle time falls back short settimeout engines without requestidlecallback evaluated per call the probe always"
+      "parameters returns luiskr com readme shared src app boot deferidle function promise unknown defined schedules non urgent work during idle time falls back short settimeout engines without requestidlecallback evaluated per call the probe"
     ],
     "c": "docs"
   },
@@ -99360,7 +99378,7 @@
       "src",
       "main",
       "variables",
-      "luiskr com readme shared src main bootpromise const promise void defined 302 boot resolves once the full start sequence safari lazy chunk router init mount retry arming has run tests await this async work never continues past test boundary"
+      "luiskr com readme shared src main bootpromise const promise void defined 315 boot resolves once the full start sequence safari lazy chunk router init mount retry arming has run allsettled keeps warm chain rejection from settling early"
     ],
     "c": "docs"
   },
@@ -101816,7 +101834,7 @@
       "carousel",
       "mentions-deck",
       "observer",
-      "functions luiskr com readme website components carousel mentions deck observer setupobserver onresize"
+      "functions luiskr com readme website components carousel mentions deck observer forcebadgemediaload setupobserver onresize"
     ],
     "c": "docs"
   },
@@ -101828,6 +101846,25 @@
       "docs",
       "functions",
       "/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/functions"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/functions/forceBadgeMediaLoad.md",
+    "t": "ForceBadgeMediaLoad",
+    "d": "Documentation — ForceBadgeMediaLoad",
+    "k": [
+      "docs",
+      "docs",
+      "forcebadgemediaload",
+      "typedoc",
+      "website",
+      "components",
+      "carousel",
+      "mentions-deck",
+      "observer",
+      "functions",
+      "parameters host returns luiskr com readme website components carousel mentions deck observer forcebadgemediaload function void defined forces already lazy badge images through the native loader once itself reaches viewport edge setting"
     ],
     "c": "docs"
   },
@@ -101994,7 +102031,7 @@
       "mentions-deck",
       "render",
       "functions",
-      "parameters host returns luiskr com readme website components carousel mentions deck render rendermentionsdeck function element defined tsx 149 jsx template for the component shadow dom section title absolutely positioned strip cards then"
+      "parameters host returns luiskr com readme website components carousel mentions deck render rendermentionsdeck function element defined tsx 151 jsx template for the component shadow dom section title absolutely positioned strip cards then"
     ],
     "c": "docs"
   },
@@ -125317,7 +125354,7 @@
       "reports",
       "reports",
       "chunk-budget",
-      "budgets css preferred scanned violations exempted file size kind generatedat"
+      "budgets css preferred scanned violations file size kind budget exempted generatedat"
     ],
     "c": "docs"
   },
@@ -128918,7 +128955,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "file mentions deck observer the visibility gate for autoplay and resize refit only runs while screen threshold gives clean two state signal below that under reduced motion pauses offscreen animation would burn frames user can see when"
+      "file mentions deck observer the visibility gate for autoplay and resize refit forces already lazy badge images through native loader once itself reaches viewport edge setting same resolved src runs image update algorithm engines that not"
     ],
     "c": "docs"
   },

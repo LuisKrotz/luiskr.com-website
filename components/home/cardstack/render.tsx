@@ -155,8 +155,15 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
             <img
               draggable={ATTR_VALUES.FALSE}
               decoding={decoding}
-              loading={loading}
-              fetchpriority={fetchpriority}
+              // The LQIP is the painted cover until the high ladder
+              // confirms its first rung. Because deep fan cards can still
+              // project larger than the active card, any lazy thumb can
+              // become the LCP image and sit unloaded for seconds; thumbs
+              // are the tiny kodak tier, so every visible card may start
+              // this layer immediately while the heavy high layers keep
+              // their per-index priority.
+              loading={MEDIA_ATTRS.LOADING_EAGER}
+              fetchpriority={MEDIA_ATTRS.FETCH_PRIORITY_HIGH}
               className={`${C.CARD_STACK_CARD_IMG} ${C.CARD_STACK_CARD_IMG_THUMB}`}
               src={
                 mediaManifestReady() || mediaManifestFailed()

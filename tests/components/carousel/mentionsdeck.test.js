@@ -35,6 +35,7 @@ import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { MENTIONS_DECK_LAYOUT } from '@core/tokens/motion/mentions-deck.js'
 import { CAROUSEL_CSS_PROPS } from '@core/tokens/css/carousel.js'
 import { COMMON_ATTRS } from '@core/tokens/attrs/common.js'
+import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
 import { MENTIONS_DECK_CLASSES as C } from '@core/tokens/classes/mentions-deck.js'
 import { MENTIONS_DECK_SELECTORS as S } from '@core/tokens/selectors/mentions-deck.js'
 import { SKELETON_CLASSES } from '@core/tokens/classes/skeleton.js'
@@ -116,6 +117,7 @@ describe('MentionsDeck', () => {
 
     expect(icons.length).toBe(1)
     expect(imgs.length).toBe(1)
+    expect(imgs[0].getAttribute(MEDIA_ATTRS.FETCH_PRIORITY)).toBe(MEDIA_ATTRS.FETCH_PRIORITY_LOW)
 
     // No description → the link falls back to the generic a11y label.
     const links = el.shadowRoot.querySelectorAll(`.${C.MENTIONS_DECK_CARD_LINK}`)
@@ -597,6 +599,10 @@ describe('MentionsDeck', () => {
       { isIntersecting: true, intersectionRatio: 0.6 },
       { isIntersecting: false, intersectionRatio: 0 },
     ])
+
+    const badge = el.shadowRoot.querySelector(`.${C.MENTIONS_DECK_CARD_IMG}`)
+    expect(badge.getAttribute(MEDIA_ATTRS.LOADING)).toBe(MEDIA_ATTRS.LOADING_EAGER)
+
     store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, true)
     ioCb([{ isIntersecting: true, intersectionRatio: 0.8 }])
 

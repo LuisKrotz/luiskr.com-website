@@ -5949,6 +5949,7 @@ https://luiskr.com/docs/docs/typedoc/core/utils/data/db/README.md
 https://luiskr.com/docs/docs/typedoc/core/utils/data/db/functions
 https://luiskr.com/docs/docs/typedoc/core/utils/data/db/functions/fetchFirebaseDb.md
 https://luiskr.com/docs/docs/typedoc/core/utils/data/db/functions/warmBootstrap.md
+https://luiskr.com/docs/docs/typedoc/core/utils/data/db/functions/warmBootstrapProjects.md
 https://luiskr.com/docs/docs/typedoc/core/utils/data/db/interfaces
 https://luiskr.com/docs/docs/typedoc/core/utils/data/db/interfaces/DbSnapshot.md
 https://luiskr.com/docs/docs/typedoc/core/utils/data/footer-links
@@ -7274,6 +7275,7 @@ https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/i
 https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/observer
 https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/README.md
 https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/functions
+https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/functions/forceBadgeMediaLoad.md
 https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/functions/onResize.md
 https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/observer/functions/setupObserver.md
 https://luiskr.com/docs/docs/typedoc/website/components/carousel/mentions-deck/print

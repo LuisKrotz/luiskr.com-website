@@ -4,8 +4,29 @@
  */
 
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
+import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { MENTIONS_DECK_CLASSES } from '@core/tokens/classes/mentions-deck.js'
 import store from '@core/store.js'
 import type { MentionsDeck } from '../MentionsDeck.js'
+
+/**
+ * Forces already-lazy badge images through the native loader once the deck
+ * itself reaches the viewport edge. Re-setting the same resolved `src`
+ * re-runs the image update algorithm on engines that do not re-evaluate a
+ * nested transformed lazy image when only `loading` changes (the iOS Low
+ * Power Mode failure mode documented at the render site).
+ * @param host The MentionsDeck element.
+ * @returns {void}
+ */
+export const forceBadgeMediaLoad = (host: MentionsDeck): void => {
+  host.$$(`.${MENTIONS_DECK_CLASSES.MENTIONS_DECK_CARD_IMG}`).forEach((img) => {
+    const badge = img as HTMLImageElement
+
+    badge.setAttribute(MEDIA_ATTRS.LOADING, MEDIA_ATTRS.LOADING_EAGER)
+
+    badge.setAttribute(MEDIA_ATTRS.SRC, badge.src)
+  })
+}
 
 /**
  * Autoplay only runs while ≥50% of the deck is on screen (threshold
@@ -34,6 +55,8 @@ export function setupObserver(host: MentionsDeck): void {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           host.isEnteredViewport = true
+
+          forceBadgeMediaLoad(host)
         }
         const isFullyVisible = entry.isIntersecting && entry.intersectionRatio >= 0.5
         host.isFullyVisible = isFullyVisible

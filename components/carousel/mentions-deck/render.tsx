@@ -94,14 +94,16 @@ function renderCard(
           dangerouslySetInnerHTML={{ __html: item.description || ATTR_VALUES.EMPTY }}
         />
         {item.media ? (
-          // Eager, not lazy: these badges live inside a transformed deck,
-          // and on iOS — worst under Low Power Mode — lazy imgs in nested
-          // scroll/transform regions can stay deferred forever, leaving a
-          // carousel of empty cards. Award badges are tiny; the eager
-          // fetch is bounded by the deck's card count.
+          // Lazy until the deck nears the viewport: the strip sits far
+          // below the fold and every badge can be visible at once on wide
+          // decks, so eager loading made the whole award archive compete
+          // with the hero route. The visibility observer flips these back
+          // to eager on approach — native lazy imgs in nested transformed
+          // regions can otherwise stay deferred forever on iOS.
           <img
-            loading={MEDIA_ATTRS.LOADING_EAGER}
+            loading={MEDIA_ATTRS.LOADING_LAZY}
             decoding={MEDIA_ATTRS.DECODING_ASYNC}
+            fetchpriority={MEDIA_ATTRS.FETCH_PRIORITY_LOW}
             className={C.MENTIONS_DECK_CARD_IMG}
             src={encodeMediaUrl(storage + item.media.path)}
             alt={linkLabel}
