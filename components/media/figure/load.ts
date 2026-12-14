@@ -878,38 +878,43 @@ export async function loadHighRes(fig: MediaFigure): Promise<void> {
         // the HTTP cache (no re-download), resizes on the GPU during
         // decompression, and uploads zero-copy via processBitmapGPU
         // inside decodeImageWASM itself. A null result falls back to
-        // the classic img-element texture upload.
+        // the classic img-element texture upload. The enhancement pass
+        // waits for the scroll gesture to settle: decode/GPU upload and
+        // super-resolution are quality upgrades on top of the already
+        // painted rung, so they must never compete with active scrolling.
         const bestUrl = best.currentSrc || best.src
 
-        void wasmImageDecoder
-          .decodeImageWASM(bestUrl, fig.displayWidth, fig.displayHeight)
-          .then((bitmap) => {
-            const src: ImageBitmap | HTMLImageElement = bitmap ?? (best as HTMLImageElement)
+        onScrollStop(() => {
+          void wasmImageDecoder
+            .decodeImageWASM(bestUrl, fig.displayWidth, fig.displayHeight)
+            .then((bitmap) => {
+              const src: ImageBitmap | HTMLImageElement = bitmap ?? (best as HTMLImageElement)
 
-            if (!bitmap) {
-              gpuAccel.processTextureGPU(
-                src as HTMLImageElement,
-                fig.displayWidth,
-                fig.displayHeight
-              )
-            }
+              if (!bitmap) {
+                gpuAccel.processTextureGPU(
+                  src as HTMLImageElement,
+                  fig.displayWidth,
+                  fig.displayHeight
+                )
+              }
 
-            // ML super-resolution — when the best confirmed rung still
-            // under-resolves the display box, a 2× ORT pass (WebNN →
-            // WebGPU → wasm) re-uploads a sharper bitmap into the same
-            // texture layer. Enhancement never blocks the climb: it
-            // lands whenever the EP answers, and a null result changes
-            // nothing. The decoded bitmap is preferred as the source —
-            // its dimensions are the real pixel count, and drawImage
-            // accepts it directly.
-            const srcW = bitmap ? bitmap.width : (src as HTMLImageElement).naturalWidth
+              // ML super-resolution — when the best confirmed rung still
+              // under-resolves the display box, a 2× ORT pass (WebNN →
+              // WebGPU → wasm) re-uploads a sharper bitmap into the same
+              // texture layer. Enhancement never blocks the climb: it
+              // lands whenever the EP answers, and a null result changes
+              // nothing. The decoded bitmap is preferred as the source —
+              // its dimensions are the real pixel count, and drawImage
+              // accepts it directly.
+              const srcW = bitmap ? bitmap.width : (src as HTMLImageElement).naturalWidth
 
-            if (srcW && srcW < fig.displayWidth) {
-              void upscaleImage2x(src).then((bmp) => {
-                if (bmp) gpuAccel.processBitmapGPU(bmp, fig.displayWidth, fig.displayHeight)
-              })
-            }
-          })
+              if (srcW && srcW < fig.displayWidth) {
+                void upscaleImage2x(src).then((bmp) => {
+                  if (bmp) gpuAccel.processBitmapGPU(bmp, fig.displayWidth, fig.displayHeight)
+                })
+              }
+            })
+        })
       }
 
       return
