@@ -61,5 +61,5 @@ Do not send `Authorization` headers or API keys; they are ignored.
 ## Usage preferences
 
 Content-usage preferences are declared via the `Content-Signal` response header
-and `/robots.txt` (`ai-train=no, search=yes, ai-input=no`). `Link` response
+and `/robots.txt` (`ai-train=no, search=yes, ai-input=yes`). `Link` response
 headers advertise the machine-readable resources above (RFC 8288 / RFC 9727).

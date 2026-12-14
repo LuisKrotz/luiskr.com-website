@@ -1313,6 +1313,16 @@ html.js .reader-content--painted:not(.reader-content--offscreen) {
   overflow: hidden;
   pointer-events: none;
 }
+html.js .reader-content--painted.reader-content--offscreen {
+  position: fixed;
+  inset: 0;
+  width: auto;
+  height: auto;
+  content-visibility: hidden;
+  visibility: hidden;
+  overflow: hidden;
+  pointer-events: none;
+}
 .print-veil {
   position: fixed;
   inset: 0;

@@ -3289,10 +3289,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/core/utils/media/idle-prefetch.ts</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/core/utils/media/local-media-cache.ts</loc>
     <priority>0.7</priority>
   </url>
@@ -5590,10 +5586,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/coverage-core/core/utils/media/group.ts.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/coverage-core/core/utils/media/idle-prefetch.ts.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -9405,10 +9397,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/api/core/utils/media/idle-prefetch.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/api/core/utils/media/local-media-cache.md</loc>
     <priority>0.7</priority>
   </url>
@@ -10214,6 +10202,26 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/api/shared/local-modules/extract-zip/index.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/local-modules/minimatch</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/assert-valid-pattern.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/escape.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/index.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/unescape.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -13509,10 +13517,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/jsdocs/core/utils/media/idle-prefetch.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/core/utils/media/local-media-cache.md</loc>
     <priority>0.7</priority>
   </url>
@@ -14318,6 +14322,26 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/jsdocs/shared/local-modules/extract-zip/index.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/assert-valid-pattern.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/escape.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/index.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/unescape.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -21009,10 +21033,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/media/cache/variables/IDLE_PREFETCH.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/tokens/media/credits</loc>
     <priority>0.7</priority>
   </url>
@@ -25318,30 +25338,6 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/group/functions/stripHeroSlotClasses.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/README.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions/destroyIdlePrefetch.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions/initIdlePrefetch.md</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions/resetIdlePrefetch.md</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -36150,6 +36146,54 @@
   </url>
   <url>
     <loc>https://luiskr.com/docs/local-modules/extract-zip/package.json</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/LICENSE.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/README.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/assert-valid-pattern.d.ts</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/assert-valid-pattern.js</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/escape.d.ts</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/escape.js</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/index.d.ts</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/index.js</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/package.json</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/unescape.d.ts</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/local-modules/minimatch/unescape.js</loc>
     <priority>0.7</priority>
   </url>
   <url>

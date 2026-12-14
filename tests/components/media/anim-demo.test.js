@@ -18,6 +18,8 @@ import { ANIM_DEMO_CLASSES } from '@core/tokens/classes/anim-demo.js'
 import { FLAG_CLASSES } from '@core/tokens/classes/flags.js'
 import { AWARDS_CLASSES } from '@core/tokens/classes/awards.js'
 import { COMMON_ATTRS } from '@core/tokens/attrs/common.js'
+import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
+import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { CLIPBOARD_EVENTS, PRINT_EVENTS } from '@core/tokens/events/dom.js'
 import { HTML_TAGS } from '@core/tokens/elements/html.js'
 import { LANG_OPTIONS } from '@core/i18n.js'
@@ -542,6 +544,8 @@ describe('AnimDemo', () => {
     expect(icon).not.toBeNull()
     expect(link.querySelectorAll(`.${AWARDS_CLASSES.AWARDS_FOOTER_FEED_WAVE}`)).toHaveLength(2)
     expect(link.getAttribute('href')).toBeTruthy()
+    expect(link.hasAttribute(COMMON_ATTRS.INERT)).toBe(true)
+    expect(link.getAttribute(ARIA_ATTRS.TABINDEX)).toBe(ATTR_VALUES.NEGATIVE_TABINDEX)
 
     unmount()
   })

@@ -3428,7 +3428,6 @@ https://luiskr.com/docs/core/utils/media
 https://luiskr.com/docs/core/utils/media.ts
 https://luiskr.com/docs/core/utils/media/accessibility.ts
 https://luiskr.com/docs/core/utils/media/group.ts
-https://luiskr.com/docs/core/utils/media/idle-prefetch.ts
 https://luiskr.com/docs/core/utils/media/local-media-cache.ts
 https://luiskr.com/docs/core/utils/media/manifest.ts
 https://luiskr.com/docs/core/utils/media/policy.ts
@@ -4004,7 +4003,6 @@ https://luiskr.com/docs/coverage-core/core/utils/media
 https://luiskr.com/docs/coverage-core/core/utils/media.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/media/accessibility.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/media/group.ts.html
-https://luiskr.com/docs/coverage-core/core/utils/media/idle-prefetch.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/media/index.html
 https://luiskr.com/docs/coverage-core/core/utils/media/local-media-cache.ts.html
 https://luiskr.com/docs/coverage-core/core/utils/media/manifest.ts.html
@@ -4957,7 +4955,6 @@ https://luiskr.com/docs/docs/api/core/utils/media
 https://luiskr.com/docs/docs/api/core/utils/media.md
 https://luiskr.com/docs/docs/api/core/utils/media/accessibility.md
 https://luiskr.com/docs/docs/api/core/utils/media/group.md
-https://luiskr.com/docs/docs/api/core/utils/media/idle-prefetch.md
 https://luiskr.com/docs/docs/api/core/utils/media/local-media-cache.md
 https://luiskr.com/docs/docs/api/core/utils/media/manifest.md
 https://luiskr.com/docs/docs/api/core/utils/media/policy.md
@@ -5160,6 +5157,11 @@ https://luiskr.com/docs/docs/api/shared/local-modules/braces/lib/stringify.md
 https://luiskr.com/docs/docs/api/shared/local-modules/braces/lib/utils.md
 https://luiskr.com/docs/docs/api/shared/local-modules/extract-zip
 https://luiskr.com/docs/docs/api/shared/local-modules/extract-zip/index.md
+https://luiskr.com/docs/docs/api/shared/local-modules/minimatch
+https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/assert-valid-pattern.md
+https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/escape.md
+https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/index.md
+https://luiskr.com/docs/docs/api/shared/local-modules/minimatch/unescape.md
 https://luiskr.com/docs/docs/api/shared/local-modules/sprintf-js
 https://luiskr.com/docs/docs/api/shared/local-modules/sprintf-js/index.md
 https://luiskr.com/docs/docs/api/shared/scripts
@@ -5983,7 +5985,6 @@ https://luiskr.com/docs/docs/jsdocs/core/utils/media
 https://luiskr.com/docs/docs/jsdocs/core/utils/media.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/media/accessibility.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/media/group.md
-https://luiskr.com/docs/docs/jsdocs/core/utils/media/idle-prefetch.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/media/local-media-cache.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/media/manifest.md
 https://luiskr.com/docs/docs/jsdocs/core/utils/media/policy.md
@@ -6186,6 +6187,11 @@ https://luiskr.com/docs/docs/jsdocs/shared/local-modules/braces/lib/stringify.md
 https://luiskr.com/docs/docs/jsdocs/shared/local-modules/braces/lib/utils.md
 https://luiskr.com/docs/docs/jsdocs/shared/local-modules/extract-zip
 https://luiskr.com/docs/docs/jsdocs/shared/local-modules/extract-zip/index.md
+https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch
+https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/assert-valid-pattern.md
+https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/escape.md
+https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/index.md
+https://luiskr.com/docs/docs/jsdocs/shared/local-modules/minimatch/unescape.md
 https://luiskr.com/docs/docs/jsdocs/shared/local-modules/sprintf-js
 https://luiskr.com/docs/docs/jsdocs/shared/local-modules/sprintf-js/index.md
 https://luiskr.com/docs/docs/jsdocs/shared/scripts
@@ -7858,7 +7864,6 @@ https://luiskr.com/docs/docs/typedoc/core/tokens/media/cache/README.md
 https://luiskr.com/docs/docs/typedoc/core/tokens/media/cache/variables
 https://luiskr.com/docs/docs/typedoc/core/tokens/media/cache/variables/CACHE_CONFIG.md
 https://luiskr.com/docs/docs/typedoc/core/tokens/media/cache/variables/IDB_CONFIG.md
-https://luiskr.com/docs/docs/typedoc/core/tokens/media/cache/variables/IDLE_PREFETCH.md
 https://luiskr.com/docs/docs/typedoc/core/tokens/media/credits
 https://luiskr.com/docs/docs/typedoc/core/tokens/media/credits/README.md
 https://luiskr.com/docs/docs/typedoc/core/tokens/media/credits/functions
@@ -8936,12 +8941,6 @@ https://luiskr.com/docs/docs/typedoc/core/utils/media/group/functions/hasIrregul
 https://luiskr.com/docs/docs/typedoc/core/utils/media/group/functions/isAllLandscapeGroup.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/group/functions/mediaItemHeightRatio.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/group/functions/stripHeroSlotClasses.md
-https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch
-https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/README.md
-https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions
-https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions/destroyIdlePrefetch.md
-https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions/initIdlePrefetch.md
-https://luiskr.com/docs/docs/typedoc/core/utils/media/idle-prefetch/functions/resetIdlePrefetch.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/interfaces
 https://luiskr.com/docs/docs/typedoc/core/utils/media/interfaces/MediaUrlItem.md
 https://luiskr.com/docs/docs/typedoc/core/utils/media/interfaces/MediaUrls.md
@@ -11644,6 +11643,18 @@ https://luiskr.com/docs/local-modules/extract-zip/LICENSE
 https://luiskr.com/docs/local-modules/extract-zip/README.md
 https://luiskr.com/docs/local-modules/extract-zip/index.js
 https://luiskr.com/docs/local-modules/extract-zip/package.json
+https://luiskr.com/docs/local-modules/minimatch
+https://luiskr.com/docs/local-modules/minimatch/LICENSE.md
+https://luiskr.com/docs/local-modules/minimatch/README.md
+https://luiskr.com/docs/local-modules/minimatch/assert-valid-pattern.d.ts
+https://luiskr.com/docs/local-modules/minimatch/assert-valid-pattern.js
+https://luiskr.com/docs/local-modules/minimatch/escape.d.ts
+https://luiskr.com/docs/local-modules/minimatch/escape.js
+https://luiskr.com/docs/local-modules/minimatch/index.d.ts
+https://luiskr.com/docs/local-modules/minimatch/index.js
+https://luiskr.com/docs/local-modules/minimatch/package.json
+https://luiskr.com/docs/local-modules/minimatch/unescape.d.ts
+https://luiskr.com/docs/local-modules/minimatch/unescape.js
 https://luiskr.com/docs/local-modules/sprintf-js
 https://luiskr.com/docs/local-modules/sprintf-js/LICENSE
 https://luiskr.com/docs/local-modules/sprintf-js/README.md

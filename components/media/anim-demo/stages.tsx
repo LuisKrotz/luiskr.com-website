@@ -417,6 +417,8 @@ export const stageContent = (id: string): Node | null => {
         <a
           className={`${AWARDS_CLASSES.AWARDS_FOOTER_ITEM} ${AWARDS_CLASSES.AWARDS_FOOTER_FEED} ${C.FEED}`}
           aria-hidden={ATTR_VALUES.TRUE}
+          inert
+          tabIndex={-1}
         >
           {appText(SECTION_UI_KEYS.RSS_FEED)}
         </a>

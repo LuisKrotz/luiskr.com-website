@@ -2,20 +2,15 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Security fixes are applied to the current production line only.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| Version | Supported |
+| ------- | --------- |
+| 5.4.x   | Yes       |
+| < 5.4   | No        |
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Report vulnerabilities privately to [luis.krotz@gmail.com](mailto:luis.krotz@gmail.com). Do not open a public issue, pull request, or discussion before the report has been triaged.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Include the affected URL or component, reproduction steps, impact, and any relevant request/response evidence. You can expect acknowledgement within 72 hours and a triage decision within 7 days. Accepted reports are fixed before public disclosure; declined reports receive a brief rationale.

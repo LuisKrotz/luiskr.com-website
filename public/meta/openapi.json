@@ -89,7 +89,7 @@
     "/llm/index.json": {
       "get": {
         "summary": "LLM replica index",
-        "description": "Machine-readable catalog of the site's full-content replica surface — every public route as Markdown and JSON in all 16 languages. Lists per-locale route indexes (/llm/<locale>/routes.json), the addressing conventions (/llm/<locale>/<route>.{md,json} canonical tree plus <route>.md/.json siblings) and the Content-Signal usage policy (ai-train=yes, search=yes, ai-input=yes).",
+        "description": "Machine-readable catalog of the site's full-content replica surface — every public route as Markdown and JSON in all 16 languages. Lists per-locale route indexes (/llm/<locale>/routes.json), the addressing conventions (/llm/<locale>/<route>.{md,json} canonical tree plus <route>.md/.json siblings) and the Content-Signal usage policy (ai-train=no, search=yes, ai-input=yes).",
         "operationId": "getLlmIndex",
         "responses": {
           "200": {
