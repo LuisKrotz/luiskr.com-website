@@ -8,7 +8,7 @@ import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
 import store from '@core/store.js'
 import '@website/components/media/MediaExpanded.js'
 import '@website/components/media/MediaFigure.js'
-import { TEST_TEXT, TEST_URLS } from '@tests/fixtures/test-constants.js'
+import { TEST_TEXT, TEST_URLS, waitFor } from '@tests/fixtures/test-constants.js'
 import { COMPONENT_TAGS } from '@core/tokens/elements/components.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
@@ -300,7 +300,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(100)
+    await waitFor(() => el.isLoaded === true)
 
     expect(el.isLoaded).toBe(true)
 
@@ -332,7 +332,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(100)
+    await waitFor(() => el.isLoaded === true && __srState.calls.length === 1)
 
     expect(el.isLoaded).toBe(true)
     expect(__srState.calls.length).toBe(1)
@@ -367,7 +367,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(100)
+    await waitFor(() => uploadSpy.mock.calls.length > 0)
 
     expect(uploadSpy).toHaveBeenCalledWith(__srState.next, 800, 450)
 
@@ -405,7 +405,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(100)
+    await waitFor(() => __decState.calls.length === 1 && __srState.calls.length === 1)
 
     // The worker-decoded bitmap went through processBitmapGPU inside
     // decodeImageWASM — the classic img texture path stays untouched,
@@ -447,7 +447,7 @@ describe('MediaFigure deep paths', () => {
     window.Image = FakeImage
     el.loadHighRes()
 
-    await flush(100)
+    await waitFor(() => __decState.calls.length === 1)
 
     expect(__decState.calls.length).toBe(1)
     expect(__srState.calls.length).toBe(0)
