@@ -19,6 +19,7 @@ User-agent: iFlytek
 Disallow: /
 
 User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 Allow: /
 Disallow: /cms
 Disallow: /admin
