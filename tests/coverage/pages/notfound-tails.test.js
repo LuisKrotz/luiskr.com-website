@@ -2,7 +2,6 @@
  * @file notfound-tails.test.js
  * @description Split from coverage-tails-4.test.js — covers the "NotFound tails" describe.
  */
-import '@website/components/feedback/CookieBanner.js'
 import '@website/components/home/ContactSection.js'
 import '@website/views/not-found/NotFound.js'
 import { VIEW_TAGS } from '@core/tokens/elements/views.js'

@@ -61,6 +61,59 @@ export function scaleCarouselItem(item: ProjectMediaItem): ProjectMediaItem {
   return { ...item, size: [w, size[1] / divisor], naturalSize: size }
 }
 
+/** Scaled-array cache keyed by the CMS row — render-time preconfiguration
+ * and the binder must pass the SAME array reference into configure() or the
+ * component treats the second call as new data and renders twice. */
+const scaledItemsCache = new WeakMap<ProjectMediaItem[], ProjectMediaItem[]>()
+
+/**
+ * Resolves the exact item array one media element should receive at the
+ * current viewport. Desktop carousel rows downscale through the display
+ * ladder once per source row; mosaic rows and narrow viewports keep the
+ * CMS array untouched.
+ * @param view Project view owning the viewport-dependent grouping rules.
+ * @param items CMS media rows for one carousel/mosaic.
+ * @returns The original row array or its cached scaled counterpart.
+ */
+export function carouselItemsForViewport(
+  view: ViewProject,
+  items: ProjectMediaItem[]
+): ProjectMediaItem[] {
+  const scaleItems = viewportWidth() > INTERNAL_MOSAIC.CAROUSEL_MAX_W && !view.isMosaicGroup(items)
+
+  if (!scaleItems) return items
+
+  const cached = scaledItemsCache.get(items)
+
+  if (cached) return cached
+
+  const scaled = items.map(scaleCarouselItem)
+
+  scaledItemsCache.set(items, scaled)
+
+  return scaled
+}
+
+/**
+ * Pushes one section row into a carousel/mosaic element. Shared by the
+ * render-time eager preconfiguration and the post-mount binder so both use
+ * identical scaling, folder, and forceActive semantics.
+ * @param view Project view owning translations and grouping rules.
+ * @param c Target media element.
+ * @param items CMS media rows for the element.
+ */
+export function configureProjectCarousel(
+  view: ViewProject,
+  c: CustomCarouselElement,
+  items: ProjectMediaItem[]
+): void {
+  c.configure({
+    items: carouselItemsForViewport(view, items),
+    folder: view.translations?.folder || ATTR_VALUES.EMPTY,
+    forceActive: view.isLandscapeGroup(items) || items.length > 2,
+  })
+}
+
 /**
  * Binds project carousels.
  * @param view — the view
@@ -82,19 +135,7 @@ export function bindProjectCarousels(view: ViewProject): void {
 
     if (!items) return
 
-    // Desktop carousel items render oversized — downscale intrinsic
-    // sizes through the ladder (÷2 → ÷3 → ÷4 → ÷5) so the display box
-    // stays denser than the source. Carousel path only: the mosaic wall
-    // runs its own divisor ladder, and ≤CAROUSEL_MAX_W keeps natural
-    // sizes (the mobile/tablet carousel contract).
-    const scaleItems =
-      viewportWidth() > INTERNAL_MOSAIC.CAROUSEL_MAX_W && !view.isMosaicGroup(items)
-
-    c.configure({
-      items: scaleItems ? items.map(scaleCarouselItem) : items,
-      folder: view.translations?.folder || ATTR_VALUES.EMPTY,
-      forceActive: view.isLandscapeGroup(items) || items.length > 2,
-    })
+    configureProjectCarousel(view, c, items)
   }
 
   // The first carousels can be in the initial viewport: render them now.

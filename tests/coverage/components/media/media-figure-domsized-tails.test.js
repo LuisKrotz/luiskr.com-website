@@ -351,7 +351,7 @@ describe('media-figure dom-sized bitmap tails', () => {
 
     fig.setAttribute(MEDIA_ATTRS.SRC, key)
     fig.setAttribute(MEDIA_ATTRS.WIDTH, '4000')
-    fig.setAttribute(MEDIA_ATTRS.HEIGHT, '4000')
+    fig.setAttribute(MEDIA_ATTRS.HEIGHT, '2000')
     document.body.appendChild(fig)
 
     // Wide box keeps ladderCeiling at the top rung so both confirms land.

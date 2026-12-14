@@ -48,7 +48,7 @@
       "type": "skill-md",
       "description": "Network-layer performance — critical-path depth, lazy/deferred code delivery, per-route chunking, preconnect hints, cache TTLs, and squeezing maximum throughput out of Firebase Hosting + Google Cloud Storage.",
       "url": "https://luiskr.com/meta/skills/perf-network-delivery/SKILL.md",
-      "digest": "sha256:c300cfd952b93cdbd189aeb489564dfe71109234c8fd06fde92cde9a64e80a4d"
+      "digest": "sha256:7af80fe620a5b04b08eac3d7086e7f890d934c14393699228ea6d20ee8cc5f26"
     },
     {
       "name": "perf-main-thread-layout",

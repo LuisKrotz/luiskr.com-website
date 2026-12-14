@@ -127,6 +127,9 @@ export class ViewSitemap extends BaseComponent {
   /** Host ResizeObserver driving repacks on real width changes. */
   _ro: ResizeObserver | null = null
 
+  /** Pending rAF hop that keeps observer notifications write-free. */
+  _roRaf = 0
+
   /** Pre-print `_openGroups` snapshot — afterprint restores the user's
    *  disclosure state so the print prep's expand-all doesn't leak into
    *  the live screen session. */
@@ -144,7 +147,17 @@ export class ViewSitemap extends BaseComponent {
     this._updateDom()
 
     if (typeof ResizeObserver !== TYPE_STRINGS.UNDEFINED) {
-      this._ro = new ResizeObserver(() => this._measureWall())
+      this._ro = new ResizeObserver(() => {
+        if (this._roRaf) return
+
+        // A repack rewrites tile geometry; keeping that write out of the
+        // notification turn avoids same-frame ResizeObserver loop reports.
+        this._roRaf = requestAnimationFrame(() => {
+          this._roRaf = 0
+
+          this._measureWall()
+        })
+      })
 
       this._ro.observe(this)
     }
@@ -159,6 +172,10 @@ export class ViewSitemap extends BaseComponent {
     this._ro?.disconnect()
 
     this._ro = null
+
+    cancelAnimationFrame(this._roRaf)
+
+    this._roRaf = 0
 
     window.removeEventListener(PRINT_EVENTS.PREPARE, this._onPrintPrepare)
     window.removeEventListener(CLIPBOARD_EVENTS.AFTER_PRINT, this._onAfterPrint)
@@ -471,7 +488,7 @@ export class ViewSitemap extends BaseComponent {
           <img
             className={SITEMAP_CLASSES.SITEMAP_CARD_IMG}
             src={media.src}
-            alt={ATTR_VALUES.EMPTY}
+            alt={node.label}
             loading={MEDIA_ATTRS.LOADING_LAZY}
             decoding={MEDIA_ATTRS.DECODING_ASYNC}
           />

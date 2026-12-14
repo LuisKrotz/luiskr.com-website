@@ -8,12 +8,23 @@
  */
 import { jest } from '@jest/globals'
 import '@website/components/media/MediaFigure.js'
-import { warmFirstRung } from '@website/components/media/figure/load.js'
+import {
+  loadHighRes,
+  promoteDeferredTracks,
+  warmFirstRung,
+} from '@website/components/media/figure/load.js'
 import { initMediaManifest } from '@core/utils/media/manifest.js'
 import { CDN_URLS } from '@core/tokens/media/urls.js'
 import { MEDIA } from '@core/tokens/media/suffixes.js'
 import { COMPONENT_TAGS } from '@core/tokens/elements/components.js'
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
+import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
+import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
+import { WINDOW_EVENTS } from '@core/tokens/events/dom.js'
+import { COMMON_ATTRS } from '@core/tokens/attrs/common.js'
+import { INTERNAL_CLASSES } from '@core/tokens/classes/project.js'
+import { HTML_TAGS } from '@core/tokens/elements/html.js'
 
 describe('media-figure warm-up', () => {
   const WARM_KEY = 'warm/webp'
@@ -146,5 +157,162 @@ describe('media-figure warm-up', () => {
     } finally {
       window.Image = origImage
     }
+  })
+
+  test('extreme full-page thumbs skip the warm probe and quality climb only when they outresolve the card', async () => {
+    const loaded = []
+    const origImage = window.Image
+
+    window.Image = class {
+      constructor() {
+        loaded.push(this)
+      }
+    }
+
+    const extremeFigure = (classes = '') => {
+      const fig = detachedFigure('warm/extreme')
+
+      fig.setAttribute(MEDIA_ATTRS.WIDTH, '1920')
+      fig.setAttribute(MEDIA_ATTRS.HEIGHT, '3000')
+
+      if (classes) fig.setAttribute(COMMON_ATTRS.CLASSES, classes)
+
+      return fig
+    }
+
+    const sized = (fig, width, height) => {
+      Object.defineProperty(fig, 'clientWidth', { value: width, configurable: true })
+      Object.defineProperty(fig, 'clientHeight', { value: height, configurable: true })
+
+      return fig
+    }
+
+    try {
+      // All predicates true — neither the 600px warm band nor the real
+      // climb may fetch a multi-MB q50 the 100px card cannot resolve.
+      const skip = sized(extremeFigure(), 100, 100)
+
+      warmFirstRung(skip)
+      expect(loaded.length).toBe(0)
+
+      await loadHighRes(skip)
+      expect(skip.isLoaded).toBe(true)
+      expect(loaded.length).toBe(0)
+
+      // A bare harness figure without the component query helper takes
+      // the same terminal skip — print/print-adjacent callers may carry
+      // only the public data surface.
+      const bare = {
+        isVideo: false,
+        isLoaded: false,
+        mediaSrc: 'warm/extreme-bare',
+        mediaWidth: 1920,
+        mediaHeight: 3000,
+        naturalWidth: 1920,
+        naturalHeight: 3000,
+        displayWidth: 1920,
+        displayHeight: 3000,
+        classes: '',
+        clientWidth: 100,
+        clientHeight: 100,
+        _ladderBox: -1,
+        classList: { add: () => {} },
+      }
+
+      const dpr = Object.getOwnPropertyDescriptor(window, 'devicePixelRatio')
+
+      Object.defineProperty(window, 'devicePixelRatio', { value: 0, configurable: true })
+
+      await loadHighRes(bare)
+
+      if (dpr) Object.defineProperty(window, 'devicePixelRatio', dpr)
+      else delete window.devicePixelRatio
+
+      expect(bare.isLoaded).toBe(true)
+      expect(loaded.length).toBe(0)
+
+      // Hero exclusion — the same natural/box ratio still climbs because
+      // the first-paint surface is quality-critical.
+      const hero = sized(extremeFigure(INTERNAL_CLASSES.INTERNAL_MAIN_ITEM), 100, 100)
+
+      warmFirstRung(hero)
+      expect(loaded.length).toBe(1)
+
+      // Zero-width / zero-height boxes and insufficient downscale slack
+      // keep the ordinary climb policy instead of the tall-capture skip.
+      warmFirstRung(extremeFigure())
+      expect(loaded.length).toBe(2)
+
+      const noHeight = extremeFigure()
+
+      Object.defineProperty(noHeight, 'clientWidth', { value: 100, configurable: true })
+      warmFirstRung(noHeight)
+      expect(loaded.length).toBe(3)
+
+      warmFirstRung(sized(extremeFigure(), 1000, 1000))
+      expect(loaded.length).toBe(4)
+    } finally {
+      window.Image = origImage
+    }
+  })
+
+  test('the terminal extreme thumb drops its skeleton only after the thumb settles', async () => {
+    const mounted = (complete, naturalWidth) => {
+      const fig = document.createElement(COMPONENT_TAGS.MEDIA_FIGURE)
+
+      fig.setAttribute(MEDIA_ATTRS.SRC, 'warm/extreme-mounted')
+      fig.setAttribute(MEDIA_ATTRS.WIDTH, '1920')
+      fig.setAttribute(MEDIA_ATTRS.HEIGHT, '3000')
+      document.body.appendChild(fig)
+      Object.defineProperty(fig, 'clientWidth', { value: 100, configurable: true })
+      Object.defineProperty(fig, 'clientHeight', { value: 100, configurable: true })
+
+      const thumb = fig.shadowRoot.querySelector(`.${MEDIA_CLASSES.RENDER_MEDIA_THUMB}`)
+
+      Object.defineProperty(thumb, 'complete', { value: complete, configurable: true })
+      Object.defineProperty(thumb, 'naturalWidth', { value: naturalWidth, configurable: true })
+
+      return [fig, thumb]
+    }
+
+    // Already-complete terminal thumb — the loaded class flips without
+    // waiting for another event.
+    const [readyFig] = mounted(true, 100)
+
+    await loadHighRes(readyFig)
+    expect(readyFig.classList.contains(MEDIA_CLASSES.MEDIA_FIGURE_LOADED)).toBe(true)
+
+    // Cold terminal thumb — the class waits for its own load event, then
+    // the error listener is covered by a second cold copy.
+    const [coldFig, coldThumb] = mounted(false, 0)
+
+    await loadHighRes(coldFig)
+    expect(coldFig.classList.contains(MEDIA_CLASSES.MEDIA_FIGURE_LOADED)).toBe(false)
+
+    coldThumb.dispatchEvent(new Event(WINDOW_EVENTS.LOAD))
+    expect(coldFig.classList.contains(MEDIA_CLASSES.MEDIA_FIGURE_LOADED)).toBe(true)
+
+    const [errorFig, errorThumb] = mounted(false, 0)
+
+    await loadHighRes(errorFig)
+    errorThumb.dispatchEvent(new Event(WINDOW_EVENTS.ERROR))
+    expect(errorFig.classList.contains(MEDIA_CLASSES.MEDIA_FIGURE_LOADED)).toBe(true)
+
+    readyFig.remove()
+    coldFig.remove()
+    errorFig.remove()
+  })
+
+  test('track promotion copies even an empty deferred URL exactly once', () => {
+    const vid = document.createElement(HTML_TAGS.VIDEO)
+    const track = document.createElement(MEDIA_ATTRS.TRACK)
+
+    track.setAttribute(DATA_ATTRS.DATA_SRC, ATTR_VALUES.EMPTY)
+    vid.appendChild(track)
+
+    promoteDeferredTracks({ $: () => vid })
+
+    expect(track.getAttribute(MEDIA_ATTRS.SRC)).toBe(ATTR_VALUES.EMPTY)
+    expect(track.hasAttribute(DATA_ATTRS.DATA_SRC)).toBe(false)
   })
 })

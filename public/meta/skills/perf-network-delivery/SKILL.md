@@ -5,7 +5,7 @@ description: Network-layer performance — critical-path depth, lazy/deferred co
 
 # Network & Delivery Performance
 
-The site is a Firebase Hosting SPA behind a CDN with prerendered locale HTML and 6 browser targets (esnext → es2022, floor = iOS 16). All optimization must work inside that topology — Firebase + Google Cloud Storage only, no third-party edge logic.
+The site is a Firebase Hosting SPA behind a CDN with prerendered locale HTML and 5 browser targets (es2026 → es2022, floor = iOS 16). All optimization must work inside that topology — Firebase + Google Cloud Storage only, no third-party edge logic.
 
 ## Critical path discipline
 
@@ -17,6 +17,7 @@ The site is a Firebase Hosting SPA behind a CDN with prerendered locale HTML and
 
 - Non-critical work defers to idle: translations beyond the active page, secondary carousels, dialog code (`LangDialog`, `PreferencesModal`), stats HUD, legal/project internals.
 - Media: progressive loading via `media-figure`; images decode off the critical path (`wasm-image-decoder`). Decorative/backdrop imagery must stay lazy (`loading="lazy"`, IO-gated mounts) — dozens of hidden backdrops are decode surface, not free.
+- Media-variant knowledge is split by criticality: `/meta/cover-manifest.json` is the tiny cardstack-critical covers-only probe, while `/meta/media-manifest.json` is the complete multi-MB inventory and must stay idle-deferred. Never put the full inventory on a first-paint path.
 - Below-fold components mount on `IntersectionObserver` (polyfill: `core/legacy-polyfills/io.ts`), never on scroll handlers or timers.
 
 ## Origin hints & caching

@@ -15,10 +15,10 @@ import type { CustomCarousel } from '../CustomCarousel.js'
  * observer's first callback so slide media starts loading immediately.
  */
 export function onMounted(host: CustomCarousel): void {
-  if (host.items && host.items.length) {
-    host._updateDom()
-  }
-
+  // Data configured before insertion already participates in the initial
+  // render — re-rendering it here used to duplicate the whole track build
+  // in the same mount task. Data configured after insertion re-renders
+  // through the items setter instead.
   host._markAdjacentLoaded(0)
 
   host._setupAfterRender()

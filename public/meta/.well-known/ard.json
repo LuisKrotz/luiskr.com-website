@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:luiskr.com:catalog:api",
+      "displayName": "Luis Krötz API catalog",
+      "type": "application/linkset+json",
+      "url": "https://luiskr.com/.well-known/api-catalog",
+      "capabilities": ["ResourceDiscovery", "OpenAPICatalog"],
+      "description": "Linkset catalog for the site's agent-readable resources, documentation, feeds, sitemaps, and machine replicas.",
+      "representativeQueries": [
+        "what machine-readable resources does luiskr.com publish",
+        "find the API catalog for luiskr.com"
+      ]
+    },
+    {
+      "identifier": "urn:air:luiskr.com:agent:a2a-card",
+      "displayName": "Luis Krötz A2A agent card",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://luiskr.com/.well-known/agent-card.json",
+      "capabilities": ["AgentDiscovery", "PortfolioQuestionAnswering"],
+      "description": "Agent-to-agent discovery card describing the site's read-only portfolio assistant surface.",
+      "representativeQueries": [
+        "what agent capabilities does luiskr.com expose",
+        "how can an agent discover information about Luis Krötz"
+      ]
+    },
+    {
+      "identifier": "urn:air:luiskr.com:server:mcp-card",
+      "displayName": "Luis Krötz MCP server card",
+      "type": "application/mcp-server+json",
+      "url": "https://luiskr.com/.well-known/mcp/server-card.json",
+      "capabilities": ["ReadOnlyResources", "PortfolioSearch", "ProjectLookup"],
+      "description": "SEP-1649 server card describing the read-only MCP resource surface for portfolio, documentation, and site metadata.",
+      "representativeQueries": [
+        "what MCP resources are available for luiskr.com",
+        "find Luis Krötz portfolio project metadata through MCP"
+      ]
+    }
+  ]
+}

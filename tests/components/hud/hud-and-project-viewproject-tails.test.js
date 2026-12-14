@@ -302,21 +302,32 @@ describe('ViewProject tails', () => {
   })
 
   test('loadData upgrades og:type to video when the deep link resolves a clip', async () => {
-    document.head.insertAdjacentHTML('beforeend', '<meta property="og:type" content="x">')
+    document.head.insertAdjacentHTML(
+      'beforeend',
+      '<meta property="og:type" content="x"><meta name="description" content="old">'
+    )
 
     const el = makeView()
 
     const origFetch = globalThis.fetch
+    let includeLead = false
+    let fetchCalls = 0
 
     globalThis.fetch = async () => ({
       ok: true,
       status: 200,
       headers: { get: () => null },
-      json: async () => ({
-        title: TEST_TEXT.HEADING,
-        folder: TEST_PROJECTS.CICB,
-        sections: [[[{ label: 'clip-title', src: 'clip.mp4', isVideo: true, size: [800, 450] }]]],
-      }),
+      json: async () => {
+        fetchCalls += 1
+
+        const media = [{ label: 'clip-title', src: 'clip.mp4', isVideo: true, size: [800, 450] }]
+
+        return {
+          title: TEST_TEXT.HEADING,
+          folder: TEST_PROJECTS.CICB,
+          sections: includeLead ? [[media, ['Lead']]] : [[media]],
+        }
+      },
       text: async () => CHAR_STRINGS.EMPTY,
       blob: async () => new Blob([]),
       arrayBuffer: async () => new ArrayBuffer(0),
@@ -342,6 +353,21 @@ describe('ViewProject tails', () => {
       expect(document.head.querySelector(QUERY_STRINGS.META_OG_TYPE)?.content).toBe(
         SCHEMA_STRINGS.SCHEMA_OG_VIDEO
       )
+      expect(document.title).toBe(`clip-title | ${TEST_TEXT.HEADING} | ${BASE_TITLE}`)
+      expect(document.head.querySelector(QUERY_STRINGS.META_DESCRIPTION)?.content).toBe(
+        'clip-title'
+      )
+
+      includeLead = true
+      lang.database = 'zzcov-og-lead/'
+      el.loadData()
+
+      await waitFor(() => fetchCalls > 1)
+      await waitFor(
+        () =>
+          document.head.querySelector(QUERY_STRINGS.META_DESCRIPTION)?.content ===
+          'clip-title — Lead'
+      )
     } finally {
       globalThis.fetch = origFetch
       lang.database = prevDb
@@ -349,6 +375,7 @@ describe('ViewProject tails', () => {
     }
 
     document.head.querySelector(QUERY_STRINGS.META_OG_TYPE)?.remove()
+    document.head.querySelector(QUERY_STRINGS.META_DESCRIPTION)?.remove()
 
     el.remove()
   })

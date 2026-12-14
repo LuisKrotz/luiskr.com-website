@@ -5,17 +5,17 @@
   <title>Luis Krötz</title>
   <link>https://luiskr.com/it/</link>
   <atom:link href="https://luiskr.com/it/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Ciao, sono Luis. un ingegnere del software focalizzato sull’UX. Attualmente lavoro in Dell sul Dell Design System .</description>
+  <description>Ciao, sono Luis. un ingegnere del software focalizzato sull’UX. Attualmente lavoro in Dell sul Dell Design System.</description>
   <language>it</language>
   <copyright>© 2026 Luis Krötz</copyright>
-  <lastBuildDate>Thu, 19 Nov 2026 13:22:01 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:28:31 GMT</lastBuildDate>
   <image><url>https://luiskr.com/assets/icons/share.png</url><title>Luis Krötz</title><link>https://luiskr.com/it/</link></image>
   <item>
     <title>Luis Krötz — Portfolio</title>
     <link>https://luiskr.com/it/</link>
     <guid isPermaLink="true">https://luiskr.com/it/</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Ciao, sono Luis. un ingegnere del software focalizzato sull’UX. Attualmente lavoro in Dell sul Dell Design System .</description>
+    <description>Ciao, sono Luis. un ingegnere del software focalizzato sull’UX. Attualmente lavoro in Dell sul Dell Design System.</description>
     <category>dell design system</category>
     <category>metcha</category>
     <category>melissa</category>
@@ -34,7 +34,7 @@
     <link>https://luiskr.com/it/chi-sono</link>
     <guid isPermaLink="true">https://luiskr.com/it/chi-sono</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Ciao, sono Luis. un ingegnere del software focalizzato sull’UX. Attualmente lavoro in Dell sul Dell Design System .</description>
+    <description>Ciao, sono Luis. un ingegnere del software focalizzato sull’UX. Attualmente lavoro in Dell sul Dell Design System.</description>
     <category>all’ufsm, tra i 40 migliori lavori del 28° jai</category>
     <category>premio cssda special kudos, assegnato alla prima versione di luiskr.com</category>
     <category>premio cssda innovation design, assegnato alla prima versione di luiskr.com</category>
@@ -72,7 +72,7 @@
     <link>https://luiskr.com/it/informativa-sulla-privacy</link>
     <guid isPermaLink="true">https://luiskr.com/it/informativa-sulla-privacy</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Su luiskr , accessibile da https://luiskr.com , una delle mie principali priorità è la privacy dei miei visitatori. Questo documento di Informativa sulla privacy contiene i tipi di informazioni raccolte e registrate da luiskr.com e come le utilizzo.</description>
+    <description>Su luiskr, accessibile da https://luiskr.com, una delle mie principali priorità è la privacy dei miei visitatori. Questo documento di Informativa sulla privacy contiene i tipi di informazioni raccolte e registrate da luiskr.com e come le utilizzo.</description>
     <category>le solite cose</category>
     <category>consenso</category>
     <category>informazioni che raccolgo</category>
@@ -1680,7 +1680,7 @@
     <link>https://luiskr.com/it/esperimento-campo-stellare/kepler-452</link>
     <guid isPermaLink="true">https://luiskr.com/it/esperimento-campo-stellare/kepler-452</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>"Terra 2.0" — una stella simile al Sole che ospita un pianeta roccioso nella sua zona abitabile.</description>
+    <description>&quot;Terra 2.0&quot; — una stella simile al Sole che ospita un pianeta roccioso nella sua zona abitabile.</description>
     <category>Keplero-452</category>
     <category>system</category>
     <category>campo stellare</category>
@@ -2007,7 +2007,7 @@
     <link>https://luiskr.com/it/esperimento-campo-stellare/mimas</link>
     <guid isPermaLink="true">https://luiskr.com/it/esperimento-campo-stellare/mimas</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>La luna "Morte Nera" di Saturno: una palla di ghiaccio malconcia dominata dal gigantesco cratere Herschel.</description>
+    <description>La luna &quot;Morte Nera&quot; di Saturno: una palla di ghiaccio malconcia dominata dal gigantesco cratere Herschel.</description>
     <category>Mima</category>
     <category>moon</category>
     <category>campo stellare</category>

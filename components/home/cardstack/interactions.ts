@@ -16,6 +16,7 @@ import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import router from '@core/router/router.js'
 import { applyPoses, updateChrome } from './deck.js'
 import { armOutgoingTitleBurn } from './info.js'
+import { primeIndexMedia, primeRingMedia } from './media.js'
 import { stopAutoplay } from './autoplay.js'
 import { projectHref } from './info.js'
 import type { CardStackItem } from './types.js'
@@ -68,6 +69,11 @@ export function goTo(host: CardStack, idx: number): void {
   // box — the burn then plays ~130px above where the title stood, on
   // top of the cover image.
   armOutgoingTitleBurn(host)
+
+  // Arm incoming covers before the pose transition — deep cards carry
+  // deferred data URLs so the mount can't lazy-fetch the whole stacked
+  // deck, and this is the moment the new circular ring becomes visible.
+  primeRingMedia(host)
 
   // Poses glide on the CSS transition; updateChrome re-types the text
   // column for the new front in the same task.
@@ -132,8 +138,15 @@ export function applyIndexState(host: CardStack): void {
 
   panel?.setAttribute(ARIA_ATTRS.ARIA_HIDDEN, host.indexOpen ? ATTR_VALUES.FALSE : ATTR_VALUES.TRUE)
 
-  if (host.indexOpen) panel?.removeAttribute(COMMON_ATTRS.INERT)
-  else panel?.setAttribute(COMMON_ATTRS.INERT, ATTR_VALUES.EMPTY)
+  if (host.indexOpen) {
+    panel?.removeAttribute(COMMON_ATTRS.INERT)
+
+    // The panel's thumbnails stay as network-free placeholders while
+    // inert; opening is the first moment those pixels can be visible.
+    primeIndexMedia(host)
+  } else {
+    panel?.setAttribute(COMMON_ATTRS.INERT, ATTR_VALUES.EMPTY)
+  }
 
   const toggle = host.$(CARD_STACK_SELECTORS.CARD_STACK_TOGGLE)
 

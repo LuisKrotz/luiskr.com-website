@@ -11,6 +11,7 @@ import { MODAL_MUTATIONS } from '@core/tokens/events/mutations.js'
 import { VIEW_TAGS } from '@core/tokens/elements/views.js'
 import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
 import { ROUTE_PATHS } from '@core/tokens/routes/paths.js'
+import { BASE_TITLE } from '@core/tokens/routes.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { TYPE_STRINGS } from '@core/tokens/strings/types.js'
 
@@ -226,6 +227,32 @@ describe('ViewProject', () => {
     el.remove()
   })
 
+  test('checkAutoOpenModal rewrites an existing same-project watch title', () => {
+    const el = makeView()
+
+    el.translations = {
+      title: TEST_TEXT.BODY,
+      folder: TEST_PROJECTS.CICB,
+      sections: [
+        [[{ label: TEST_TEXT.HEADING, src: TEST_TEXT.SECOND, isVideo: false, size: [800, 450] }]],
+      ],
+    }
+
+    const prevRoute = router.currentRoute
+
+    document.title = `${BASE_TITLE} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.BODY}`
+    router.currentRoute = { params: { slug: 'sample-heading' } }
+    el.checkAutoOpenModal()
+
+    expect(document.title).toBe(
+      `${TEST_TEXT.HEADING} ${CHAR_STRINGS.PIPE_SEP} ${TEST_TEXT.BODY} ${CHAR_STRINGS.PIPE_SEP} ${BASE_TITLE}`
+    )
+
+    router.currentRoute = prevRoute
+
+    el.remove()
+  })
+
   test('checkAutoOpenModal resolves capped canonical + legacy raw media slugs', () => {
     const el = makeView()
 
@@ -285,6 +312,28 @@ describe('ViewProject', () => {
     el.checkAutoOpenModal()
 
     expect(store.getters.getModal()?.open).toBe(true)
+    expect(store.getters.getModal()?.media?.source).toContain('second-dup')
+
+    // The hero cover is the first rendered media figure — its label owns
+    // the bare slug and pushes a duplicate section caption to `-2`.
+    el.translations = {
+      folder: 'vibra',
+      cover: { label: TEST_TEXT.HEADING, src: 'cover-first', isVideo: true, size: [800, 450] },
+      sections: [
+        [[{ label: TEST_TEXT.HEADING, src: 'second-dup', isVideo: false, size: [800, 450] }]],
+      ],
+    }
+
+    router.currentRoute = { params: { slug: 'sample-heading' } }
+    store.commit(MODAL_MUTATIONS.SET_MODAL, { open: false })
+    el.checkAutoOpenModal()
+
+    expect(store.getters.getModal()?.media?.source).toContain('cover-first')
+
+    router.currentRoute = { params: { slug: 'sample-heading-2' } }
+    store.commit(MODAL_MUTATIONS.SET_MODAL, { open: false })
+    el.checkAutoOpenModal()
+
     expect(store.getters.getModal()?.media?.source).toContain('second-dup')
 
     router.currentRoute = prevRoute

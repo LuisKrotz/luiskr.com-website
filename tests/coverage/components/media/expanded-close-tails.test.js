@@ -10,6 +10,8 @@ import { startExpandedClose } from '@website/components/media/expanded/close.js'
 import store from '@core/store.js'
 import { PREF_MUTATIONS } from '@core/tokens/events/mutations.js'
 import { EXPAND_MODAL_CLASSES } from '@core/tokens/classes/modal.js'
+import { QUERY_STRINGS } from '@core/tokens/strings/queries.js'
+import { SCHEMA_STRINGS } from '@core/tokens/strings/schema.js'
 
 /** Fake expand-modal element — the close path only reads these members. */
 const stubEl = ({ content = null } = {}) => ({
@@ -26,11 +28,25 @@ describe('expanded close tails', () => {
   test('reduced motion tears the modal down immediately', () => {
     store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, true)
 
+    window.history.replaceState({}, '', '/portfolio/cicb/sample-media')
+
+    const ogType = document.createElement('meta')
+
+    ogType.setAttribute('property', 'og:type')
+    ogType.content = SCHEMA_STRINGS.SCHEMA_OG_VIDEO
+    document.head.appendChild(ogType)
+
     const el = stubEl()
 
     startExpandedClose(el)
 
     expect(el.isClosing).toBe(true)
+    expect(window.location.pathname).toBe('/portfolio/cicb')
+    expect(document.head.querySelector(QUERY_STRINGS.META_OG_TYPE)?.content).toBe(
+      SCHEMA_STRINGS.SCHEMA_OG_ARTICLE
+    )
+
+    ogType.remove()
     // The teardown ran synchronously — no closing-class marking, no
     // CLOSE_MS timer on the reduced-motion path.
     expect(el.$).not.toHaveBeenCalled()

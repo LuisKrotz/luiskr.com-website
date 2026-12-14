@@ -124,7 +124,11 @@ describe('media-figure wrapup tails', () => {
 
     const vid = fig.shadowRoot.querySelector(HTML_TAGS.VIDEO)
 
-    expect(vid.getAttribute(MEDIA_ATTRS.POSTER)).toBe(
+    // The intersection path stamps the video IDL property (the fetch
+    // trigger); refresh-time direct patches use the attribute form. Read
+    // either reflection so the test asserts the poster contract rather
+    // than happy-dom's attribute reflection behavior.
+    expect(vid.getAttribute(MEDIA_ATTRS.POSTER) || vid.poster).toBe(
       `${CDN_URLS.CDN_BASE}${STEM}${MEDIA.VIDEO_THUMB_EXT}`
     )
 
@@ -172,7 +176,11 @@ describe('media-figure wrapup tails', () => {
 
     const vid = fig.shadowRoot.querySelector(HTML_TAGS.VIDEO)
 
-    expect(vid.getAttribute(MEDIA_ATTRS.POSTER)).toBe(
+    // The intersection path stamps the video IDL property (the fetch
+    // trigger); refresh-time direct patches use the attribute form. Read
+    // either reflection so the test asserts the poster contract rather
+    // than happy-dom's attribute reflection behavior.
+    expect(vid.getAttribute(MEDIA_ATTRS.POSTER) || vid.poster).toBe(
       `${CDN_URLS.CDN_BASE}${STEM}${MEDIA.VIDEO_THUMB_EXT}`
     )
 

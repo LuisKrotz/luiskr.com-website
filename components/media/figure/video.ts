@@ -12,11 +12,14 @@ import store from '@core/store.js'
 import { gpuAccel } from '@core/utils/gpu/gpu-accel.js'
 import { prefersScaledVideo, videoAutoplayAllowed } from '@core/utils/media/policy.js'
 import type { MediaFigure } from '../MediaFigure.js'
+import { promoteDeferredTracks } from './load.js'
 import { VIDEO_DIMENSIONS } from '@core/tokens/media/dimensions.js'
 
 /** Sets the <source> src on a video element when it becomes playable. */
 export function ensureVideoSource(fig: MediaFigure, vid: HTMLVideoElement | null): void {
   if (!vid || vid.querySelector(MEDIA_ATTRS.SOURCE)) return
+
+  promoteDeferredTracks(fig)
 
   const append = (src: string, type: string) => {
     if (!src) return

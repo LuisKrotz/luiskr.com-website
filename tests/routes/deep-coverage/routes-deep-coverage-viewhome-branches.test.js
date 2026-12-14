@@ -16,6 +16,13 @@ import { LOCALES } from '@core/constants.js'
 /** Timer flush — view-branch renders settle within a tick or two. */
 const flush = (ms = 0) => new Promise((r) => setTimeout(r, ms))
 
+/** Polls a mock until a deferred browser callback has had time to run under parallel load. */
+const waitForMockCall = async (mock) => {
+  for (let attempt = 0; attempt < 20 && mock.mock.calls.length === 0; attempt++) await flush(25)
+
+  expect(mock).toHaveBeenCalled()
+}
+
 /** Saved globalThis.fetch — the mock is installed per test, restored after. */
 let origFetch
 /** Disposers the tests register — afterEach runs each to undo mounts. */
@@ -74,9 +81,7 @@ describe('ViewHome branches', () => {
 
     el.onRouteParamChange({ meta: { scrollTo: SECTION_IDS.ABOUT } })
 
-    await flush(150)
-
-    expect(window.scrollTo).toHaveBeenCalled()
+    await waitForMockCall(window.scrollTo)
 
     window.scrollTo.mockClear()
     el.onRouteParamChange({ meta: { scrollTo: 'missing-anchor' } })
@@ -85,7 +90,7 @@ describe('ViewHome branches', () => {
 
     el.onRouteParamChange({ meta: {} })
 
-    expect(window.scrollTo).toHaveBeenCalled()
+    await waitForMockCall(window.scrollTo)
   })
 
   test('loadData resolves boot data and pushes to children + store', async () => {

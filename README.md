@@ -117,7 +117,6 @@ Everything here builds on `core/` primitives and renders through `shared/src`
 | ------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 | `portfolio/Related.tsx` + `related/` | `<portfolio-related>` — related-projects strip: fuzzy join of the related node against the home portfoliolist. |
 | `legal/Footer.tsx`                   | `<legal-footer>` — shared footer strip: legal links, credits, disclaimer.                                      |
-| `feedback/CookieBanner.tsx`          | `<cookie-banner>` — consent bar persisted to localStorage.                                                     |
 | `feedback/SiteToast.tsx`             | `<site-toast>` — the in-page notification fallback surface.                                                    |
 | `feedback/StatsHud.tsx`              | `<stats-hud>` — stats-for-nerds overlay fed by `statsEngine`.                                                  |
 

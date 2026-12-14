@@ -4,7 +4,6 @@
  */
 import store from '@core/store.js'
 
-import '@website/components/feedback/CookieBanner.js'
 import '@website/components/home/ContactSection.js'
 import '@website/views/not-found/NotFound.js'
 import { LANG_MUTATIONS } from '@core/tokens/events/mutations.js'

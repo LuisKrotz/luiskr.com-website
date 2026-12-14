@@ -34,7 +34,7 @@ import store from '@core/store.js'
 import { predictiveLoader } from '@core/predictive-loader.js'
 import { h } from '@core/jsx.js'
 import { FALLBACK_PAGES } from '@core/locale/fallback.js'
-import { onMediaManifest } from '@core/utils/media/manifest.js'
+import { onCoverManifest } from '@core/utils/media/manifest.js'
 import { applyAnimationDesc } from '@core/utils/a11y/animation-desc.js'
 import { ANIMATION_IDS } from '@core/tokens/data/animation-ids.js'
 import { teardownBurn } from '@core/utils/burn/loop.js'
@@ -114,7 +114,7 @@ export class CardStack extends BaseComponent {
   _fitFront: Element | null = null // the card node _fitRO currently watches
   _frontExtra = 0 // px the tallest stacked card's natural height exceeds the ratio height (pileH input — ≥0: the biggest description sizes EVERY card's box, never truncates, and the page absorbs the overflow)
   _loadedCovers = new Map<string, string>() // cover key → highest confirmed painted tier
-  _unsubManifest: (() => void) | null = null // media-manifest arrival — re-renders with proven rungs
+  _unsubCoverManifest: (() => void) | null = null // tiny cover-probe arrival — re-renders the first visible covers without waiting for the full inventory
   _autoOn = false // autoplay armed — the 10s border-light countdown is live (running or paused)
   _autoPaused = false // user-paused via the play/pause transport (resumes only through it)
   _autoHeld = false // visibility-held — IO/visibilitychange froze the clock; resumes by itself
@@ -130,7 +130,8 @@ export class CardStack extends BaseComponent {
   _settleTimer: ReturnType<typeof setTimeout> | null = null // RO-less reveal fallback — fires SETTLE_FALLBACK_MS after the first items-bearing pose pass when no ResizeObserver delivery can arrive
   _firstPoseLanded = false // a measured pose pass completed (RO delivery or the fallback timer) — the reveal's measurement half
   _fontsArmed = false // the document.fonts.ready wait is armed — set once so repeated onUpdated passes don't pile up .then callbacks
-  _fontsReady = false // webfonts resolved — the reveal's metric half: the front card's copy height, the header/foot chrome, and every line-wrap input is font-dependent, so revealing before fonts.ready settles lets the font swap re-pose the pile in view (the load flicker); engines without the Font Loading API treat it as resolved
+  _fontsReady = false // webfonts resolved or the bounded font wait elapsed — the reveal's metric half: the front card's copy height, the header/foot chrome, and every line-wrap input is font-dependent, so revealing immediately re-poses the pile in view when the swap lands; engines without the Font Loading API treat it as resolved
+  _fontsTimer: ReturnType<typeof setTimeout> | null = null // bounded font-wait timeout — keeps a slow multi-family stylesheet from holding the whole coverflow hidden for seconds
   _revealArmed = false // the final hidden measure/pose/fit ran — the reveal waits for the deck box to go quiet before lifting
   _fitMovedDeck = false // the last fitDeckToFront's min-height write resized the deck — its rAF-hopped _deckResize is still in flight, so lifting now would let that re-pose paint post-reveal
   _revealForced = false // the quiesce timer fired — the armed reveal lifts on the next delivery regardless of band stability (bounded wait; a late RO hop re-poses after, same as today)
@@ -239,10 +240,12 @@ export class CardStack extends BaseComponent {
   override onMounted() {
     bindEvents(this)
 
-    // The covers manifest is boot-idle-deferred — first render emits
-    // originals-only <img>s; on arrival the cards rebuild with proven
-    // thumb/webp rungs and the browser re-fetches the light variants.
-    this._unsubManifest = onMediaManifest(() => {
+    // The tiny covers-only probe rides the critical boot wave while the
+    // multi-MB full inventory stays idle-deferred. First render emits
+    // network-free placeholders; the first proven cover knowledge — probe
+    // or full inventory, whichever wins — rebuilds the cards with light
+    // thumb/webp rungs instead of multi-MB originals.
+    this._unsubCoverManifest = onCoverManifest(() => {
       this._updateDom()
     })
 
@@ -306,6 +309,12 @@ export class CardStack extends BaseComponent {
       this._revealTimer = null
     }
 
+    if (this._fontsTimer) {
+      clearTimeout(this._fontsTimer)
+
+      this._fontsTimer = null
+    }
+
     // A re-mount re-pends only while the document is unproven — once a
     // settle landed here, a remounted deck poses synchronously at first
     // paint, so the gate stays lifted and the deck never flashes out.
@@ -341,10 +350,10 @@ export class CardStack extends BaseComponent {
       teardownBurn(s)
     })
 
-    if (typeof this._unsubManifest === TYPE_STRINGS.FUNCTION) {
-      this._unsubManifest?.()
+    if (typeof this._unsubCoverManifest === TYPE_STRINGS.FUNCTION) {
+      this._unsubCoverManifest?.()
 
-      this._unsubManifest = null
+      this._unsubCoverManifest = null
     }
 
     // Drain the autoplay surfaces — a detached deck can't tick a dead
@@ -424,11 +433,28 @@ export class CardStack extends BaseComponent {
           if (!fontSet) {
             this._fontsReady = true
           } else {
-            fontSet.ready.then(() => {
+            const markFontsReady = () => {
+              if (this._fontsTimer) {
+                clearTimeout(this._fontsTimer)
+
+                this._fontsTimer = null
+              }
+
+              if (this._fontsReady) return
+
               this._fontsReady = true
 
               this._maybeReveal()
-            })
+            }
+
+            fontSet.ready.then(markFontsReady)
+
+            // document.fonts.ready settles only after every face in the
+            // large multi-family stylesheet finishes. On a slow network
+            // that hides the already-measured coverflow for seconds even
+            // though the fallback metric delta is small, so the font wait
+            // is bounded and the fit observer absorbs a late swap.
+            this._fontsTimer = setTimeout(markFontsReady, CARD_STACK_LAYOUT.FONT_REVEAL_TIMEOUT_MS)
           }
         }
       }

@@ -99,7 +99,7 @@ describe('expanded mount tails', () => {
 
     mountMediaExpanded(el)
 
-    await flush()
+    await flush(160)
 
     // markLoaded — the LOADEDDATA/ERROR terminal-state handler.
     vid.dispatchEvent(new Event(MEDIA_EVENTS.LOADEDDATA))

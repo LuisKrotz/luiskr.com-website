@@ -29,7 +29,7 @@ import { gpuAccel } from '@core/utils/gpu/gpu-accel.js'
 import { mountCornerBrackets } from '@core/utils/gpu/corner-brackets.js'
 import { videoAutoplayAllowed } from '@core/utils/media/policy.js'
 import type { MediaFigure } from '../MediaFigure.js'
-import { warmFirstRung } from './load.js'
+import { promoteDeferredThumb, promoteDeferredTracks, warmFirstRung } from './load.js'
 import { MEDIA_OBSERVER_THRESHOLDS, VIDEO_DIMENSIONS } from '@core/tokens/media/dimensions.js'
 import { observeShared } from '@core/utils/dom/shared-observer.js'
 
@@ -188,6 +188,9 @@ export function mountMediaFigure(c: MediaFigure): void {
           c.isIntersecting = entry.isIntersecting
 
           if (entry.isIntersecting) {
+            promoteDeferredThumb(c)
+            promoteDeferredTracks(c)
+
             const queueIdle = () => {
               if (typeof window.requestIdleCallback === TYPE_STRINGS.FUNCTION) {
                 // Bounded deferral — without a timeout a busy load window
@@ -304,6 +307,8 @@ export function mountMediaFigure(c: MediaFigure): void {
         highImg,
         (entry) => {
           if (entry.isIntersecting && !c.isLoaded) {
+            promoteDeferredThumb(c)
+
             // Keep image fetch/decode work off the active gesture; the
             // blurred thumb remains painted until the scroll settles.
             const loadAfterScroll = () => {

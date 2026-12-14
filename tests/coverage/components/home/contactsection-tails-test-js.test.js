@@ -7,7 +7,6 @@ import store from '@core/store.js'
 
 import '@core/utils/data/sanitize.js'
 
-import '@website/components/feedback/CookieBanner.js'
 import '@website/components/home/ContactSection.js'
 import '@website/views/not-found/NotFound.js'
 

@@ -5,17 +5,17 @@
   <title>Luis Krötz</title>
   <link>https://luiskr.com/</link>
   <atom:link href="https://luiskr.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Hi, I'm Luis. a Software Engineer focused on UX. Currently working at Dell on the Dell Design System .</description>
+  <description>Hi, I'm Luis. a Software Engineer focused on UX. Currently working at Dell on the Dell Design System.</description>
   <language>en</language>
   <copyright>© 2026 Luis Krötz</copyright>
-  <lastBuildDate>Thu, 19 Nov 2026 13:22:01 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:28:31 GMT</lastBuildDate>
   <image><url>https://luiskr.com/assets/icons/share.png</url><title>Luis Krötz</title><link>https://luiskr.com/</link></image>
   <item>
     <title>Luis Krötz — Portfolio</title>
     <link>https://luiskr.com/</link>
     <guid isPermaLink="true">https://luiskr.com/</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Hi, I'm Luis. a Software Engineer focused on UX. Currently working at Dell on the Dell Design System .</description>
+    <description>Hi, I'm Luis. a Software Engineer focused on UX. Currently working at Dell on the Dell Design System.</description>
     <category>dell design system</category>
     <category>metcha</category>
     <category>melissa</category>
@@ -34,7 +34,7 @@
     <link>https://luiskr.com/about</link>
     <guid isPermaLink="true">https://luiskr.com/about</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>Hi, I'm Luis. a Software Engineer focused on UX. Currently working at Dell on the Dell Design System .</description>
+    <description>Hi, I'm Luis. a Software Engineer focused on UX. Currently working at Dell on the Dell Design System.</description>
     <category>at ufsm, placed among the 40 best works of the 28th jai</category>
     <category>cssda special kudos award, awarded to the first version of luiskr.com</category>
     <category>cssda innovation design award, awarded to the first version of luiskr.com</category>
@@ -72,7 +72,7 @@
     <link>https://luiskr.com/privacy-policy</link>
     <guid isPermaLink="true">https://luiskr.com/privacy-policy</guid>
     <dc:creator>Luis Krötz</dc:creator>
-    <description>At luiskr , accessible from https://luiskr.com , one of my main priorities is the privacy of my visitors. This Privacy Policy document contains types of information that is collected and recorded by luiskr.com and how I use it.</description>
+    <description>At luiskr, accessible from https://luiskr.com, one of my main priorities is the privacy of my visitors. This Privacy Policy document contains types of information that is collected and recorded by luiskr.com and how I use it.</description>
     <category>the usual stuff</category>
     <category>consent</category>
     <category>information i collect</category>

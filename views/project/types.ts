@@ -32,6 +32,7 @@ export interface CoverMedia {
   size: number[]
   isVideo?: boolean
   label?: string
+  [key: string]: unknown
 }
 
 /**

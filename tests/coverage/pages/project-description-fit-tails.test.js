@@ -21,6 +21,7 @@ import { WINDOW_EVENTS } from '@core/tokens/events/dom.js'
 const ORIG_RO = globalThis.ResizeObserver
 const ORIG_GCS = globalThis.getComputedStyle
 const ORIG_FONTS = document.fonts
+const ORIG_RAF = globalThis.requestAnimationFrame
 
 /** Class-name aliases for the description block's size-tier classes. */
 const DESC = INTERNAL_CLASSES.INTERNAL_DESCRIPTION
@@ -51,6 +52,7 @@ const descBlock = (count = 1) => {
 const stubView = (blocks) => ({
   shadowRoot: { querySelectorAll: () => blocks },
   _descFitObserver: null,
+  _descFitRaf: 0,
   _descFontsWired: true,
 })
 
@@ -66,6 +68,7 @@ afterEach(() => {
   globalThis.ResizeObserver = ORIG_RO
   globalThis.getComputedStyle = ORIG_GCS
   Object.defineProperty(document, 'fonts', { value: ORIG_FONTS, configurable: true })
+  globalThis.requestAnimationFrame = ORIG_RAF
 })
 
 describe('project description fit tails', () => {
@@ -139,7 +142,7 @@ describe('project description fit tails', () => {
     ).not.toThrow()
   })
 
-  test('installs a ResizeObserver on each block and refits via its callback', () => {
+  test('installs a ResizeObserver on each block and refits via its callback', async () => {
     let roCb = null
 
     const observed = []
@@ -154,6 +157,12 @@ describe('project description fit tails', () => {
       disconnect() {}
     }
 
+    globalThis.requestAnimationFrame = (cb) => {
+      queueMicrotask(() => cb(0))
+
+      return 1
+    }
+
     const block = descBlock()
     const view = stubView([block])
 
@@ -165,6 +174,9 @@ describe('project description fit tails', () => {
     // The RO entry path re-measures the same block — height arrives on reveal.
     stubMeasure(block.firstElementChild, 21)
     roCb([{ target: block }])
+    roCb([{ target: block }]) // same-turn bursts coalesce into one rAF refit
+
+    await Promise.resolve()
 
     expect(block.classList.contains(XL)).toBe(true)
   })

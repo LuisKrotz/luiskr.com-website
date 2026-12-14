@@ -26,7 +26,11 @@ import {
   resumeAutoplay,
   tickAutoplay,
 } from '@website/components/carousel/mentions-deck/autoplay.js'
-import { setupObserver } from '@website/components/carousel/mentions-deck/observer.js'
+import {
+  forceBadgeMediaLoad,
+  onResize,
+  setupObserver,
+} from '@website/components/carousel/mentions-deck/observer.js'
 import store from '@core/store.js'
 import { mount, TEST_AWARDS, TEST_TEXT } from '@tests/fixtures/test-constants.js'
 import { COMPONENT_TAGS } from '@core/tokens/elements/components.js'
@@ -35,6 +39,8 @@ import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { MENTIONS_DECK_LAYOUT } from '@core/tokens/motion/mentions-deck.js'
 import { CAROUSEL_CSS_PROPS } from '@core/tokens/css/carousel.js'
 import { COMMON_ATTRS } from '@core/tokens/attrs/common.js'
+import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
+import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
 import { MENTIONS_DECK_CLASSES as C } from '@core/tokens/classes/mentions-deck.js'
 import { MENTIONS_DECK_SELECTORS as S } from '@core/tokens/selectors/mentions-deck.js'
 import { SKELETON_CLASSES } from '@core/tokens/classes/skeleton.js'
@@ -59,7 +65,7 @@ const ITEMS = [
   {
     description: TEST_TEXT.BODY,
     link: 'https://c.test',
-    media: { path: 'award.png', width: 64, height: 64 },
+    media: { path: TEST_AWARDS.AI_READY_MEDIA_PATH, width: 64, height: 64 },
   },
   { link: 'https://d.test' },
 ]
@@ -116,6 +122,10 @@ describe('MentionsDeck', () => {
 
     expect(icons.length).toBe(1)
     expect(imgs.length).toBe(1)
+    expect(imgs[0].getAttribute(MEDIA_ATTRS.FETCH_PRIORITY)).toBe(MEDIA_ATTRS.FETCH_PRIORITY_LOW)
+    expect(imgs[0].getAttribute(MEDIA_ATTRS.SRC)).toBeTruthy()
+    expect(imgs[0].getAttribute(MEDIA_ATTRS.SRC)).not.toContain(TEST_AWARDS.AI_READY_MEDIA_PATH)
+    expect(imgs[0].getAttribute(DATA_ATTRS.DATA_SRC)).toContain(TEST_AWARDS.AI_READY_MEDIA_PATH)
 
     // No description → the link falls back to the generic a11y label.
     const links = el.shadowRoot.querySelectorAll(`.${C.MENTIONS_DECK_CARD_LINK}`)
@@ -138,6 +148,8 @@ describe('MentionsDeck', () => {
   })
 
   test('dot click advances the strip and updates the active card', async () => {
+    el.isEnteredViewport = true
+
     const dots = el.shadowRoot.querySelectorAll(S.MENTIONS_DECK_DOT)
     expect(dots.length).toBe(ITEMS.length)
 
@@ -154,6 +166,8 @@ describe('MentionsDeck', () => {
   })
 
   test('arrow keys step the strip through the delegated keydown', async () => {
+    el.isEnteredViewport = false
+
     const key = (k) =>
       el.shadowRoot.dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true }))
 
@@ -597,6 +611,27 @@ describe('MentionsDeck', () => {
       { isIntersecting: true, intersectionRatio: 0.6 },
       { isIntersecting: false, intersectionRatio: 0 },
     ])
+
+    const badge = el.shadowRoot.querySelector(`.${C.MENTIONS_DECK_CARD_IMG}`)
+    expect(badge.getAttribute(MEDIA_ATTRS.LOADING)).toBe(MEDIA_ATTRS.LOADING_EAGER)
+    expect(badge.getAttribute(MEDIA_ATTRS.SRC)).toContain(TEST_AWARDS.AI_READY_MEDIA_PATH)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBeNull()
+
+    const mediaCard = badge.closest(S.MENTIONS_DECK_CARD)
+
+    mediaCard.style.visibility = ATTR_VALUES.HIDDEN
+    badge.setAttribute(MEDIA_ATTRS.LOADING, MEDIA_ATTRS.LOADING_LAZY)
+    ioCb([{ isIntersecting: true, intersectionRatio: 0.6 }])
+    expect(badge.getAttribute(MEDIA_ATTRS.LOADING)).toBe(MEDIA_ATTRS.LOADING_LAZY)
+
+    const emptyBadge = document.createElement(HTML_TAGS.IMG)
+    emptyBadge.className = C.MENTIONS_DECK_CARD_IMG
+    el.shadowRoot.appendChild(emptyBadge)
+
+    forceBadgeMediaLoad(el)
+    expect(badge.getAttribute(MEDIA_ATTRS.LOADING)).toBe(MEDIA_ATTRS.LOADING_EAGER)
+    expect(emptyBadge.getAttribute(MEDIA_ATTRS.SRC)).toBeNull()
+
     store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, true)
     ioCb([{ isIntersecting: true, intersectionRatio: 0.8 }])
 
@@ -609,5 +644,36 @@ describe('MentionsDeck', () => {
     globalThis.IntersectionObserver = OrigIO
     store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, false)
     stopAutoplay(el)
+  })
+
+  test('promotes badges that become horizontally visible across a resize', () => {
+    const card = document.createElement(HTML_TAGS.ARTICLE)
+    const badge = document.createElement(HTML_TAGS.IMG)
+
+    card.className = C.MENTIONS_DECK_CARD
+    card.style.visibility = ATTR_VALUES.VISIBLE
+    badge.className = C.MENTIONS_DECK_CARD_IMG
+    badge.setAttribute(DATA_ATTRS.DATA_SRC, TEST_AWARDS.AI_READY_MEDIA_PATH)
+    card.appendChild(badge)
+
+    const host = {
+      isEnteredViewport: false,
+      measure: jest.fn(),
+      applyPoses: jest.fn(),
+      $$: () => [badge],
+    }
+
+    onResize(host)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBe(TEST_AWARDS.AI_READY_MEDIA_PATH)
+
+    host.isEnteredViewport = true
+    card.style.visibility = ATTR_VALUES.HIDDEN
+    onResize(host)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBe(TEST_AWARDS.AI_READY_MEDIA_PATH)
+
+    card.style.visibility = ATTR_VALUES.VISIBLE
+    onResize(host)
+    expect(badge.getAttribute(DATA_ATTRS.DATA_SRC)).toBeNull()
+    expect(badge.getAttribute(MEDIA_ATTRS.SRC)).toBe(TEST_AWARDS.AI_READY_MEDIA_PATH)
   })
 })

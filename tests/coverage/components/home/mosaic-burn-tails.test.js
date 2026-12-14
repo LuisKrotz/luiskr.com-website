@@ -851,6 +851,35 @@ describe('mosaic burn tails', () => {
     expect(canvas.style.top).toBe(`${70 - _PAD_TOP}px`)
   })
 
+  test('paper layout skips a degenerate overlay width', () => {
+    mountMosaic()
+
+    const card = cardEl()
+    const title = card.querySelector(TITLE_SEL)
+    const overlay = card.querySelector(OVERLAY_SEL)
+
+    // Dead-end the layout walk, then give the overlay a zero-width rect
+    // while the title stays measurable — the mount-time title guard passes
+    // and syncPaper owns this last degenerate-geometry bailout.
+    Object.defineProperty(title, 'offsetParent', {
+      get: () => document.createElement(HTML_TAGS.DIV),
+      configurable: true,
+    })
+
+    Element.prototype.getBoundingClientRect = function () {
+      const box =
+        this === overlay
+          ? { left: 10, top: 10, right: 10, bottom: 50, width: 0, height: 40 }
+          : { left: 10, top: 10, right: 210, bottom: 50, width: 200, height: 40 }
+
+      return { ...box, x: box.left, y: box.top, toJSON: () => ({}) }
+    }
+
+    armCardBurn(el, 0, ITEMS[0])
+
+    expect(card._burn.lastBox).toBe(ATTR_VALUES.EMPTY)
+  })
+
   test('an overlay outside the offsetParent chain falls back to rect deltas', async () => {
     mountMosaic()
 

@@ -16,6 +16,7 @@
  * output, so re-posing needs no attr bookkeeping).
  */
 
+import { forceBadgeMediaLoad } from './observer.js'
 import type { MentionsDeck } from '../MentionsDeck.js'
 
 /**
@@ -27,6 +28,8 @@ import type { MentionsDeck } from '../MentionsDeck.js'
  */
 export function preparePrint(host: MentionsDeck): void {
   host._printing = true
+
+  forceBadgeMediaLoad(host)
 }
 
 /**

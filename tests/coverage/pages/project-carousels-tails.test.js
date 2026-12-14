@@ -8,7 +8,11 @@
  */
 
 import { describe, test, expect, jest, afterEach } from '@jest/globals'
-import { bindProjectCarousels, scaleCarouselItem } from '@website/views/project/carousels.js'
+import {
+  bindProjectCarousels,
+  carouselItemsForViewport,
+  scaleCarouselItem,
+} from '@website/views/project/carousels.js'
 import { DATA_ATTRS } from '@core/tokens/attrs/data.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { CAROUSEL_LAYOUT, CAROUSEL_LOADING } from '@core/tokens/motion/carousel.js'
@@ -118,6 +122,20 @@ describe('scaleCarouselItem', () => {
     expect(scaled.size[0]).toBeCloseTo(640)
     expect(scaled.size[1]).toBeCloseTo(360)
     expect(scaled.naturalSize).toBe(item.size)
+  })
+})
+
+describe('carouselItemsForViewport', () => {
+  test('returns the same scaled array for repeat configuration of one CMS row', () => {
+    setWidth(INTERNAL_MOSAIC.CAROUSEL_MAX_W + 1)
+
+    const items = [{ size: [4000, 200] }]
+    const view = viewStub({ translations: { sections: [[items]] } })
+    const first = carouselItemsForViewport(view, items)
+    const second = carouselItemsForViewport(view, items)
+
+    expect(first).not.toBe(items)
+    expect(second).toBe(first)
   })
 })
 

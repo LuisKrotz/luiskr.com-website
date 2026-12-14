@@ -19,6 +19,7 @@ import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { h, Fragment } from '@core/jsx.js'
 import store from '@core/store.js'
 import { encodeMediaUrl } from '@core/utils/media.js'
+import { svgPlaceholder } from '@core/utils/dom.js'
 import { excerptHeading, toMetaDescription } from '@core/utils/string.js'
 import { FALLBACK_APP } from '@core/locale/fallback.js'
 import '@website/components/media/DrawText.js'
@@ -64,6 +65,10 @@ function renderCard(
       Number.MAX_SAFE_INTEGER
     ) || `${i + 1} ${ofLabel} ${len}`
 
+  const badgeWidth = Number(item.media?.width) || GENERIC_DIMENSIONS.AWARD_ICON_SIZE
+
+  const badgeHeight = Number(item.media?.height) || GENERIC_DIMENSIONS.AWARD_ICON_SIZE
+
   return (
     <article
       key={item.link || i}
@@ -94,19 +99,23 @@ function renderCard(
           dangerouslySetInnerHTML={{ __html: item.description || ATTR_VALUES.EMPTY }}
         />
         {item.media ? (
-          // Eager, not lazy: these badges live inside a transformed deck,
-          // and on iOS — worst under Low Power Mode — lazy imgs in nested
-          // scroll/transform regions can stay deferred forever, leaving a
-          // carousel of empty cards. Award badges are tiny; the eager
-          // fetch is bounded by the deck's card count.
+          // Deferred until the deck nears the viewport: native lazy loading
+          // uses a generous slow-network threshold and still fetched the
+          // whole multi-MB award archive during the initial route. The
+          // visibility observer promotes only horizontally visible cards —
+          // native lazy imgs in nested transformed regions can otherwise
+          // stay deferred forever on iOS.
           <img
-            loading={MEDIA_ATTRS.LOADING_EAGER}
+            loading={MEDIA_ATTRS.LOADING_LAZY}
             decoding={MEDIA_ATTRS.DECODING_ASYNC}
+            fetchpriority={MEDIA_ATTRS.FETCH_PRIORITY_LOW}
             className={C.MENTIONS_DECK_CARD_IMG}
-            src={encodeMediaUrl(storage + item.media.path)}
-            alt={ATTR_VALUES.EMPTY}
-            width={item.media.width || GENERIC_DIMENSIONS.AWARD_ICON_SIZE}
-            height={item.media.height || GENERIC_DIMENSIONS.AWARD_ICON_SIZE}
+            src={svgPlaceholder(badgeWidth, badgeHeight)}
+            {...{ [DATA_ATTRS.DATA_SRC]: encodeMediaUrl(storage + item.media.path) }}
+            alt={linkLabel}
+            aria-hidden={ATTR_VALUES.TRUE}
+            width={badgeWidth}
+            height={badgeHeight}
           />
         ) : null}
       </a>

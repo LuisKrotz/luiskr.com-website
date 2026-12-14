@@ -1,4 +1,26 @@
+User-agent: Bytespider
+User-agent: Bytedance
+User-agent: Doubao
+User-agent: Baiduspider
+User-agent: PetalBot
+User-agent: Kimi
+User-agent: Moonshot
+User-agent: DeepSeek
+User-agent: Qwen
+User-agent: Tongyi
+User-agent: ChatGLM
+User-agent: GLM
+User-agent: Pangu
+User-agent: Yuanbao
+User-agent: Hunyuan
+User-agent: YiBot
+User-agent: MiniMax
+User-agent: iFlytek
+Disallow: /
+
 User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+Allow: /
 Disallow: /cms
 Disallow: /admin
 Disallow: /langs/

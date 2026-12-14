@@ -3,6 +3,7 @@
  * @description Split from media-progressive.test.js — covers the "MediaFigure — Progressive Loading & Media" describe.
  */
 import '@website/components/media/MediaFigure.js'
+import { handleThumbError } from '@website/components/media/figure/load.js'
 import store from '@core/store.js'
 import { MEDIA } from '@core/constants.js'
 import { CDN_URLS } from '@core/tokens/media/urls.js'
@@ -16,6 +17,7 @@ import { FORM_ATTRS } from '@core/tokens/attrs/form.js'
 import { INTERNAL_CLASSES } from '@core/tokens/classes/project.js'
 import { MEDIA_CLASSES } from '@core/tokens/classes/media.js'
 import { EXPAND_MODAL_CLASSES, MODAL_CLASSES } from '@core/tokens/classes/modal.js'
+import { WINDOW_EVENTS } from '@core/tokens/events/dom.js'
 
 // Get the actual storage URL the store is configured with
 // (production Firebase Storage URL — not a mock)
@@ -182,7 +184,7 @@ describe('MediaFigure — Progressive Loading & Media', () => {
         json: async () => [
           `${SRC}${MEDIA.MOZ}${MEDIA.THUMB_SUFFIX}${MEDIA.EXT}`,
           `${SRC}${MEDIA.VIDEO_THUMB_EXT}`,
-          `${SRC}${MEDIA.VIDEO_SCALE}${MEDIA.VIDEO_THUMB_EXT}`,
+          `${SRC}${MEDIA.VIDEO_SCALE_BARE}${MEDIA.VIDEO_THUMB_EXT}`,
           `${SRC}${MEDIA.WEBM_EXT}`,
           `${SRC}${MEDIA.VIDEO_SCALE}${MEDIA.WEBM_EXT}`,
           `${SRC}${MEDIA.VIDEO_SCALE}${MEDIA.VIDEO_EXT}`,
@@ -230,10 +232,10 @@ describe('MediaFigure — Progressive Loading & Media', () => {
       expect(expected).toBe('https://storage.example.com/projects/test/image.mp4-scaledown-2x.mp4')
     })
 
-    test('video scale-down poster: MEDIA.VIDEO_SCALE + VIDEO_THUMB_EXT', () => {
-      const expected = BASE_STORAGE + SRC + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_THUMB_EXT
+    test('video scale-down poster: MEDIA.VIDEO_SCALE_BARE + VIDEO_THUMB_EXT', () => {
+      const expected = BASE_STORAGE + SRC + MEDIA.VIDEO_SCALE_BARE + MEDIA.VIDEO_THUMB_EXT
       expect(expected).toBe(
-        'https://storage.example.com/projects/test/image.mp4-scaledown-2x.mp4.jpg-thumb.jpg'
+        'https://storage.example.com/projects/test/image-scaledown-2x.mp4.jpg-thumb.jpg'
       )
     })
 
@@ -264,7 +266,7 @@ describe('MediaFigure — Progressive Loading & Media', () => {
       el.setAttribute(MEDIA_ATTRS.IS_VIDEO, STATE_STRINGS.TRUE)
       el.setAttribute(MEDIA_ATTRS.SRC, SRC)
       el.onInit()
-      const expectedPoster1 = ACTUAL_STORAGE + SRC + MEDIA.VIDEO_SCALE + MEDIA.VIDEO_THUMB_EXT
+      const expectedPoster1 = ACTUAL_STORAGE + SRC + MEDIA.VIDEO_SCALE_BARE + MEDIA.VIDEO_THUMB_EXT
       expect(el.poster[1]).toBe(expectedPoster1)
     })
 
@@ -299,6 +301,30 @@ describe('MediaFigure — Progressive Loading & Media', () => {
     test('videoSrcMain returns empty string when no sources', () => {
       el.video = []
       expect(el.videoSrcMain).toBe('')
+    })
+
+    test('thumb error falls back to the compressed full image, then the SVG placeholder', () => {
+      el.setAttribute(MEDIA_ATTRS.SRC, SRC)
+      document.body.appendChild(el)
+
+      const thumb = el.shadowRoot.querySelector(`.${MEDIA_CLASSES.RENDER_MEDIA_THUMB}`)
+      const full = ACTUAL_STORAGE + SRC + MEDIA.MOZ + MEDIA.Q100 + MEDIA.EXT
+      const placeholder = el.placeholder(el.displayWidth, el.displayHeight)
+
+      thumb.dispatchEvent(new Event(WINDOW_EVENTS.ERROR))
+      expect(thumb.src).toBe(full)
+
+      thumb.dispatchEvent(new Event(WINDOW_EVENTS.ERROR))
+      expect(thumb.src).toBe(placeholder)
+
+      thumb.dispatchEvent(new Event(WINDOW_EVENTS.ERROR))
+      expect(thumb.src).toBe(placeholder)
+
+      el.remove()
+    })
+
+    test('thumb error handler ignores a targetless event', () => {
+      expect(() => handleThumbError(el, { target: null })).not.toThrow()
     })
   })
 
