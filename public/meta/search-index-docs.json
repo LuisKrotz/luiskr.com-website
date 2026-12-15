@@ -4585,7 +4585,7 @@
       "card-stack",
       "tokens",
       "css",
-      "file tokens css card stack description custom property names grouped subset css_props related sole declaration site consumers import members from this frozen map rather than declaring the literals zero hardcoding rule autoplay border light"
+      "file tokens css card stack description custom property names grouped subset css_props related sole declaration site consumers import members from this frozen map rather than declaring the literals zero hardcoding rule negative animation"
     ],
     "c": "docs"
   },
@@ -7456,7 +7456,7 @@
       "canvas",
       "widgets",
       "flag",
-      "file flag draw description per frame for the shared flagrenderer binds wave shader uploads uniforms time hover anim mode split point draws canvas and blits into own renders one its pair dual flags like hybrids onto then result"
+      "file flag draw description per frame for the shared flagrenderer binds wave shader uploads uniforms time hover anim mode split point draws grow only canvas avoiding backbuffer reallocation and blits into own cold svg texture are budgeted"
     ],
     "c": "docs"
   },
@@ -8739,7 +8739,7 @@
       "coverage-app",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 450 branches 252 functions lines 414 press the next uncovered block previous filter file src 180 163 app 270 172 251 generated"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 451 branches 252 functions lines 415 press the next uncovered block previous filter file src 180 163 app 271 172 generated istanbul"
     ],
     "c": "docs"
   },
@@ -8818,7 +8818,7 @@
       "boot.ts",
       "src",
       "app",
-      "code coverage report for src app boot summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109 110 111"
+      "code coverage report for src app boot summary sorter background image url sort arrow sprite png all files 100 statements 101 branches functions lines press the next uncovered block previous filter 102 103 104 105 106 107 108 109 110 111"
     ],
     "c": "docs"
   },
@@ -8846,7 +8846,7 @@
       "index",
       "src",
       "app",
-      "code coverage report for src app summary sorter background image url sort arrow sprite png all files 100 statements 270 branches 172 functions lines 251 press the next uncovered block previous filter file boot data input modal scroll view"
+      "code coverage report for src app summary sorter background image url sort arrow sprite png all files 100 statements 271 branches 172 functions lines 252 press the next uncovered block previous filter file boot 101 data input modal scroll"
     ],
     "c": "docs"
   },
@@ -9246,7 +9246,7 @@
       "coverage",
       "index",
       "cms",
-      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 18t23 000z"
+      "code coverage report for cms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file main tokens generated istanbul 2026 15t17 482z"
     ],
     "c": "docs"
   },
@@ -9961,7 +9961,7 @@
       "index",
       "cms",
       "tokens",
-      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 18t23 000z"
+      "code coverage report for cms tokens summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file base generated istanbul 2026 15t17 482z"
     ],
     "c": "docs"
   },
@@ -10225,7 +10225,7 @@
       "index",
       "core",
       "debug",
-      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 18t23 352z"
+      "code coverage report for core debug summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026 15t17 590z"
     ],
     "c": "docs"
   },
@@ -10252,7 +10252,7 @@
       "coverage",
       "devlog.ts",
       "core",
-      "code coverage report for core devlog summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 639x 1464x 944x 97x file description zero"
+      "code coverage report for core devlog summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 640x 1464x 944x 97x file description zero"
     ],
     "c": "docs"
   },
@@ -10416,7 +10416,7 @@
       "fallback.ts",
       "core",
       "locale",
-      "code coverage report for core locale fallback summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 540x file description build time"
+      "code coverage report for core locale fallback summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 541x file description build time"
     ],
     "c": "docs"
   },
@@ -10611,7 +10611,7 @@
       "index",
       "core",
       "safari",
-      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 18t23 352z"
+      "code coverage report for core safari summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file patch generated istanbul 2026 15t17 590z"
     ],
     "c": "docs"
   },
@@ -10813,7 +10813,7 @@
       "coverage",
       "store.ts",
       "core",
-      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 494x 4253x"
+      "code coverage report for core store summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 nbsp 495x 4306x"
     ],
     "c": "docs"
   },
@@ -10827,7 +10827,7 @@
       "getters.ts",
       "core",
       "store",
-      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 310x 1070x 2411x 1655x 1807x"
+      "code coverage report for core store getters summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 495x 198x 1260x 2644x 1938x 2633x"
     ],
     "c": "docs"
   },
@@ -10862,7 +10862,7 @@
       "mutations.ts",
       "core",
       "store",
-      "code coverage report for core store mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x file description mutation"
+      "code coverage report for core store mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 495x file description mutation"
     ],
     "c": "docs"
   },
@@ -10892,7 +10892,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations input summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 153x 42x 58x 46x file"
+      "code coverage report for core store mutations input summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 495x 153x 42x 58x 46x file"
     ],
     "c": "docs"
   },
@@ -10907,7 +10907,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations lang summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 65x 889x 56x 31x 42x"
+      "code coverage report for core store mutations lang summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 495x 65x 889x 56x 31x 42x"
     ],
     "c": "docs"
   },
@@ -10922,7 +10922,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations media summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 494x 14x 11x 40x 38x 15x"
+      "code coverage report for core store mutations media summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 495x 14x 11x 40x 38x 15x"
     ],
     "c": "docs"
   },
@@ -10952,7 +10952,7 @@
       "core",
       "store",
       "mutations",
-      "code coverage report for core store mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 494x 182x 176x 232x 89x 74x"
+      "code coverage report for core store mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 495x 182x 176x 245x 104x 87x"
     ],
     "c": "docs"
   },
@@ -11010,7 +11010,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs common summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 575x file description generic"
+      "code coverage report for core tokens attrs common summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 576x file description generic"
     ],
     "c": "docs"
   },
@@ -11115,7 +11115,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs svg summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 171x file description geometry"
+      "code coverage report for core tokens attrs svg summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 205x file description geometry"
     ],
     "c": "docs"
   },
@@ -11130,44 +11130,7 @@
       "core",
       "tokens",
       "attrs",
-      "code coverage report for core tokens attrs values summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 637x file description generic"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/axioms",
-    "t": "Axioms",
-    "d": "",
-    "k": ["docs", "axioms", "/docs/coverage-core/core/tokens/axioms"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/axioms/index.html",
-    "t": "Axioms",
-    "d": "Coverage — Core — Axioms",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "index",
-      "core",
-      "tokens",
-      "axioms",
-      "code coverage report for core tokens axioms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file params generated istanbul 2026"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/axioms/params.ts.html",
-    "t": "Params.ts",
-    "d": "Coverage — Core — Params.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "params.ts",
-      "core",
-      "tokens",
-      "axioms",
-      "code coverage report for core tokens axioms params summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description axiom end"
+      "code coverage report for core tokens attrs values summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 638x file description generic"
     ],
     "c": "docs"
   },
@@ -11217,7 +11180,7 @@
       "core",
       "tokens",
       "canvas",
-      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 18t23"
+      "code coverage report for core tokens canvas summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file paint generated istanbul 2026 15t17"
     ],
     "c": "docs"
   },
@@ -11360,21 +11323,6 @@
       "tokens",
       "classes",
       "code coverage report for core tokens classes awards summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 189x file description"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/classes/axioms.ts.html",
-    "t": "Axioms.ts",
-    "d": "Coverage — Core — Axioms.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "axioms.ts",
-      "core",
-      "tokens",
-      "classes",
-      "code coverage report for core tokens classes axioms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description axiom end"
     ],
     "c": "docs"
   },
@@ -11584,7 +11532,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 557x file description pages"
+      "code coverage report for core tokens classes legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 558x file description pages"
     ],
     "c": "docs"
   },
@@ -11659,7 +11607,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes modal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 535x file description"
+      "code coverage report for core tokens classes modal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 536x file description"
     ],
     "c": "docs"
   },
@@ -11794,7 +11742,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes route search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 188x file description"
+      "code coverage report for core tokens classes route search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 191x file description"
     ],
     "c": "docs"
   },
@@ -11824,7 +11772,7 @@
       "core",
       "tokens",
       "classes",
-      "code coverage report for core tokens classes search modal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 139x file description"
+      "code coverage report for core tokens classes search modal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 142x file description"
     ],
     "c": "docs"
   },
@@ -11941,36 +11889,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/tokens/css/aurora.ts.html",
-    "t": "Aurora.ts",
-    "d": "Coverage — Core — Aurora.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "aurora.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css aurora summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 138x file description palette"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/css/axioms.ts.html",
-    "t": "Axioms.ts",
-    "d": "Coverage — Core — Axioms.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "axioms.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css axioms summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description axiom end"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/tokens/css/card-stack.ts.html",
     "t": "Card Stack.ts",
     "d": "Coverage — Core — Card Stack.ts",
@@ -11997,21 +11915,6 @@
       "tokens",
       "css",
       "code coverage report for core tokens css carousel summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 249x file description related"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/css/contain.ts.html",
-    "t": "Contain.ts",
-    "d": "Coverage — Core — Contain.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "contain.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css contain summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 23x file standard containment"
     ],
     "c": "docs"
   },
@@ -12121,21 +12024,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/tokens/css/parallax.ts.html",
-    "t": "Parallax.ts",
-    "d": "Coverage — Core — Parallax.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "parallax.ts",
-      "core",
-      "tokens",
-      "css",
-      "code coverage report for core tokens css parallax summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 159x file description scroll"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/tokens/css/route-search.ts.html",
     "t": "Route Search.ts",
     "d": "Coverage — Core — Route Search.ts",
@@ -12146,7 +12034,7 @@
       "core",
       "tokens",
       "css",
-      "code coverage report for core tokens css route search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 66x file description"
+      "code coverage report for core tokens css route search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 77x file description"
     ],
     "c": "docs"
   },
@@ -12273,7 +12161,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data log summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 639x file description dev"
+      "code coverage report for core tokens data log summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 640x file description dev"
     ],
     "c": "docs"
   },
@@ -12348,7 +12236,7 @@
       "core",
       "tokens",
       "data",
-      "code coverage report for core tokens data storage summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 577x file description"
+      "code coverage report for core tokens data storage summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 578x file description"
     ],
     "c": "docs"
   },
@@ -12415,7 +12303,7 @@
       "core",
       "tokens",
       "elements",
-      "code coverage report for core tokens elements components summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 538x file description"
+      "code coverage report for core tokens elements components summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 539x file description"
     ],
     "c": "docs"
   },
@@ -12527,7 +12415,7 @@
       "core",
       "tokens",
       "events",
-      "code coverage report for core tokens events mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 424x file description"
+      "code coverage report for core tokens events mutations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 425x file description"
     ],
     "c": "docs"
   },
@@ -12741,7 +12629,7 @@
       "core",
       "tokens",
       "layout",
-      "code coverage report for core tokens layout breakpoints summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 283x file description"
+      "code coverage report for core tokens layout breakpoints summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 300x file description"
     ],
     "c": "docs"
   },
@@ -12830,7 +12718,7 @@
       "locales.ts",
       "core",
       "tokens",
-      "code coverage report for core tokens locales summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 573x file description supported"
+      "code coverage report for core tokens locales summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 574x file description supported"
     ],
     "c": "docs"
   },
@@ -12972,7 +12860,7 @@
       "core",
       "tokens",
       "media",
-      "code coverage report for core tokens media urls summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 614x file description external"
+      "code coverage report for core tokens media urls summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 615x file description external"
     ],
     "c": "docs"
   },
@@ -13039,7 +12927,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion expand summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 67x file description"
+      "code coverage report for core tokens motion expand summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 78x file description"
     ],
     "c": "docs"
   },
@@ -13054,7 +12942,7 @@
       "core",
       "tokens",
       "motion",
-      "code coverage report for core tokens motion frame budget summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file description"
+      "code coverage report for core tokens motion frame budget summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 111x file description"
     ],
     "c": "docs"
   },
@@ -13175,21 +13063,6 @@
       "tokens",
       "motion",
       "code coverage report for core tokens motion page backdrop summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 141x file description"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/motion/parallax.ts.html",
-    "t": "Parallax.ts",
-    "d": "Coverage — Core — Parallax.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "parallax.ts",
-      "core",
-      "tokens",
-      "motion",
-      "code coverage report for core tokens motion parallax summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 159x file description"
     ],
     "c": "docs"
   },
@@ -13515,7 +13388,7 @@
       "core",
       "tokens",
       "routes",
-      "code coverage report for core tokens routes names summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 541x file description route"
+      "code coverage report for core tokens routes names summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 542x file description route"
     ],
     "c": "docs"
   },
@@ -13530,7 +13403,7 @@
       "core",
       "tokens",
       "routes",
-      "code coverage report for core tokens routes paths summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 624x file description path"
+      "code coverage report for core tokens routes paths summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 625x file description path"
     ],
     "c": "docs"
   },
@@ -13560,7 +13433,7 @@
       "core",
       "tokens",
       "routes",
-      "code coverage report for core tokens routes translation keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 565x file"
+      "code coverage report for core tokens routes translation keys summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 566x file"
     ],
     "c": "docs"
   },
@@ -13756,20 +13629,6 @@
     "t": "Starfield",
     "d": "",
     "k": ["docs", "starfield", "/docs/coverage-core/core/tokens/starfield"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/tokens/starfield.ts.html",
-    "t": "Starfield.ts",
-    "d": "Coverage — Core — Starfield.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "starfield.ts",
-      "core",
-      "tokens",
-      "code coverage report for core tokens starfield summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file description star field"
-    ],
     "c": "docs"
   },
   {
@@ -14458,7 +14317,7 @@
       "core",
       "tokens",
       "theme",
-      "code coverage report for core tokens theme summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 533x file description value dark"
+      "code coverage report for core tokens theme summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 534x file description value dark"
     ],
     "c": "docs"
   },
@@ -14516,7 +14375,7 @@
       "aspect.ts",
       "core",
       "utils",
-      "code coverage report for core utils aspect summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 194x file description ratio math"
+      "code coverage report for core utils aspect summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 196x file description ratio math"
     ],
     "c": "docs"
   },
@@ -14553,7 +14412,7 @@
       "core",
       "utils",
       "burn",
-      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 78319x 65964x 65527x 65458x file"
+      "code coverage report for core utils burn front summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 82220x 69156x 68736x 68698x file"
     ],
     "c": "docs"
   },
@@ -14710,7 +14569,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 327x 2805x 2799x 16x 2783x"
+      "code coverage report for core utils canvas css color summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 327x 2799x 2793x 16x 2777x"
     ],
     "c": "docs"
   },
@@ -14740,7 +14599,7 @@
       "core",
       "utils",
       "canvas",
-      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 154x 937x 21x 1911x 207x"
+      "code coverage report for core utils canvas lifecycle summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 154x 605x 21x 1324x 208x"
     ],
     "c": "docs"
   },
@@ -14808,7 +14667,7 @@
       "utils",
       "canvas",
       "loaders",
-      "code coverage report for core utils canvas loaders summary sorter background image url sort arrow sprite png all files 100 statements 301 branches functions lines 284 press the next uncovered block previous filter file intro loader 114 112"
+      "code coverage report for core utils canvas loaders summary sorter background image url sort arrow sprite png all files 100 statements 302 branches functions lines 285 press the next uncovered block previous filter file intro loader 114 112"
     ],
     "c": "docs"
   },
@@ -14851,7 +14710,7 @@
       "utils",
       "canvas",
       "loaders",
-      "code coverage report for core utils canvas loaders menu background webgl summary sorter image url sort arrow sprite png all files 100 statements 108 branches functions lines press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for core utils canvas loaders menu background webgl summary sorter image url sort arrow sprite png all files 100 statements 109 branches functions lines 101 press the next uncovered block previous filter 102 103 104"
     ],
     "c": "docs"
   },
@@ -14868,7 +14727,7 @@
       "canvas",
       "loaders",
       "menu-background",
-      "code coverage report for core utils canvas loaders menu background summary sorter image url sort arrow sprite png all files 100 statements 149 branches functions lines 142 press the next uncovered block previous filter file init loop"
+      "code coverage report for core utils canvas loaders menu background summary sorter image url sort arrow sprite png all files 100 statements 155 branches functions lines 148 press the next uncovered block previous filter file init loop"
     ],
     "c": "docs"
   },
@@ -15049,148 +14908,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton",
-    "t": "Skeleton",
-    "d": "",
-    "k": ["docs", "skeleton", "/docs/coverage-core/core/utils/canvas/loaders/skeleton"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton-webgl.ts.html",
-    "t": "Skeleton Webgl.ts",
-    "d": "Coverage — Core — Skeleton Webgl.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "skeleton-webgl.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "code coverage report for core utils canvas loaders skeleton webgl summary sorter background image url sort arrow sprite png all files 100 statements 116 branches functions lines 108 press the next uncovered block previous filter 101 102"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/index.html",
-    "t": "Skeleton",
-    "d": "Coverage — Core — Skeleton",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "index",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton summary sorter background image url sort arrow sprite png all files 100 statements 281 branches 183 functions lines 251 press the next uncovered block previous filter file init"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/init.ts.html",
-    "t": "Init.ts",
-    "d": "Coverage — Core — Init.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "init.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton init summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/loop.ts.html",
-    "t": "Loop.ts",
-    "d": "Coverage — Core — Loop.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "loop.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton loop summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/measure.ts.html",
-    "t": "Measure.ts",
-    "d": "Coverage — Core — Measure.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "measure.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton measure summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/renderer.ts.html",
-    "t": "Renderer.ts",
-    "d": "Coverage — Core — Renderer.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "renderer.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton renderer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/shaders.ts.html",
-    "t": "Shaders.ts",
-    "d": "Coverage — Core — Shaders.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "shaders.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton shaders summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/canvas/loaders/skeleton/theme.ts.html",
-    "t": "Theme.ts",
-    "d": "Coverage — Core — Theme.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "theme.ts",
-      "core",
-      "utils",
-      "canvas",
-      "loaders",
-      "skeleton",
-      "code coverage report for core utils canvas loaders skeleton theme summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 31x 248x 22x"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/utils/canvas/webgl-mode.ts.html",
     "t": "Webgl Mode.ts",
     "d": "Coverage — Core — Webgl Mode.ts",
@@ -15364,7 +15081,7 @@
       "utils",
       "canvas",
       "widgets",
-      "code coverage report for core utils canvas widgets close button summary sorter background image url sort arrow sprite png all files 100 statements 113 branches functions lines 104 press the next uncovered block previous filter 101 102 103"
+      "code coverage report for core utils canvas widgets close button summary sorter background image url sort arrow sprite png all files 100 statements 114 branches functions lines 105 press the next uncovered block previous filter 101 102 103"
     ],
     "c": "docs"
   },
@@ -15381,7 +15098,7 @@
       "canvas",
       "widgets",
       "close-button",
-      "code coverage report for core utils canvas widgets close button summary sorter background image url sort arrow sprite png all files 100 statements 188 branches 126 functions lines 174 press the next uncovered block previous filter file"
+      "code coverage report for core utils canvas widgets close button summary sorter background image url sort arrow sprite png all files 100 statements 193 branches 128 functions lines 179 press the next uncovered block previous filter file"
     ],
     "c": "docs"
   },
@@ -15455,7 +15172,7 @@
       "utils",
       "canvas",
       "widgets",
-      "code coverage report for core utils canvas widgets flag webgl summary sorter background image url sort arrow sprite png all files 100 statements 189 branches 106 functions lines 168 press the next uncovered block previous filter 101 102"
+      "code coverage report for core utils canvas widgets flag webgl summary sorter background image url sort arrow sprite png all files 100 statements 192 branches 106 functions lines 171 press the next uncovered block previous filter 101 102"
     ],
     "c": "docs"
   },
@@ -15489,7 +15206,7 @@
       "canvas",
       "widgets",
       "flag",
-      "code coverage report for core utils canvas widgets flag draw summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 16x 12x 10x file"
+      "code coverage report for core utils canvas widgets flag draw summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106"
     ],
     "c": "docs"
   },
@@ -15523,7 +15240,7 @@
       "canvas",
       "widgets",
       "flag",
-      "code coverage report for core utils canvas widgets flag summary sorter background image url sort arrow sprite png all files 100 statements 278 branches 149 functions lines 256 press the next uncovered block previous filter file anim draw"
+      "code coverage report for core utils canvas widgets flag summary sorter background image url sort arrow sprite png all files 100 statements 311 branches 171 functions lines 283 press the next uncovered block previous filter file anim draw"
     ],
     "c": "docs"
   },
@@ -15607,7 +15324,7 @@
       "utils",
       "canvas",
       "widgets",
-      "code coverage report for core utils canvas widgets summary sorter background image url sort arrow sprite png all files 100 statements 891 branches 439 functions 136 lines 812 press the next uncovered block previous filter file burger"
+      "code coverage report for core utils canvas widgets summary sorter background image url sort arrow sprite png all files 100 statements 897 branches 439 functions 136 lines 818 press the next uncovered block previous filter file burger"
     ],
     "c": "docs"
   },
@@ -15630,7 +15347,7 @@
       "utils",
       "canvas",
       "widgets",
-      "code coverage report for core utils canvas widgets switch slider summary sorter background image url sort arrow sprite png all files 100 statements 121 branches functions lines 111 press the next uncovered block previous filter 101 102 103"
+      "code coverage report for core utils canvas widgets switch slider summary sorter background image url sort arrow sprite png all files 100 statements 122 branches functions lines 112 press the next uncovered block previous filter 101 102 103"
     ],
     "c": "docs"
   },
@@ -15647,7 +15364,7 @@
       "canvas",
       "widgets",
       "switch-slider",
-      "code coverage report for core utils canvas widgets switch slider summary sorter background image url sort arrow sprite png all files 100 statements 263 branches 109 functions lines 245 press the next uncovered block previous filter file"
+      "code coverage report for core utils canvas widgets switch slider summary sorter background image url sort arrow sprite png all files 100 statements 266 branches 116 functions lines 248 press the next uncovered block previous filter file"
     ],
     "c": "docs"
   },
@@ -15738,7 +15455,7 @@
       "utils",
       "canvas",
       "widgets",
-      "code coverage report for core utils canvas widgets theme slider summary sorter background image url sort arrow sprite png all files 100 statements 117 branches functions lines 108 press the next uncovered block previous filter 101 102 103"
+      "code coverage report for core utils canvas widgets theme slider summary sorter background image url sort arrow sprite png all files 100 statements 118 branches functions lines 109 press the next uncovered block previous filter 101 102 103"
     ],
     "c": "docs"
   },
@@ -15772,7 +15489,7 @@
       "canvas",
       "widgets",
       "theme-slider",
-      "code coverage report for core utils canvas widgets theme slider summary sorter background image url sort arrow sprite png all files 100 statements 362 branches 160 functions lines 341 press the next uncovered block previous filter file"
+      "code coverage report for core utils canvas widgets theme slider summary sorter background image url sort arrow sprite png all files 100 statements 365 branches 169 functions lines 344 press the next uncovered block previous filter file"
     ],
     "c": "docs"
   },
@@ -15806,7 +15523,7 @@
       "canvas",
       "widgets",
       "theme-slider",
-      "code coverage report for core utils canvas widgets theme slider math summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 62x 480x"
+      "code coverage report for core utils canvas widgets theme slider math summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 62x 382x"
     ],
     "c": "docs"
   },
@@ -15894,7 +15611,7 @@
       "core",
       "utils",
       "data",
-      "code coverage report for core utils data footer links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 126x 2111x 2114x 2106x"
+      "code coverage report for core utils data footer links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 126x 2110x 2113x 2105x"
     ],
     "c": "docs"
   },
@@ -15924,7 +15641,7 @@
       "core",
       "utils",
       "data",
-      "code coverage report for core utils data legal links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 123x 11352x 2281x 2047x"
+      "code coverage report for core utils data legal links summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 123x 11347x 2280x 2046x"
     ],
     "c": "docs"
   },
@@ -16005,7 +15722,7 @@
       "core",
       "utils",
       "dom",
-      "code coverage report for core utils dom orphan seps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 2098x file description"
+      "code coverage report for core utils dom orphan seps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 24x 2097x file description"
     ],
     "c": "docs"
   },
@@ -16021,21 +15738,6 @@
       "utils",
       "dom",
       "code coverage report for core utils dom shared observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-core/core/utils/dom/virtualize.ts.html",
-    "t": "Virtualize.ts",
-    "d": "Coverage — Core — Virtualize.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "virtualize.ts",
-      "core",
-      "utils",
-      "dom",
-      "code coverage report for core utils dom virtualize summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file level render"
     ],
     "c": "docs"
   },
@@ -16236,7 +15938,7 @@
       "index",
       "core",
       "utils",
-      "code coverage report for core utils summary sorter background image url sort arrow sprite png all files 100 statements 684 branches 602 functions 146 lines 596 press the next uncovered block previous filter file aspect dom media notify"
+      "code coverage report for core utils summary sorter background image url sort arrow sprite png all files 100 statements 684 branches 604 functions 146 lines 596 press the next uncovered block previous filter file aspect dom media notify"
     ],
     "c": "docs"
   },
@@ -16586,7 +16288,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 390x 16325x 16324x"
+      "code coverage report for core utils motion skeleton shimmer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 390x 16374x 16373x"
     ],
     "c": "docs"
   },
@@ -16601,7 +16303,7 @@
       "core",
       "utils",
       "motion",
-      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 166x 2187x 849x file"
+      "code coverage report for core utils motion spring summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 166x 2260x 925x file"
     ],
     "c": "docs"
   },
@@ -16691,7 +16393,7 @@
       "utils",
       "perf",
       "stats",
-      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 123x 122x file"
+      "code coverage report for core utils perf stats fps summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 20x 124x 123x file"
     ],
     "c": "docs"
   },
@@ -16780,21 +16482,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-core/core/utils/print/warm-bridge.ts.html",
-    "t": "Warm Bridge.ts",
-    "d": "Coverage — Core — Warm Bridge.ts",
-    "k": [
-      "coverage-core",
-      "coverage",
-      "warm-bridge.ts",
-      "core",
-      "utils",
-      "print",
-      "code coverage report for core utils print warm bridge summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 441x 24x 23x 11058x"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-core/core/utils/responsive-css.ts.html",
     "t": "Responsive Css.ts",
     "d": "Coverage — Core — Responsive Css.ts",
@@ -16818,7 +16505,7 @@
       "schema.ts",
       "core",
       "utils",
-      "code coverage report for core utils schema summary sorter background image url sort arrow sprite png all files 100 statements 183 branches 277 functions lines 165 press the next uncovered block previous filter 101 102 103 104 105 106 107"
+      "code coverage report for core utils schema summary sorter background image url sort arrow sprite png all files 100 statements 183 branches 279 functions lines 165 press the next uncovered block previous filter 101 102 103 104 105 106 107"
     ],
     "c": "docs"
   },
@@ -17055,7 +16742,7 @@
       "coverage-core",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10636 branches 5796 functions 1478 lines 9672 press the next uncovered block previous filter file core 480 309 440 browser debug"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 10693 branches 5848 functions 1481 lines 9723 press the next uncovered block previous filter file core 480 309 440 browser debug"
     ],
     "c": "docs"
   },
@@ -17188,18 +16875,6 @@
     "t": "Favicon",
     "d": "Coverage — Docs — Favicon",
     "k": ["coverage-docs", "coverage", "favicon"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-docs/folder-svg.tsx.html",
-    "t": "Folder Svg.tsx",
-    "d": "Coverage — Docs — Folder Svg.tsx",
-    "k": [
-      "coverage-docs",
-      "coverage",
-      "folder-svg.tsx",
-      "code coverage report for folder svg tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105 106 107 108 109 110 111"
-    ],
     "c": "docs"
   },
   {
@@ -18224,21 +17899,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-starfield/star-field/engine/bodies/procedural.ts.html",
-    "t": "Procedural.ts",
-    "d": "Coverage — Star Field — Procedural.ts",
-    "k": [
-      "coverage-starfield",
-      "coverage",
-      "procedural.ts",
-      "star-field",
-      "engine",
-      "bodies",
-      "code coverage report for star field engine bodies procedural summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp body texture barrel"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-starfield/star-field/engine/bodies/procedural/cluster.ts.html",
     "t": "Cluster.ts",
     "d": "Coverage — Star Field — Cluster.ts",
@@ -18720,20 +18380,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-starfield/star-field/engine/ios.ts.html",
-    "t": "Ios.ts",
-    "d": "Coverage — Star Field — Ios.ts",
-    "k": [
-      "coverage-starfield",
-      "coverage",
-      "ios.ts",
-      "star-field",
-      "engine",
-      "code coverage report for star field engine ios summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 12x 270x 269x 265x file"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-starfield/star-field/engine/materials.ts.html",
     "t": "Materials.ts",
     "d": "Coverage — Star Field — Materials.ts",
@@ -18892,20 +18538,6 @@
     "t": "Spiral",
     "d": "",
     "k": ["docs", "spiral", "/docs/coverage-starfield/star-field/engine/spiral"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-starfield/star-field/engine/spiral.ts.html",
-    "t": "Spiral.ts",
-    "d": "Coverage — Star Field — Spiral.ts",
-    "k": [
-      "coverage-starfield",
-      "coverage",
-      "spiral.ts",
-      "star-field",
-      "engine",
-      "code coverage report for star field engine spiral summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp galaxy surface barrel"
-    ],
     "c": "docs"
   },
   {
@@ -19226,7 +18858,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 29x 25x 121x 155x"
+      "code coverage report for components carousel awards autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 28x 24x 121x 147x"
     ],
     "c": "docs"
   },
@@ -19286,7 +18918,7 @@
       "components",
       "carousel",
       "awards-carousel",
-      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 17x 16x 12x 14x"
+      "code coverage report for components carousel awards observer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 16x 15x 11x 13x"
     ],
     "c": "docs"
   },
@@ -19449,7 +19081,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 421x"
+      "code coverage report for components carousel mentions deck autoplay summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 419x"
     ],
     "c": "docs"
   },
@@ -19524,7 +19156,7 @@
       "components",
       "carousel",
       "mentions-deck",
-      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 199x"
+      "code coverage report for components carousel mentions deck interactions summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 264x"
     ],
     "c": "docs"
   },
@@ -19570,21 +19202,6 @@
       "carousel",
       "mentions-deck",
       "code coverage report for components carousel mentions deck render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/carousel/mentions-deck/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "carousel",
-      "mentions-deck",
-      "code coverage report for components carousel mentions deck types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file data shapes"
     ],
     "c": "docs"
   },
@@ -19647,7 +19264,7 @@
       "index",
       "components",
       "dialogs",
-      "code coverage report for components dialogs summary sorter background image url sort arrow sprite png all files 100 statements 220 branches 116 functions lines 199 press the next uncovered block previous filter file langdialog tsx"
+      "code coverage report for components dialogs summary sorter background image url sort arrow sprite png all files 100 statements 247 branches 126 functions lines 225 press the next uncovered block previous filter file langdialog tsx"
     ],
     "c": "docs"
   },
@@ -19684,7 +19301,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "code coverage report for components dialogs lang dialog summary sorter background image url sort arrow sprite png all files 100 statements 160 branches 128 functions lines 131 press the next uncovered block previous filter file events"
+      "code coverage report for components dialogs lang dialog summary sorter background image url sort arrow sprite png all files 100 statements 225 branches 157 functions lines 188 press the next uncovered block previous filter file events"
     ],
     "c": "docs"
   },
@@ -19699,7 +19316,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "code coverage report for components dialogs lang dialog locale summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 602x 392x 391x"
+      "code coverage report for components dialogs lang dialog locale summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 682x 472x 471x"
     ],
     "c": "docs"
   },
@@ -19729,7 +19346,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "code coverage report for components dialogs lang dialog sync summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 469x 69x 400x file"
+      "code coverage report for components dialogs lang dialog sync summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 491x 78x 413x file"
     ],
     "c": "docs"
   },
@@ -19744,7 +19361,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "code coverage report for components dialogs lang dialog webgl summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 70x 65x 33x 1132x"
+      "code coverage report for components dialogs lang dialog webgl summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
     ],
     "c": "docs"
   },
@@ -19766,7 +19383,7 @@
       "components",
       "dialogs",
       "preferences",
-      "code coverage report for components dialogs preferences summary sorter background image url sort arrow sprite png all files 100 statements 145 branches functions lines 124 press the next uncovered block previous filter file render tsx sync"
+      "code coverage report for components dialogs preferences summary sorter background image url sort arrow sprite png all files 100 statements 181 branches functions lines 157 press the next uncovered block previous filter file render tsx sync"
     ],
     "c": "docs"
   },
@@ -19796,7 +19413,7 @@
       "components",
       "dialogs",
       "preferences",
-      "code coverage report for components dialogs preferences sync summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 271x 109x 162x"
+      "code coverage report for components dialogs preferences sync summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 nbsp 289x 119x 170x"
     ],
     "c": "docs"
   },
@@ -19811,7 +19428,7 @@
       "components",
       "dialogs",
       "preferences",
-      "code coverage report for components dialogs preferences types summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 39x 141x file"
+      "code coverage report for components dialogs preferences types summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 39x 146x file"
     ],
     "c": "docs"
   },
@@ -19826,7 +19443,7 @@
       "components",
       "dialogs",
       "preferences",
-      "code coverage report for components dialogs preferences webgl summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter 101 102 103 104 105"
+      "code coverage report for components dialogs preferences webgl summary sorter background image url sort arrow sprite png all files 100 statements 121 branches functions lines 101 press the next uncovered block previous filter 102 103 104"
     ],
     "c": "docs"
   },
@@ -19938,7 +19555,7 @@
       "cardstack.tsx",
       "components",
       "home",
-      "code coverage report for components home cardstack tsx summary sorter background image url sort arrow sprite png all files 100 statements 257 branches 105 functions lines 241 press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for components home cardstack tsx summary sorter background image url sort arrow sprite png all files 100 statements 269 branches 105 functions lines 253 press the next uncovered block previous filter 101 102 103 104"
     ],
     "c": "docs"
   },
@@ -20254,7 +19871,7 @@
       "components",
       "home",
       "cardstack",
-      "code coverage report for components home cardstack events summary sorter background image url sort arrow sprite png all files 100 statements 104 branches functions lines press the next uncovered block previous filter 101 102 103 105 106"
+      "code coverage report for components home cardstack events summary sorter background image url sort arrow sprite png all files 100 statements 105 branches functions lines press the next uncovered block previous filter 101 102 103 104 106"
     ],
     "c": "docs"
   },
@@ -20284,7 +19901,7 @@
       "components",
       "home",
       "cardstack",
-      "code coverage report for components home cardstack summary sorter background image url sort arrow sprite png all files 100 statements 812 branches 675 functions 108 lines 723 press the next uncovered block previous filter file autoplay"
+      "code coverage report for components home cardstack summary sorter background image url sort arrow sprite png all files 100 statements 809 branches 680 functions 106 lines 719 press the next uncovered block previous filter file autoplay"
     ],
     "c": "docs"
   },
@@ -20299,7 +19916,7 @@
       "components",
       "home",
       "cardstack",
-      "code coverage report for components home cardstack info summary sorter background image url sort arrow sprite png all files 100 statements 131 branches 113 functions lines 112 press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for components home cardstack info summary sorter background image url sort arrow sprite png all files 100 statements 133 branches 115 functions lines 113 press the next uncovered block previous filter 101 102 103 104"
     ],
     "c": "docs"
   },
@@ -20359,22 +19976,7 @@
       "components",
       "home",
       "cardstack",
-      "code coverage report for components home cardstack timer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 3158x 2532x file"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/home/cardstack/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "home",
-      "cardstack",
-      "code coverage report for components home cardstack types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file data shapes card"
+      "code coverage report for components home cardstack timer summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp file autoplay border"
     ],
     "c": "docs"
   },
@@ -20388,7 +19990,7 @@
       "index",
       "components",
       "home",
-      "code coverage report for components home summary sorter background image url sort arrow sprite png all files 100 statements 485 branches 259 functions 110 lines 454 press the next uncovered block previous filter file aboutsection tsx"
+      "code coverage report for components home summary sorter background image url sort arrow sprite png all files 100 statements 497 branches 259 functions 111 lines 466 press the next uncovered block previous filter file aboutsection tsx"
     ],
     "c": "docs"
   },
@@ -20744,21 +20346,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/coverage-website/components/media/anim-demo/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "media",
-      "anim-demo",
-      "code coverage report for components media anim demo types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file shared driver"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/coverage-website/components/media/anim-demo/widgets.ts.html",
     "t": "Widgets.ts",
     "d": "Coverage — Website — Widgets.ts",
@@ -20978,7 +20565,7 @@
       "components",
       "media",
       "expanded",
-      "code coverage report for components media expanded genie summary sorter background image url sort arrow sprite png all files 100 statements 181 branches 125 functions lines 161 press the next uncovered block previous filter 101 102 103 104"
+      "code coverage report for components media expanded genie summary sorter background image url sort arrow sprite png all files 100 statements 181 branches 126 functions lines 161 press the next uncovered block previous filter 101 102 103 104"
     ],
     "c": "docs"
   },
@@ -20993,7 +20580,7 @@
       "components",
       "media",
       "expanded",
-      "code coverage report for components media expanded summary sorter background image url sort arrow sprite png all files 100 statements 626 branches 442 functions lines 572 press the next uncovered block previous filter file close genie"
+      "code coverage report for components media expanded summary sorter background image url sort arrow sprite png all files 100 statements 626 branches 443 functions lines 572 press the next uncovered block previous filter file close genie"
     ],
     "c": "docs"
   },
@@ -21231,21 +20818,6 @@
       "media",
       "mosaic",
       "code coverage report for components media mosaic render tsx summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter nbsp 27x 14x 20x 18x"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/coverage-website/components/media/mosaic/types.ts.html",
-    "t": "Types.ts",
-    "d": "Coverage — Website — Types.ts",
-    "k": [
-      "coverage-website",
-      "coverage",
-      "types.ts",
-      "components",
-      "media",
-      "mosaic",
-      "code coverage report for components media mosaic types summary sorter background image url sort arrow sprite png all files statements branches functions lines press the next uncovered block previous filter nbsp file description shared"
     ],
     "c": "docs"
   },
@@ -21633,7 +21205,7 @@
       "coverage-website",
       "coverage",
       "index",
-      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 9444 branches 6471 functions 1839 lines 8455 press the next uncovered block previous filter file components carousel 294 101 108"
+      "code coverage report for all files summary sorter background image url sort arrow sprite png 100 statements 9581 branches 6527 functions 1859 lines 8579 press the next uncovered block previous filter file components carousel 294 101 108"
     ],
     "c": "docs"
   },
@@ -21713,7 +21285,7 @@
       "index",
       "views",
       "animations",
-      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 19t04"
+      "code coverage report for views animations summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 15t17"
     ],
     "c": "docs"
   },
@@ -21839,7 +21411,7 @@
       "index",
       "views",
       "legal",
-      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 19t04 295z"
+      "code coverage report for views legal summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 15t17 201z"
     ],
     "c": "docs"
   },
@@ -22028,7 +21600,7 @@
       "index",
       "views",
       "search",
-      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 19t04 295z"
+      "code coverage report for views search summary sorter background image url sort arrow sprite png all files 100 statements branches functions lines press the next uncovered block previous filter file tsx generated istanbul 2026 15t17 201z"
     ],
     "c": "docs"
   },
@@ -25549,7 +25121,7 @@
       "core",
       "tokens",
       "css",
-      "core tokens css card stack members card_stack_timer_p custom property names grouped subset source src surface shared primitives every builds direct the autoplay border light progress 100 writes per frame host element inherits through"
+      "core tokens css card stack members card_stack_timer_delay custom property names grouped subset source src surface shared primitives every builds direct negative animation delay written arm resume lap transitions the svg border rim"
     ],
     "c": "docs"
   },
@@ -26635,7 +26207,7 @@
       "core",
       "tokens",
       "motion",
-      "core tokens motion frame budget members mobile_ms desktop_ms mobile_hz desktop_hz heavy_route_hz animation constants the per work source src surface shared primitives every builds direct mobile floor 120hz 33ms desktop 240hz 17ms refresh"
+      "core tokens motion frame budget members mobile_ms desktop_ms mobile_hz desktop_hz heavy_route_hz ambient_canvas_ms hover_settle_epsilon flag_uploads_per_frame flag_stagger_slots flag_mount_batch animation constants the per work source src"
     ],
     "c": "docs"
   },
@@ -28346,7 +27918,7 @@
       "utils",
       "canvas",
       "loaders",
-      "core utils canvas loaders menu background webgl members menubackgroundwebgl _frametick _wasm _wasmfailed _wasmpending _initgl _trywasm _triggerfallback _releasegl _parsecsscolor _sampletheme start release purge restore _animatereveal"
+      "core utils canvas loaders menu background webgl members menubackgroundwebgl _frametick _wasm _wasmfailed _wasmpending _lastpaint _initgl _trywasm _triggerfallback _releasegl _parsecsscolor _sampletheme start release purge restore"
     ],
     "c": "docs"
   },
@@ -28665,7 +28237,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets close button members closebuttonwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt _fireonfill constructor init initwebgl bindevents sethover triggerclick setreducedmotion _renderstatic animate _renderwebgl"
+      "core utils canvas widgets close button members closebuttonwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt _animt _fireonfill constructor init initwebgl bindevents sethover triggerclick setreducedmotion _renderstatic animate"
     ],
     "c": "docs"
   },
@@ -28743,7 +28315,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets flag webgl members flagwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt module scope _splitpoint _resizetonaturalaspect _getanimtype init _trywasm loadwasmimages init2d purge restore _triggerfallback"
+      "core utils canvas widgets flag webgl members _flagslot flagwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt _lastpaint _staggerslot module scope _splitpoint _resizetonaturalaspect _getanimtype init _trywasm loadwasmimages init2d"
     ],
     "c": "docs"
   },
@@ -28779,7 +28351,7 @@
       "canvas",
       "widgets",
       "flag",
-      "core utils canvas widgets flag draw members drawflag per frame for the shared flagrenderer binds wave source src surface primitives every builds direct renders one shader its split pair dual flags like hybrids onto then blits result own"
+      "core utils canvas widgets flag draw members resolveflagtexture drawflag per frame for the shared flagrenderer binds wave source src surface primitives every builds direct resolves cached texture performs budgeted cold upload returns null"
     ],
     "c": "docs"
   },
@@ -28833,7 +28405,7 @@
       "canvas",
       "widgets",
       "flag",
-      "core utils canvas widgets flag renderer members flagrenderer bitmaps _bitmappending acquire release _init _dispose image texture draw _initprogram shared webgl for flagwebgl one context serves source src surface primitives every builds"
+      "core utils canvas widgets flag renderer members flagrenderer bitmaps _bitmappending _uploadtick _uploadsintick acquire release _init _dispose image texture draw _initprogram canupload noteupload shared webgl for flagwebgl one context"
     ],
     "c": "docs"
   },
@@ -28893,7 +28465,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets switch slider members switchwebgl velp _animt _frametick _wasm _wasmfailed _wasmpending _wasmt _ptoknobx _contextcode init _triggerfallback initwebgl bindevents toggle setactive setreducedmotion _renderstatic"
+      "core utils canvas widgets switch slider members switchwebgl velp _animt _frametick _wasm _wasmfailed _wasmpending _wasmt _lastpaint _ptoknobx _contextcode init _triggerfallback initwebgl bindevents toggle setactive setreducedmotion"
     ],
     "c": "docs"
   },
@@ -28989,7 +28561,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets theme slider members themesliderwebgl velp _animt dragrectleft _frametick _wasm _wasmfailed _wasmpending _wasmt _themetop _ptotheme _ptoknobx init _triggerfallback initwebgl bindevents _tapwasm _xtocontinuousp"
+      "core utils canvas widgets theme slider members themesliderwebgl velp _animt dragrectleft _frametick _wasm _wasmfailed _wasmpending _wasmt _lastpaint _themetop _ptotheme _ptoknobx init _triggerfallback initwebgl bindevents _tapwasm"
     ],
     "c": "docs"
   },
@@ -34498,7 +34070,7 @@
       "website",
       "components",
       "dialogs",
-      "website components dialogs searchmodal tsx members search_genie_classes _isopen _closing _closebtn open isopen module scope close search modal the hamburger menu dialog source src surface boot surfaces what user sees first each bundle"
+      "website components dialogs searchmodal tsx members search_genie_classes _isopen _closing _closebtn _mountraf open isopen module scope close search modal the hamburger menu dialog source src surface boot surfaces what user sees first each"
     ],
     "c": "docs"
   },
@@ -34522,7 +34094,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "website components dialogs lang dialog events members option_sel grid_sel movefollower updatetoactive bound_hosts binddelegatedfollower bindwindowdismissal bindevents source src surface boot surfaces what the user sees first each bundle"
+      "website components dialogs lang dialog events members option_sel grid_sel movefollower updatetoactive bound_hosts binddelegatedfollower bindwindowdismissal observegridresize bindevents source src surface boot surfaces what the user sees"
     ],
     "c": "docs"
   },
@@ -34590,7 +34162,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "website components dialogs lang dialog webgl members mountclosebutton mountflags mountwebglcontrols destroywebglcontrols source src surface boot surfaces what the user sees first each bundle mounts header close button its live canvas"
+      "website components dialogs lang dialog webgl members mountclosebutton mountflag mountflags cancelwebglmount schedulewebglmount mountwebglcontrols destroywebglcontrols source src surface boot surfaces what the user sees first each bundle"
     ],
     "c": "docs"
   },
@@ -34665,7 +34237,7 @@
       "components",
       "dialogs",
       "preferences",
-      "website components dialogs preferences webgl members commitswitch switchactive mountthemeslider mountswitches mountclosebutton mountdonebrackets mountwebglcontrols destroywebglcontrols source src surface boot surfaces what the user sees"
+      "website components dialogs preferences webgl members commitswitch switchactive mountthemeslider mountswitch mountswitches mountclosebutton mountdonebrackets cancelwebglmount schedulewebglmount mountwebglcontrols destroywebglcontrols source"
     ],
     "c": "docs"
   },
@@ -35043,7 +34615,7 @@
       "components",
       "home",
       "cardstack",
-      "website components home cardstack autoplay members applyautochrome paintautoprogress autoplayallowed restartclock armautoplay autotick toggleautoplay stopautoplay holdautoplay source src surface boot surfaces what the user sees first each"
+      "website components home cardstack autoplay members applyautochrome syncautohold autoplayallowed restartclock armautoplay autotick toggleautoplay stopautoplay holdautoplay source src surface boot surfaces what the user sees first each"
     ],
     "c": "docs"
   },
@@ -36722,54 +36294,6 @@
       "wasm",
       "menu-background",
       "website public wasm menu background luiskr_menu_background source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/docs/api/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/nav-glyph/luiskr_nav_glyph.md",
-    "t": "Luiskr_nav_glyph",
-    "d": "Documentation — Luiskr_nav_glyph",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_nav_glyph",
-      "api",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "website public wasm nav glyph luiskr_nav_glyph source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/docs/api/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/api/website/public/wasm/ring-fill/luiskr_ring_fill.md",
-    "t": "Luiskr_ring_fill",
-    "d": "Documentation — Luiskr_ring_fill",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_ring_fill",
-      "api",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "website public wasm ring fill luiskr_ring_fill source src surface boot surfaces what the user sees first each bundle"
     ],
     "c": "docs"
   },
@@ -40453,7 +39977,7 @@
       "core",
       "tokens",
       "css",
-      "core tokens css card stack members card_stack_timer_p custom property names grouped subset source src surface shared primitives every builds direct the autoplay border light progress 100 writes per frame host element inherits through"
+      "core tokens css card stack members card_stack_timer_delay custom property names grouped subset source src surface shared primitives every builds direct negative animation delay written arm resume lap transitions the svg border rim"
     ],
     "c": "docs"
   },
@@ -41539,7 +41063,7 @@
       "core",
       "tokens",
       "motion",
-      "core tokens motion frame budget members mobile_ms desktop_ms mobile_hz desktop_hz heavy_route_hz animation constants the per work source src surface shared primitives every builds direct mobile floor 120hz 33ms desktop 240hz 17ms refresh"
+      "core tokens motion frame budget members mobile_ms desktop_ms mobile_hz desktop_hz heavy_route_hz ambient_canvas_ms hover_settle_epsilon flag_uploads_per_frame flag_stagger_slots flag_mount_batch animation constants the per work source src"
     ],
     "c": "docs"
   },
@@ -43250,7 +42774,7 @@
       "utils",
       "canvas",
       "loaders",
-      "core utils canvas loaders menu background webgl members menubackgroundwebgl _frametick _wasm _wasmfailed _wasmpending _initgl _trywasm _triggerfallback _releasegl _parsecsscolor _sampletheme start release purge restore _animatereveal"
+      "core utils canvas loaders menu background webgl members menubackgroundwebgl _frametick _wasm _wasmfailed _wasmpending _lastpaint _initgl _trywasm _triggerfallback _releasegl _parsecsscolor _sampletheme start release purge restore"
     ],
     "c": "docs"
   },
@@ -43569,7 +43093,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets close button members closebuttonwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt _fireonfill constructor init initwebgl bindevents sethover triggerclick setreducedmotion _renderstatic animate _renderwebgl"
+      "core utils canvas widgets close button members closebuttonwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt _animt _fireonfill constructor init initwebgl bindevents sethover triggerclick setreducedmotion _renderstatic animate"
     ],
     "c": "docs"
   },
@@ -43647,7 +43171,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets flag webgl members flagwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt module scope _splitpoint _resizetonaturalaspect _getanimtype init _trywasm loadwasmimages init2d purge restore _triggerfallback"
+      "core utils canvas widgets flag webgl members _flagslot flagwebgl _frametick _wasm _wasmfailed _wasmpending _wasmt _lastpaint _staggerslot module scope _splitpoint _resizetonaturalaspect _getanimtype init _trywasm loadwasmimages init2d"
     ],
     "c": "docs"
   },
@@ -43683,7 +43207,7 @@
       "canvas",
       "widgets",
       "flag",
-      "core utils canvas widgets flag draw members drawflag per frame for the shared flagrenderer binds wave source src surface primitives every builds direct renders one shader its split pair dual flags like hybrids onto then blits result own"
+      "core utils canvas widgets flag draw members resolveflagtexture drawflag per frame for the shared flagrenderer binds wave source src surface primitives every builds direct resolves cached texture performs budgeted cold upload returns null"
     ],
     "c": "docs"
   },
@@ -43737,7 +43261,7 @@
       "canvas",
       "widgets",
       "flag",
-      "core utils canvas widgets flag renderer members flagrenderer bitmaps _bitmappending acquire release _init _dispose image texture draw _initprogram shared webgl for flagwebgl one context serves source src surface primitives every builds"
+      "core utils canvas widgets flag renderer members flagrenderer bitmaps _bitmappending _uploadtick _uploadsintick acquire release _init _dispose image texture draw _initprogram canupload noteupload shared webgl for flagwebgl one context"
     ],
     "c": "docs"
   },
@@ -43797,7 +43321,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets switch slider members switchwebgl velp _animt _frametick _wasm _wasmfailed _wasmpending _wasmt _ptoknobx _contextcode init _triggerfallback initwebgl bindevents toggle setactive setreducedmotion _renderstatic"
+      "core utils canvas widgets switch slider members switchwebgl velp _animt _frametick _wasm _wasmfailed _wasmpending _wasmt _lastpaint _ptoknobx _contextcode init _triggerfallback initwebgl bindevents toggle setactive setreducedmotion"
     ],
     "c": "docs"
   },
@@ -43893,7 +43417,7 @@
       "utils",
       "canvas",
       "widgets",
-      "core utils canvas widgets theme slider members themesliderwebgl velp _animt dragrectleft _frametick _wasm _wasmfailed _wasmpending _wasmt _themetop _ptotheme _ptoknobx init _triggerfallback initwebgl bindevents _tapwasm _xtocontinuousp"
+      "core utils canvas widgets theme slider members themesliderwebgl velp _animt dragrectleft _frametick _wasm _wasmfailed _wasmpending _wasmt _lastpaint _themetop _ptotheme _ptoknobx init _triggerfallback initwebgl bindevents _tapwasm"
     ],
     "c": "docs"
   },
@@ -49414,7 +48938,7 @@
       "website",
       "components",
       "dialogs",
-      "website components dialogs searchmodal tsx members search_genie_classes _isopen _closing _closebtn open isopen module scope close search modal the hamburger menu dialog source src surface boot surfaces what user sees first each bundle"
+      "website components dialogs searchmodal tsx members search_genie_classes _isopen _closing _closebtn _mountraf open isopen module scope close search modal the hamburger menu dialog source src surface boot surfaces what user sees first each"
     ],
     "c": "docs"
   },
@@ -49438,7 +48962,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "website components dialogs lang dialog events members option_sel grid_sel movefollower updatetoactive bound_hosts binddelegatedfollower bindwindowdismissal bindevents source src surface boot surfaces what the user sees first each bundle"
+      "website components dialogs lang dialog events members option_sel grid_sel movefollower updatetoactive bound_hosts binddelegatedfollower bindwindowdismissal observegridresize bindevents source src surface boot surfaces what the user sees"
     ],
     "c": "docs"
   },
@@ -49506,7 +49030,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "website components dialogs lang dialog webgl members mountclosebutton mountflags mountwebglcontrols destroywebglcontrols source src surface boot surfaces what the user sees first each bundle mounts header close button its live canvas"
+      "website components dialogs lang dialog webgl members mountclosebutton mountflag mountflags cancelwebglmount schedulewebglmount mountwebglcontrols destroywebglcontrols source src surface boot surfaces what the user sees first each bundle"
     ],
     "c": "docs"
   },
@@ -49581,7 +49105,7 @@
       "components",
       "dialogs",
       "preferences",
-      "website components dialogs preferences webgl members commitswitch switchactive mountthemeslider mountswitches mountclosebutton mountdonebrackets mountwebglcontrols destroywebglcontrols source src surface boot surfaces what the user sees"
+      "website components dialogs preferences webgl members commitswitch switchactive mountthemeslider mountswitch mountswitches mountclosebutton mountdonebrackets cancelwebglmount schedulewebglmount mountwebglcontrols destroywebglcontrols source"
     ],
     "c": "docs"
   },
@@ -49959,7 +49483,7 @@
       "components",
       "home",
       "cardstack",
-      "website components home cardstack autoplay members applyautochrome paintautoprogress autoplayallowed restartclock armautoplay autotick toggleautoplay stopautoplay holdautoplay source src surface boot surfaces what the user sees first each"
+      "website components home cardstack autoplay members applyautochrome syncautohold autoplayallowed restartclock armautoplay autotick toggleautoplay stopautoplay holdautoplay source src surface boot surfaces what the user sees first each"
     ],
     "c": "docs"
   },
@@ -51638,54 +51162,6 @@
       "wasm",
       "menu-background",
       "website public wasm menu background luiskr_menu_background source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/docs/jsdocs/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/nav-glyph/luiskr_nav_glyph.md",
-    "t": "Luiskr_nav_glyph",
-    "d": "Documentation — Luiskr_nav_glyph",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_nav_glyph",
-      "jsdocs",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "website public wasm nav glyph luiskr_nav_glyph source src surface boot surfaces what the user sees first each bundle"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/docs/jsdocs/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/jsdocs/website/public/wasm/ring-fill/luiskr_ring_fill.md",
-    "t": "Luiskr_ring_fill",
-    "d": "Documentation — Luiskr_ring_fill",
-    "k": [
-      "docs",
-      "docs",
-      "luiskr_ring_fill",
-      "jsdocs",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "website public wasm ring fill luiskr_ring_fill source src surface boot surfaces what the user sees first each bundle"
     ],
     "c": "docs"
   },
@@ -66772,7 +66248,7 @@
       "css",
       "card-stack",
       "variables",
-      "luiskr com readme core tokens css card stack _stack _css _props const card_stack_css_props readonly card_stack_timer_p timer defined related custom property names sole declaration site consumers import members from this frozen map rather"
+      "luiskr com readme core tokens css card stack _stack _css _props const card_stack_css_props readonly card_stack_timer_delay timer delay defined related custom property names sole declaration site consumers import members from this frozen"
     ],
     "c": "docs"
   },
@@ -70879,7 +70355,7 @@
       "media",
       "flag-texture",
       "variables",
-      "luiskr com readme core tokens media flag texture _texture const flag_texture readonly width 512 height 256 defined shared renderer atlas size power two sole declaration site consumers import members from this frozen map rather than"
+      "luiskr com readme core tokens media flag texture _texture const flag_texture readonly width 256 height 128 defined shared renderer atlas size power two sole declaration site consumers import members from this frozen map rather than"
     ],
     "c": "docs"
   },
@@ -71488,7 +70964,7 @@
       "motion",
       "frame-budget",
       "variables",
-      "luiskr com readme core tokens motion frame budget _budget const frame_budget readonly mobile_ms number desktop_ms mobile_hz 120 desktop_hz 240 heavy_route_hz defined animation budgets milliseconds the site targets high rate displays mobile"
+      "luiskr com readme core tokens motion frame budget _budget const frame_budget readonly mobile_ms number desktop_ms mobile_hz 120 desktop_hz 240 heavy_route_hz ambient_canvas_ms hover_settle_epsilon flag_uploads_per_frame flag_stagger_slots"
     ],
     "c": "docs"
   },
@@ -79818,7 +79294,7 @@
       "menu-background",
       "loop",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas loaders menu background loop handleresize function void defined 145 syncs buffer size u_res uniform with the viewport menubackgroundwebgl webgl classes"
+      "parameters host returns luiskr com readme core utils canvas loaders menu background loop handleresize function void defined 147 syncs buffer size u_res uniform with the viewport menubackgroundwebgl webgl classes"
     ],
     "c": "docs"
   },
@@ -79838,7 +79314,7 @@
       "menu-background",
       "loop",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas loaders menu background loop function void defined 184 raf callback draws the animated contour field each frame menubackgroundwebgl webgl classes"
+      "parameters host returns luiskr com readme core utils canvas loaders menu background loop function void defined 186 raf callback draws the animated contour field each frame menubackgroundwebgl webgl classes"
     ],
     "c": "docs"
   },
@@ -79878,7 +79354,7 @@
       "menu-background",
       "loop",
       "functions",
-      "parameters host statictime returns luiskr com readme core utils canvas loaders menu background loop renderframe function void defined 193 renders the noise field fixed one settled frame menubackgroundwebgl webgl classes number null"
+      "parameters host statictime returns luiskr com readme core utils canvas loaders menu background loop renderframe function void defined 215 renders the noise field fixed one settled frame menubackgroundwebgl webgl classes number null"
     ],
     "c": "docs"
   },
@@ -79918,7 +79394,7 @@
       "menu-background",
       "loop",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas loaders menu background loop stop function void defined 128 stops the raf resize observer menubackgroundwebgl webgl classes"
+      "parameters host returns luiskr com readme core utils canvas loaders menu background loop stop function void defined 130 stops the raf resize observer menubackgroundwebgl webgl classes"
     ],
     "c": "docs"
   },
@@ -79938,7 +79414,7 @@
       "menu-background",
       "loop",
       "functions",
-      "parameters host now returns luiskr com readme core utils canvas loaders menu background loop tickreveal function void defined 107 advances the reveal ease current timestamp easeoutquint opens fast bloom that settles gently easeinoutquart"
+      "parameters host now returns luiskr com readme core utils canvas loaders menu background loop tickreveal function void defined 109 advances the reveal ease current timestamp easeoutquint opens fast bloom that settles gently easeinoutquart"
     ],
     "c": "docs"
   },
@@ -81380,7 +80856,7 @@
       "close-button",
       "render",
       "functions",
-      "parameters host now returns luiskr com readme core utils canvas widgets close button render renderwasm function void defined 159 per frame wasm pushes the three eased channels one tick closebuttonwebgl classes number"
+      "parameters host now returns luiskr com readme core utils canvas widgets close button render renderwasm function void defined 171 per frame wasm pushes the three eased channels one tick closebuttonwebgl classes number"
     ],
     "c": "docs"
   },
@@ -81400,7 +80876,7 @@
       "close-button",
       "render",
       "functions",
-      "parameters host now returns luiskr com readme core utils canvas widgets close button render renderwebgl function void defined 177 per frame webgl updates time hover uniforms and draws the quad closebuttonwebgl classes number"
+      "parameters host now returns luiskr com readme core utils canvas widgets close button render renderwebgl function void defined 189 per frame webgl updates time hover uniforms and draws the quad closebuttonwebgl classes number"
     ],
     "c": "docs"
   },
@@ -81688,7 +81164,7 @@
       "flag",
       "anim",
       "functions",
-      "parameters flag returns luiskr com readme core utils canvas widgets anim wasmanimtype function number defined 100 picks the wasm shader personality locale code gpu_flag_anims discriminant webgl four extra slots have dedicated and map"
+      "parameters flag returns luiskr com readme core utils canvas widgets anim wasmanimtype function number defined 102 picks the wasm shader personality locale code gpu_flag_anims discriminant webgl four extra slots have dedicated and map"
     ],
     "c": "docs"
   },
@@ -81715,7 +81191,7 @@
       "flag",
       "anim",
       "variables",
-      "luiskr com readme core utils canvas widgets flag anim _display _aspect _default const flag_display_aspect_default flag_dimensions flag_default_aspect defined 137 flags display aspect default"
+      "luiskr com readme core utils canvas widgets flag anim _display _aspect _default const flag_display_aspect_default flag_dimensions flag_default_aspect defined 139 flags display aspect default"
     ],
     "c": "docs"
   },
@@ -81861,7 +81337,7 @@
       "flag",
       "gl",
       "functions",
-      "parameters renderer returns luiskr com readme core utils canvas widgets flag initflagprogram function boolean defined 102 compiles the wave vertex fragment shaders and resolves uniform locations flagrenderer classes webglrenderingcontext"
+      "parameters renderer returns luiskr com readme core utils canvas widgets flag initflagprogram function boolean defined 106 compiles the wave vertex fragment shaders and resolves uniform locations flagrenderer classes webglrenderingcontext"
     ],
     "c": "docs"
   },
@@ -82047,7 +81523,7 @@
       "flag",
       "renderer",
       "classes",
-      "constructors constructor returns properties canvas program quadbuffer textures images bitmaps _bitmappending refs lost apos uresolution utime uhover uanimtype uissplit usplitx utex1 utex2 methods acquire release _init _dispose image"
+      "constructors constructor returns properties canvas program quadbuffer textures images bitmaps _bitmappending _uploadtick _uploadsintick refs lost apos uresolution utime uhover uanimtype uissplit usplitx utex1 utex2 methods acquire release"
     ],
     "c": "docs"
   },
@@ -82078,7 +81554,7 @@
       "flag",
       "renderer",
       "variables",
-      "luiskr com readme core utils canvas widgets flag renderer flagrenderer const defined 120 flags"
+      "luiskr com readme core utils canvas widgets flag renderer flagrenderer const defined 146 flags"
     ],
     "c": "docs"
   },
@@ -82609,7 +82085,7 @@
       "switch-slider",
       "render",
       "functions",
-      "parameters host now returns luiskr com readme core utils canvas widgets switch slider render rendercanvas2d function void defined 137 per frame canvas2d fallback same visual language the shader switchwebgl classes number"
+      "parameters host now returns luiskr com readme core utils canvas widgets switch slider render rendercanvas2d function void defined 144 per frame canvas2d fallback same visual language the shader switchwebgl classes number"
     ],
     "c": "docs"
   },
@@ -82669,7 +82145,7 @@
       "switch-slider",
       "render",
       "functions",
-      "parameters host now returns luiskr com readme core utils canvas widgets switch slider render renderwebgl function void defined 102 per frame webgl updates time knob uniforms and draws the quad switchwebgl classes number"
+      "parameters host now returns luiskr com readme core utils canvas widgets switch slider render renderwebgl function void defined 109 per frame webgl updates time knob uniforms and draws the quad switchwebgl classes number"
     ],
     "c": "docs"
   },
@@ -82931,7 +82407,7 @@
       "theme-slider",
       "init",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas widgets theme slider init initrest function void defined 173 the classic boot tail context loss watch webgl attempt events loop runs directly webgpu browsers and after wasm mount"
+      "parameters host returns luiskr com readme core utils canvas widgets theme slider init initrest function void defined 174 the classic boot tail context loss watch webgl attempt events loop runs directly webgpu browsers and after wasm mount"
     ],
     "c": "docs"
   },
@@ -82951,7 +82427,7 @@
       "theme-slider",
       "init",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas widgets theme slider init initwebgl function void defined 213 creates the webgl context compiles shader program and sets uniforms buffers falls back any failure themesliderwebgl"
+      "parameters host returns luiskr com readme core utils canvas widgets theme slider init initwebgl function void defined 214 creates the webgl context compiles shader program and sets uniforms buffers falls back any failure themesliderwebgl"
     ],
     "c": "docs"
   },
@@ -82971,7 +82447,7 @@
       "theme-slider",
       "init",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas widgets theme slider init triggerfallback function void defined 194 switches the non webgl path css class canvas2d used context loss failure releases any live first"
+      "parameters host returns luiskr com readme core utils canvas widgets theme slider init triggerfallback function void defined 195 switches the non webgl path css class canvas2d used context loss failure releases any live first"
     ],
     "c": "docs"
   },
@@ -82991,7 +82467,7 @@
       "theme-slider",
       "init",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas widgets theme slider init trywasm function void defined 123 attempts the webgpu wasm 52kb artifact own gpudevice manual drive this class keeps its spring loop and pointer events"
+      "parameters host returns luiskr com readme core utils canvas widgets theme slider init trywasm function void defined 124 attempts the webgpu wasm 52kb artifact own gpudevice manual drive this class keeps its spring loop and pointer events"
     ],
     "c": "docs"
   },
@@ -83293,7 +82769,7 @@
       "theme-slider",
       "render",
       "functions",
-      "parameters host returns luiskr com readme core utils canvas widgets theme slider render rendercanvas2d function void defined 151 canvas2d fallback renderer mirrors the shader composition note ctx never assigned this class _triggerfallback"
+      "parameters host returns luiskr com readme core utils canvas widgets theme slider render rendercanvas2d function void defined 162 canvas2d fallback renderer mirrors the shader composition note ctx never assigned this class _triggerfallback"
     ],
     "c": "docs"
   },
@@ -83353,7 +82829,7 @@
       "theme-slider",
       "render",
       "functions",
-      "parameters host now returns luiskr com readme core utils canvas widgets theme slider render renderwebgl function void defined 108 per frame webgl updates time knob uniforms and draws the quad themesliderwebgl classes number"
+      "parameters host now returns luiskr com readme core utils canvas widgets theme slider render renderwebgl function void defined 119 per frame webgl updates time knob uniforms and draws the quad themesliderwebgl classes number"
     ],
     "c": "docs"
   },
@@ -88148,7 +87624,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters items returns luiskr com readme core utils schema generatebreadcrumbschema function record string unknown null defined 440 breadcrumblist entity from ordered crumb trail positions are based per the spec for empty absent callers"
+      "parameters items returns luiskr com readme core utils schema generatebreadcrumbschema function record string unknown null defined 445 breadcrumblist entity from ordered crumb trail positions are based per the spec for empty absent callers"
     ],
     "c": "docs"
   },
@@ -88182,7 +87658,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters docspath node returns luiskr com readme core utils schema generatedocsschema function record string unknown defined 1073 generates the docs portal json graph for resolved path breadcrumblist mirroring page crumb trail plus one"
+      "parameters docspath node returns luiskr com readme core utils schema generatedocsschema function record string unknown defined 1078 generates the docs portal json graph for resolved path breadcrumblist mirroring page crumb trail plus one"
     ],
     "c": "docs"
   },
@@ -88199,7 +87675,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generateearthplaygroundschema function record string unknown defined 553 earth playground json graph the route base plus webapplication entity whose featurelist enumerates"
+      "parameters options returns luiskr com readme core utils schema generateearthplaygroundschema function record string unknown defined 558 earth playground json graph the route base plus webapplication entity whose featurelist enumerates"
     ],
     "c": "docs"
   },
@@ -88233,7 +87709,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project slug locale omitcovervideo returns luiskr com readme core utils schema generateprojectarticleschema function record string unknown defined 367 generates newsarticle and cover videoobject graph for detail page the image"
+      "parameters project slug locale omitcovervideo returns luiskr com readme core utils schema generateprojectarticleschema function record string unknown defined 372 generates newsarticle and cover videoobject graph for detail page the image"
     ],
     "c": "docs"
   },
@@ -88250,7 +87726,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project slug locale mediaslug returns luiskr com readme core utils schema generateprojectschema function record string unknown defined 902 complete page json graph the route base org website webpage breadcrumb plus article media"
+      "parameters project slug locale mediaslug returns luiskr com readme core utils schema generateprojectschema function record string unknown defined 907 complete page json graph the route base org website webpage breadcrumb plus article media"
     ],
     "c": "docs"
   },
@@ -88267,7 +87743,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generaterouteschema function record string unknown defined 468 base per route json graph organization website localized inlanguage webpage optional breadcrumblist emitted every"
+      "parameters options returns luiskr com readme core utils schema generaterouteschema function record string unknown defined 473 base per route json graph organization website localized inlanguage webpage optional breadcrumblist emitted every"
     ],
     "c": "docs"
   },
@@ -88284,7 +87760,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generatestarbodyschema function record string unknown defined 753 star field body json graph the route base with home crumb plus article whose about thing carries dossier"
+      "parameters options returns luiskr com readme core utils schema generatestarbodyschema function record string unknown defined 758 star field body json graph the route base with home crumb plus article whose about thing carries dossier"
     ],
     "c": "docs"
   },
@@ -88301,7 +87777,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters options returns luiskr com readme core utils schema generatestarindexschema function record string unknown defined 652 star field index json graph the route base plus itemlist that enumerates every authored body deep link and"
+      "parameters options returns luiskr com readme core utils schema generatestarindexschema function record string unknown defined 657 star field index json graph the route base plus itemlist that enumerates every authored body deep link and"
     ],
     "c": "docs"
   },
@@ -88352,7 +87828,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters project mediaslug returns luiskr com readme core utils schema resolveprojectmedia function media projectmedianode urls mediaurls null defined 864 resolves deep link slug its sections descriptor plus the resolved cdn same"
+      "parameters project mediaslug returns luiskr com readme core utils schema resolveprojectmedia function media projectmedianode urls mediaurls null defined 869 resolves deep link slug its sections descriptor plus the resolved cdn same"
     ],
     "c": "docs"
   },
@@ -88369,7 +87845,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters noindex returns luiskr com readme core utils schema setrobotsmeta function void defined 1184 single authority for the document meta name robots sets nofollow when true and index rich directive follow max image preview large"
+      "parameters noindex returns luiskr com readme core utils schema setrobotsmeta function void defined 1189 single authority for the document meta name robots sets nofollow when true and index rich directive follow max image preview large"
     ],
     "c": "docs"
   },
@@ -88386,7 +87862,7 @@
       "utils",
       "schema",
       "functions",
-      "parameters graph returns luiskr com readme core utils schema updatejsonld function void defined 1136 dynamically updates the json script document head maintains exactly one type application node array payload wrapped container single can"
+      "parameters graph returns luiskr com readme core utils schema updatejsonld function void defined 1141 dynamically updates the json script document head maintains exactly one type application node array payload wrapped container single can"
     ],
     "c": "docs"
   },
@@ -103116,7 +102592,7 @@
       "dialogs",
       "SearchModal",
       "classes",
-      "extends constructors constructor returns overrides properties _componentstyles inherited from _eventdisposers _storeunsubscribers _ismounted _stylenode _contentnode state _isopen _closing _closebtn onbeforexrselect"
+      "extends constructors constructor returns overrides properties _componentstyles inherited from _eventdisposers _storeunsubscribers _ismounted _stylenode _contentnode state _isopen _closing _closebtn _mountraf onbeforexrselect"
     ],
     "c": "docs"
   },
@@ -103178,7 +102654,7 @@
       "lang-dialog",
       "events",
       "functions",
-      "parameters host returns luiskr com readme website components dialogs lang dialog events bindevents function void defined 150 repositions the follower after each open render and binds once only window delegated listeners option backdrop"
+      "parameters host returns luiskr com readme website components dialogs lang dialog events bindevents function void defined 189 repositions the follower after each open render and binds once only window delegated listeners option backdrop"
     ],
     "c": "docs"
   },
@@ -103387,7 +102863,7 @@
       "dialogs",
       "lang-dialog",
       "webgl",
-      "functions luiskr com readme website components dialogs lang dialog webgl mountwebglcontrols destroywebglcontrols"
+      "functions luiskr com readme website components dialogs lang dialog webgl cancelwebglmount mountwebglcontrols destroywebglcontrols"
     ],
     "c": "docs"
   },
@@ -103399,6 +102875,25 @@
       "docs",
       "functions",
       "/docs/docs/typedoc/website/components/dialogs/lang-dialog/webgl/functions"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/website/components/dialogs/lang-dialog/webgl/functions/cancelWebGLMount.md",
+    "t": "CancelWebGLMount",
+    "d": "Documentation — CancelWebGLMount",
+    "k": [
+      "docs",
+      "docs",
+      "cancelwebglmount",
+      "typedoc",
+      "website",
+      "components",
+      "dialogs",
+      "lang-dialog",
+      "webgl",
+      "functions",
+      "parameters host returns luiskr com readme website components dialogs lang dialog webgl cancelwebglmount function void defined cancels any flight staggered mount queue langdialog classes"
     ],
     "c": "docs"
   },
@@ -103417,7 +102912,7 @@
       "lang-dialog",
       "webgl",
       "functions",
-      "parameters host returns luiskr com readme website components dialogs lang dialog webgl destroywebglcontrols function void defined tears down the mounted flag close widgets langdialog classes"
+      "parameters host returns luiskr com readme website components dialogs lang dialog webgl destroywebglcontrols function void defined 160 tears down the mounted flag close widgets and cancels any pending mount queue langdialog classes"
     ],
     "c": "docs"
   },
@@ -103436,7 +102931,7 @@
       "lang-dialog",
       "webgl",
       "functions",
-      "parameters host returns luiskr com readme website components dialogs lang dialog webgl mountwebglcontrols function void defined mounts all widgets onto the freshly rendered canvases langdialog classes"
+      "parameters host staggered returns luiskr com readme website components dialogs lang dialog webgl mountwebglcontrols function void defined 141 mounts widgets onto the freshly rendered canvases pass true interactive opens contexts compile"
     ],
     "c": "docs"
   },
@@ -103750,7 +103245,7 @@
       "dialogs",
       "preferences",
       "webgl",
-      "functions luiskr com readme website components dialogs preferences webgl mountwebglcontrols destroywebglcontrols"
+      "functions luiskr com readme website components dialogs preferences webgl cancelwebglmount mountwebglcontrols destroywebglcontrols"
     ],
     "c": "docs"
   },
@@ -103762,6 +103257,25 @@
       "docs",
       "functions",
       "/docs/docs/typedoc/website/components/dialogs/preferences/webgl/functions"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/website/components/dialogs/preferences/webgl/functions/cancelWebGLMount.md",
+    "t": "CancelWebGLMount",
+    "d": "Documentation — CancelWebGLMount",
+    "k": [
+      "docs",
+      "docs",
+      "cancelwebglmount",
+      "typedoc",
+      "website",
+      "components",
+      "dialogs",
+      "preferences",
+      "webgl",
+      "functions",
+      "parameters host returns luiskr com readme website components dialogs preferences webgl cancelwebglmount function void defined 151 cancels any flight staggered mount queue preferencesmodal classes"
     ],
     "c": "docs"
   },
@@ -103780,7 +103294,7 @@
       "preferences",
       "webgl",
       "functions",
-      "parameters host returns luiskr com readme website components dialogs preferences webgl destroywebglcontrols function void defined 161 tears down the mounted widgets preferencesmodal classes"
+      "parameters host returns luiskr com readme website components dialogs preferences webgl destroywebglcontrols function void defined 233 tears down the mounted widgets and cancels any pending mount queue preferencesmodal classes"
     ],
     "c": "docs"
   },
@@ -103799,7 +103313,7 @@
       "preferences",
       "webgl",
       "functions",
-      "parameters host returns luiskr com readme website components dialogs preferences webgl mountwebglcontrols function void defined 146 mounts all widgets onto the freshly rendered canvases preferencesmodal classes"
+      "parameters host staggered returns luiskr com readme website components dialogs preferences webgl mountwebglcontrols function void defined 210 mounts widgets onto the freshly rendered canvases pass true interactive opens contexts compile"
     ],
     "c": "docs"
   },
@@ -104082,7 +103596,7 @@
       "home",
       "CardStack",
       "autoplay",
-      "functions luiskr com readme website components home cardstack autoplay applyautochrome autoplayallowed armautoplay toggleautoplay stopautoplay holdautoplay"
+      "functions luiskr com readme website components home cardstack autoplay applyautochrome syncautohold autoplayallowed armautoplay toggleautoplay stopautoplay holdautoplay"
     ],
     "c": "docs"
   },
@@ -104112,7 +103626,7 @@
       "CardStack",
       "autoplay",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack autoplay applyautochrome function void defined publishes the countdown state dom section auto paused modifiers drive border light visibility and freeze transport"
+      "parameters host returns luiskr com readme website components home cardstack autoplay applyautochrome function void defined publishes the countdown state dom section auto paused lap modifiers drive svg border light visibility freeze and"
     ],
     "c": "docs"
   },
@@ -104131,7 +103645,7 @@
       "CardStack",
       "autoplay",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack autoplay armautoplay function void defined 133 arms the countdown from zero current card deck auto start mount gated reduced motion caller and play control restart"
+      "parameters host returns luiskr com readme website components home cardstack autoplay armautoplay function void defined 110 arms the countdown from zero current card deck auto start mount gated reduced motion caller and play control restart"
     ],
     "c": "docs"
   },
@@ -104150,7 +103664,7 @@
       "CardStack",
       "autoplay",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack autoplay autoplayallowed function boolean defined 109 the eligibility gate countdown fan tier surface only stacked mobile tablet layouts get border light and"
+      "parameters host returns luiskr com readme website components home cardstack autoplay autoplayallowed function boolean defined the eligibility gate countdown fan tier surface only stacked mobile tablet layouts get border light and transport"
     ],
     "c": "docs"
   },
@@ -104169,7 +103683,7 @@
       "CardStack",
       "autoplay",
       "functions",
-      "parameters host held returns luiskr com readme website components home cardstack autoplay holdautoplay function void defined 238 the visibility hold section and document visibilitychange freeze running countdown while deck can seen banked"
+      "parameters host held returns luiskr com readme website components home cardstack autoplay holdautoplay function void defined 219 the visibility hold section and document visibilitychange freeze running countdown while deck can seen banked"
     ],
     "c": "docs"
   },
@@ -104188,7 +103702,26 @@
       "CardStack",
       "autoplay",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack autoplay stopautoplay function void defined 209 kills entirely the manual nav response prev next dots card click committed drag view all light hides and bank"
+      "parameters host returns luiskr com readme website components home cardstack autoplay stopautoplay function void defined 190 kills entirely the manual nav response prev next dots card click committed drag view all light hides and bank"
+    ],
+    "c": "docs"
+  },
+  {
+    "p": "/docs/docs/typedoc/website/components/home/CardStack/autoplay/functions/syncAutoHold.md",
+    "t": "SyncAutoHold",
+    "d": "Documentation — SyncAutoHold",
+    "k": [
+      "docs",
+      "docs",
+      "syncautohold",
+      "typedoc",
+      "website",
+      "components",
+      "home",
+      "CardStack",
+      "autoplay",
+      "functions",
+      "parameters host returns luiskr com readme website components home cardstack autoplay syncautohold function void defined combines the three independent hold causes offscreen hidden tab open page overlay releasing one cause never unfreezes"
     ],
     "c": "docs"
   },
@@ -104207,7 +103740,7 @@
       "CardStack",
       "autoplay",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack autoplay toggleautoplay function void defined 177 the play pause transport running banks flight span light freezes mid orbit paused resume continues from its"
+      "parameters host returns luiskr com readme website components home cardstack autoplay toggleautoplay function void defined 158 the play pause transport running banks flight span light freezes mid orbit paused resume continues from its"
     ],
     "c": "docs"
   },
@@ -104813,7 +104346,7 @@
       "CardStack",
       "info",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack info writeinfo function void defined 482 publishes the front card copy into text column without render title burns out description writer types and check link"
+      "parameters host returns luiskr com readme website components home cardstack info writeinfo function void defined 484 publishes the front card copy into text column without render title burns out description writer types and check link"
     ],
     "c": "docs"
   },
@@ -105229,7 +104762,7 @@
       "CardStack",
       "render",
       "functions",
-      "parameters host returns luiskr com readme website components home cardstack render rendercardstack function element defined tsx 427 jsx template for the component shadow dom classes shared src globals namespaces type aliases"
+      "parameters host returns luiskr com readme website components home cardstack render rendercardstack function element defined tsx 436 jsx template for the component shadow dom classes shared src globals namespaces type aliases"
     ],
     "c": "docs"
   },
@@ -119477,892 +119010,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/docs/typedoc/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph",
-    "t": "Luiskr_nav_glyph",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_nav_glyph",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/README.md",
-    "t": "Luiskr_nav_glyph",
-    "d": "Documentation — Luiskr_nav_glyph",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "classes interfaces type aliases functions luiskr com readme website public wasm nav glyph _nav _glyph glyphfx initoutput initinput syncinitinput initsync default"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes",
-    "t": "Classes",
-    "d": "",
-    "k": [
-      "docs",
-      "classes",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/classes/GlyphFx.md",
-    "t": "GlyphFx",
-    "d": "Documentation — GlyphFx",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "classes",
-      "constructors constructor parameters kind seed returns methods free dispose alive data _len _ptr energy set _active step luiskr com readme website public wasm nav glyph _nav _glyph glyphfx defined one particle system construct once per icon"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions",
-    "t": "Functions",
-    "d": "",
-    "k": [
-      "docs",
-      "functions",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/default.md",
-    "t": "Default",
-    "d": "Documentation — Default",
-    "k": [
-      "docs",
-      "docs",
-      "default",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "functions",
-      "parameters module _or _path returns luiskr com readme website public wasm nav glyph _nav _glyph default function module_or_path promise initoutput defined requestinfo url makes request and for everything else calls webassembly instantiate"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/functions/initSync.md",
-    "t": "InitSync",
-    "d": "Documentation — InitSync",
-    "k": [
-      "docs",
-      "docs",
-      "initsync",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "functions",
-      "parameters module returns luiskr com readme website public wasm nav glyph _nav _glyph initsync function initoutput defined instantiates the given which can either bytes precompiled webassembly syncinitinput type aliases passing directly"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces",
-    "t": "Interfaces",
-    "d": "",
-    "k": [
-      "docs",
-      "interfaces",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/interfaces/InitOutput.md",
-    "t": "InitOutput",
-    "d": "Documentation — InitOutput",
-    "k": [
-      "docs",
-      "docs",
-      "initoutput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "interfaces",
-      "properties memory _wbg _glyphfx _free parameters returns glyphfx _alive _data _len _ptr _energy _new _set _active _step luiskr com readme website public wasm nav glyph _nav _glyph initoutput defined readonly __wbg_glyphfx_free void number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases",
-    "t": "Type Aliases",
-    "d": "",
-    "k": [
-      "docs",
-      "type-aliases",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/InitInput.md",
-    "t": "InitInput",
-    "d": "Documentation — InitInput",
-    "k": [
-      "docs",
-      "docs",
-      "initinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "type-aliases",
-      "luiskr com readme website public wasm nav glyph _nav _glyph initinput type requestinfo url response buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph/type-aliases/SyncInitInput.md",
-    "t": "SyncInitInput",
-    "d": "Documentation — SyncInitInput",
-    "k": [
-      "docs",
-      "docs",
-      "syncinitinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph",
-      "type-aliases",
-      "luiskr com readme website public wasm nav glyph _nav _glyph syncinitinput type buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm",
-    "t": "Luiskr_nav_glyph_bg.wasm",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_nav_glyph_bg.wasm",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/README.md",
-    "t": "Luiskr_nav_glyph_bg.wasm",
-    "d": "Documentation — Luiskr_nav_glyph_bg.wasm",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables luiskr com readme website public wasm nav glyph _nav _glyph _bg memory _wbg _glyphfx _free wbg_glyphfx_free glyphfx _alive glyphfx_alive _data _len glyphfx_data_len _ptr glyphfx_data_ptr _energy glyphfx_energy _new glyphfx_new"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables",
-    "t": "Variables",
-    "d": "",
-    "k": [
-      "docs",
-      "variables",
-      "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_alive.md",
-    "t": "Glyphfx_alive",
-    "d": "Documentation — Glyphfx_alive",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_alive",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _alive const glyphfx_alive number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_len.md",
-    "t": "Glyphfx_data_len",
-    "d": "Documentation — Glyphfx_data_len",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_data_len",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _data _len const glyphfx_data_len number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_data_ptr.md",
-    "t": "Glyphfx_data_ptr",
-    "d": "Documentation — Glyphfx_data_ptr",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_data_ptr",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _data _ptr const glyphfx_data_ptr number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_energy.md",
-    "t": "Glyphfx_energy",
-    "d": "Documentation — Glyphfx_energy",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_energy",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _energy const glyphfx_energy number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_new.md",
-    "t": "Glyphfx_new",
-    "d": "Documentation — Glyphfx_new",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_new",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _new const glyphfx_new number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_set_active.md",
-    "t": "Glyphfx_set_active",
-    "d": "Documentation — Glyphfx_set_active",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_set_active",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _set _active const glyphfx_set_active void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/glyphfx_step.md",
-    "t": "Glyphfx_step",
-    "d": "Documentation — Glyphfx_step",
-    "k": [
-      "docs",
-      "docs",
-      "glyphfx_step",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg glyphfx _step const glyphfx_step void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/memory.md",
-    "t": "Memory",
-    "d": "Documentation — Memory",
-    "k": [
-      "docs",
-      "docs",
-      "memory",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "luiskr com readme website public wasm nav glyph _nav _glyph _bg memory const webassembly defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm/variables/wbg_glyphfx_free.md",
-    "t": "Wbg_glyphfx_free",
-    "d": "Documentation — Wbg_glyphfx_free",
-    "k": [
-      "docs",
-      "docs",
-      "wbg_glyphfx_free",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "luiskr_nav_glyph_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm nav glyph _nav _glyph _bg _wbg _glyphfx _free const __wbg_glyphfx_free void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/docs/typedoc/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill",
-    "t": "Luiskr_ring_fill",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_ring_fill",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/README.md",
-    "t": "Luiskr_ring_fill",
-    "d": "Documentation — Luiskr_ring_fill",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "classes interfaces type aliases functions luiskr com readme website public wasm ring fill _ring _fill ringfill initoutput initinput syncinitinput initsync default"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes",
-    "t": "Classes",
-    "d": "",
-    "k": [
-      "docs",
-      "classes",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/classes/RingFill.md",
-    "t": "RingFill",
-    "d": "Documentation — RingFill",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "classes",
-      "constructors constructor returns methods free dispose frame parameters init canvas device resize set _colors hair _size _tiles values luiskr com readme website public wasm ring fill _ring _fill ringfill defined surface one per results list"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions",
-    "t": "Functions",
-    "d": "",
-    "k": [
-      "docs",
-      "functions",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/default.md",
-    "t": "Default",
-    "d": "Documentation — Default",
-    "k": [
-      "docs",
-      "docs",
-      "default",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "functions",
-      "parameters module _or _path returns luiskr com readme website public wasm ring fill _ring _fill default function module_or_path promise initoutput defined requestinfo url makes request and for everything else calls webassembly instantiate"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/functions/initSync.md",
-    "t": "InitSync",
-    "d": "Documentation — InitSync",
-    "k": [
-      "docs",
-      "docs",
-      "initsync",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "functions",
-      "parameters module returns luiskr com readme website public wasm ring fill _ring _fill initsync function initoutput defined instantiates the given which can either bytes precompiled webassembly syncinitinput type aliases passing directly"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces",
-    "t": "Interfaces",
-    "d": "",
-    "k": [
-      "docs",
-      "interfaces",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/interfaces/InitOutput.md",
-    "t": "InitOutput",
-    "d": "Documentation — InitOutput",
-    "k": [
-      "docs",
-      "docs",
-      "initoutput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "interfaces",
-      "properties memory _wbg _ringfill _free parameters returns ringfill _frame _init _new _resize _set _colors _size _tiles _wbindgen _export _export2 _export3 _add _to _stack _pointer luiskr com readme website public wasm ring fill _ring _fill"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases",
-    "t": "Type Aliases",
-    "d": "",
-    "k": [
-      "docs",
-      "type-aliases",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/InitInput.md",
-    "t": "InitInput",
-    "d": "Documentation — InitInput",
-    "k": [
-      "docs",
-      "docs",
-      "initinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "type-aliases",
-      "luiskr com readme website public wasm ring fill _ring _fill initinput type requestinfo url response buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill/type-aliases/SyncInitInput.md",
-    "t": "SyncInitInput",
-    "d": "Documentation — SyncInitInput",
-    "k": [
-      "docs",
-      "docs",
-      "syncinitinput",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill",
-      "type-aliases",
-      "luiskr com readme website public wasm ring fill _ring _fill syncinitinput type buffersource webassembly module defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm",
-    "t": "Luiskr_ring_fill_bg.wasm",
-    "d": "",
-    "k": [
-      "docs",
-      "luiskr_ring_fill_bg.wasm",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/README.md",
-    "t": "Luiskr_ring_fill_bg.wasm",
-    "d": "Documentation — Luiskr_ring_fill_bg.wasm",
-    "k": [
-      "docs",
-      "docs",
-      "readme",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables luiskr com readme website public wasm ring fill _ring _fill _bg memory _wbg _ringfill _free wbg_ringfill_free ringfill _frame ringfill_frame _init ringfill_init _new ringfill_new _resize ringfill_resize _set _colors"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables",
-    "t": "Variables",
-    "d": "",
-    "k": [
-      "docs",
-      "variables",
-      "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/memory.md",
-    "t": "Memory",
-    "d": "Documentation — Memory",
-    "k": [
-      "docs",
-      "docs",
-      "memory",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "luiskr com readme website public wasm ring fill _ring _fill _bg memory const webassembly defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_frame.md",
-    "t": "Ringfill_frame",
-    "d": "Documentation — Ringfill_frame",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_frame",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _frame const ringfill_frame number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_init.md",
-    "t": "Ringfill_init",
-    "d": "Documentation — Ringfill_init",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_init",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _init const ringfill_init void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_new.md",
-    "t": "Ringfill_new",
-    "d": "Documentation — Ringfill_new",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_new",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _new const ringfill_new number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_resize.md",
-    "t": "Ringfill_resize",
-    "d": "Documentation — Ringfill_resize",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_resize",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _resize const ringfill_resize void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_colors.md",
-    "t": "Ringfill_set_colors",
-    "d": "Documentation — Ringfill_set_colors",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_set_colors",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _set _colors const ringfill_set_colors void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_size.md",
-    "t": "Ringfill_set_size",
-    "d": "Documentation — Ringfill_set_size",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_set_size",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _set _size const ringfill_set_size void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/ringfill_set_tiles.md",
-    "t": "Ringfill_set_tiles",
-    "d": "Documentation — Ringfill_set_tiles",
-    "k": [
-      "docs",
-      "docs",
-      "ringfill_set_tiles",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg ringfill _set _tiles const ringfill_set_tiles number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbg_ringfill_free.md",
-    "t": "Wbg_ringfill_free",
-    "d": "Documentation — Wbg_ringfill_free",
-    "k": [
-      "docs",
-      "docs",
-      "wbg_ringfill_free",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbg _ringfill _free const __wbg_ringfill_free void defined number"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_add_to_stack_pointer.md",
-    "t": "Wbindgen_add_to_stack_pointer",
-    "d": "Documentation — Wbindgen_add_to_stack_pointer",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_add_to_stack_pointer",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _add _to _stack _pointer const __wbindgen_add_to_stack_pointer number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export.md",
-    "t": "Wbindgen_export",
-    "d": "Documentation — Wbindgen_export",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_export",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _export const __wbindgen_export number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export2.md",
-    "t": "Wbindgen_export2",
-    "d": "Documentation — Wbindgen_export2",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_export2",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _export2 const __wbindgen_export2 number defined"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/docs/typedoc/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm/variables/wbindgen_export3.md",
-    "t": "Wbindgen_export3",
-    "d": "Documentation — Wbindgen_export3",
-    "k": [
-      "docs",
-      "docs",
-      "wbindgen_export3",
-      "typedoc",
-      "website",
-      "public",
-      "wasm",
-      "ring-fill",
-      "luiskr_ring_fill_bg.wasm",
-      "variables",
-      "parameters returns luiskr com readme website public wasm ring fill _ring _fill _bg _wbindgen _export3 const __wbindgen_export3 void defined number"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/docs/typedoc/website/public/wasm/ring-sheen",
     "t": "Ring Sheen",
     "d": "",
@@ -126127,18 +124774,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/reports/a11y-baseline.json",
-    "t": "A11y Baseline",
-    "d": "Quality Reports — A11y Baseline",
-    "k": [
-      "reports",
-      "reports",
-      "a11y-baseline",
-      "element_attribute_deprecated style_color_misuse element_tabbable_visible style_focus_visible element_tabbable_unobscured text_block_heading text_contrast_sufficient input_label_visible text_quoted_correctly aria_complementary_label_visible"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/reports/a11y-checker.json",
     "t": "A11y Checker",
     "d": "Quality Reports — A11y Checker",
@@ -126167,13 +124802,6 @@
       "chunk-budget",
       "budgets css preferred scanned violations exempted file size kind generatedat"
     ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/clarity-insights.json",
-    "t": "Clarity Insights",
-    "d": "Quality Reports — Clarity Insights",
-    "k": ["reports", "reports", "clarity-insights", "skipped generatedat"],
     "c": "docs"
   },
   {
@@ -126208,56 +124836,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/reports/probe-grid.txt",
-    "t": "Probe Grid",
-    "d": "Quality Reports — Probe Grid",
-    "k": [
-      "reports",
-      "reports",
-      "probe-grid",
-      "grids nodetype dir onkeydowntypes function fired viewpath docs sassdoc"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe2.txt",
-    "t": "Probe2",
-    "d": "Quality Reports — Probe2",
-    "k": ["reports", "reports", "probe2", "key undefined before cov after spy grid true"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe3.txt",
-    "t": "Probe3",
-    "d": "Quality Reports — Probe3",
-    "k": [
-      "reports",
-      "reports",
-      "probe3",
-      "users luisk projects luiskr com core tokens strings types base attrs aria values classes reader data docs elements html views ids chars state webgl vendor langs routes input dom queries svg net schema wasm css text primitives paths"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe4.txt",
-    "t": "Probe4",
-    "d": "Quality Reports — Probe4",
-    "k": ["reports", "reports", "probe4", "cov false before after grid true ids onkd object"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/reports/probe5.txt",
-    "t": "Probe5",
-    "d": "Quality Reports — Probe5",
-    "k": [
-      "reports",
-      "reports",
-      "probe5",
-      "key users luisk projects luiskr com experiments docs render tsx before f35 s104 after"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/reports/snyk-report.json",
     "t": "Snyk Report",
     "d": "Quality Reports — Snyk Report",
@@ -126265,7 +124843,7 @@
       "reports",
       "reports",
       "snyk-report",
-      "generatedat scanner totals critical high moderate low info total failseverities exceptions package advisory severity justification review vulnerabilities"
+      "generatedat scanner totals critical high moderate low info total failseverities exceptions package advisory severity justification review vulnerabilities packagename advisoryid title from range fixedin isupgradable ispatchable exploit url"
     ],
     "c": "docs"
   },
@@ -129985,7 +128563,7 @@
       "components",
       "dialogs",
       "lang-dialog",
-      "file lang dialog webgl mounts tears down the canvas widgets one flagwebgl per language option closebuttonwebgl header control close button its live rebuilds swap data flag all onto freshly rendered canvases mounted"
+      "file lang dialog webgl mounts tears down the canvas widgets one flagwebgl per language option closebuttonwebgl header control close button its live rebuilds swap for data flag cancels any flight staggered mount queue spreads shared"
     ],
     "c": "docs"
   },
@@ -130390,7 +128968,7 @@
       "components",
       "home",
       "cardstack",
-      "file cardstack autoplay the deck second countdown per card drawn light filling active border band conic gradient ring masked edge play pause transport only manual control any navigation prev next dots side click committed drag swipe view"
+      "file cardstack autoplay the deck second countdown per card drawn compositor svg stroke dashoffset light along active border and transport button rim play pause only manual control any navigation prev next dots side click committed drag"
     ],
     "c": "docs"
   },
@@ -132108,7 +130686,7 @@
       "public",
       "meta",
       "br",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132189,7 +130767,7 @@
       "public",
       "meta",
       "ca",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132263,7 +130841,7 @@
       "public",
       "meta",
       "cas",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com cas xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com cas xml"
     ],
     "c": "docs"
   },
@@ -132337,7 +130915,7 @@
       "public",
       "meta",
       "de",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132425,7 +131003,7 @@
       "public",
       "meta",
       "es",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132527,7 +131105,7 @@
       "public",
       "meta",
       "fr",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132601,7 +131179,7 @@
       "public",
       "meta",
       "ga",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132675,7 +131253,7 @@
       "public",
       "meta",
       "gl",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132749,7 +131327,7 @@
       "public",
       "meta",
       "gn",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -132823,7 +131401,7 @@
       "public",
       "meta",
       "hrk",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com hrk xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com hrk xml"
     ],
     "c": "docs"
   },
@@ -132897,7 +131475,7 @@
       "public",
       "meta",
       "it",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -133013,7 +131591,7 @@
       "public",
       "meta",
       "nl",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -133101,7 +131679,7 @@
       "public",
       "meta",
       "riv",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com riv xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com riv xml"
     ],
     "c": "docs"
   },
@@ -133122,7 +131700,7 @@
       "robots",
       "public",
       "meta",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml news"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml news"
     ],
     "c": "docs"
   },
@@ -133189,7 +131767,7 @@
       "public",
       "meta",
       "ru",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com xml"
     ],
     "c": "docs"
   },
@@ -133766,7 +132344,7 @@
       "public",
       "meta",
       "tln",
-      "user agent disallow cms admin langs docs content deploy info meta sitemap https luiskr com tln xml"
+      "user agent disallow cms admin langs docs content deploy info meta coverage sitemap https luiskr com tln xml"
     ],
     "c": "docs"
   },
@@ -134587,21 +133165,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/markdown/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "markdown",
-      "name type version license files main types sideeffects"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/media",
     "t": "Media",
     "d": "",
@@ -134732,170 +133295,6 @@
       "wasm",
       "menu-background",
       "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph",
-    "t": "Nav Glyph",
-    "d": "",
-    "k": ["docs", "nav-glyph", "/docs/website/public/wasm/nav-glyph"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph.d.ts",
-    "t": "Luiskr_nav_glyph.d",
-    "d": "Website Module — Luiskr_nav_glyph.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph.d",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "tslint disable eslint one glyph particle system construct once per icon step frame live count stops the loop this and energy are float output buffer pool stride address inside wasm linear memory current activity creates idle emitter kind"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph.js",
-    "t": "Luiskr_nav_glyph",
-    "d": "Website Module — Luiskr_nav_glyph",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "self types luiskr_nav_glyph"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm",
-    "t": "Luiskr_nav_glyph_bg",
-    "d": "Website Module — Luiskr_nav_glyph_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph_bg",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "asm luiskr_nav_glyph_bg __wbg___wbindgen_throw_41e9ee4f547fc59a memory __wbg_glyphfx_free glyphfx_alive glyphfx_data_len glyphfx_data_ptr glyphfx_energy glyphfx_new glyphfx_set_active glyphfx_step __abort_handler __instance_terminated apa"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/luiskr_nav_glyph_bg.wasm.d.ts",
-    "t": "Luiskr_nav_glyph_bg.wasm.d",
-    "d": "Website Module — Luiskr_nav_glyph_bg.wasm.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_nav_glyph_bg.wasm.d",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/nav-glyph/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "nav-glyph",
-      "name type version license files main types sideeffects"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill",
-    "t": "Ring Fill",
-    "d": "",
-    "k": ["docs", "ring-fill", "/docs/website/public/wasm/ring-fill"],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill.d.ts",
-    "t": "Luiskr_ring_fill.d",
-    "d": "Website Module — Luiskr_ring_fill.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill.d",
-      "public",
-      "wasm",
-      "ring-fill",
-      "tslint disable eslint public wasm surface one ring fill canvas per results list frame advance the clock repack draw all tiles param delta seconds returns false once stale lost init device pipeline initial bind group overlay positioned over"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill.js",
-    "t": "Luiskr_ring_fill",
-    "d": "Website Module — Luiskr_ring_fill",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill",
-      "public",
-      "wasm",
-      "ring-fill",
-      "self types luiskr_ring_fill"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm",
-    "t": "Luiskr_ring_fill_bg",
-    "d": "Website Module — Luiskr_ring_fill_bg",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill_bg",
-      "public",
-      "wasm",
-      "ring-fill",
-      "asm luiskr_ring_fill_bg __wbindgen_object_drop_ref __wbindgen_object_clone_ref __wbg_set_a_d2dae9a62946ba86 __wbg_set_b_670dfc0631dcb9c1 __wbg_set_g_ac69babc4a0b2338 __wbg_set_r_ccf9fe3e4d993555 __wbg_set_alpha_b14827cf8b4ac26a"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/luiskr_ring_fill_bg.wasm.d.ts",
-    "t": "Luiskr_ring_fill_bg.wasm.d",
-    "d": "Website Module — Luiskr_ring_fill_bg.wasm.d",
-    "k": [
-      "website",
-      "source",
-      "luiskr_ring_fill_bg.wasm.d",
-      "public",
-      "wasm",
-      "ring-fill",
-      "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/ring-fill/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "ring-fill",
-      "name type version license files main types sideeffects"
     ],
     "c": "docs"
   },
@@ -135041,21 +133440,6 @@
     "c": "docs"
   },
   {
-    "p": "/docs/website/public/wasm/switch-slider/README.md",
-    "t": "Switch Slider",
-    "d": "Website Module — Switch Slider",
-    "k": [
-      "website",
-      "source",
-      "readme",
-      "public",
-      "wasm",
-      "switch-slider",
-      "switch slider preference toggle pill track knob lazy artifact mounts when renders the css webgl fallback text mountwebgpuwidget switch_slider canvas switchslider init gpu mini scaffold uniforms only per frame sdf sphere context pattern ecg"
-    ],
-    "c": "docs"
-  },
-  {
     "p": "/docs/website/public/wasm/switch-slider/luiskr_switch_slider.d.ts",
     "t": "Luiskr_switch_slider.d",
     "d": "Website Module — Luiskr_switch_slider.d",
@@ -135112,21 +133496,6 @@
       "wasm",
       "switch-slider",
       "tslint disable eslint"
-    ],
-    "c": "docs"
-  },
-  {
-    "p": "/docs/website/public/wasm/switch-slider/package.json",
-    "t": "Package",
-    "d": "Website Module — Package",
-    "k": [
-      "website",
-      "source",
-      "package",
-      "public",
-      "wasm",
-      "switch-slider",
-      "name type version license files main types sideeffects"
     ],
     "c": "docs"
   },
