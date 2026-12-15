@@ -21,7 +21,7 @@ import {
 } from '@core/tokens/events/dom.js'
 import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { isPlainClick, viewportWidth } from '@core/utils/dom.js'
-import { holdAutoplay, toggleAutoplay } from './autoplay.js'
+import { syncAutoHold, toggleAutoplay } from './autoplay.js'
 import {
   cardIdxFromEvent,
   closeIndex,
@@ -267,7 +267,9 @@ export function bindEvents(host: CardStack): void {
   // A hidden tab freezes the countdown (banked like a user pause) and
   // resumes it on return — an unseen deck never advances its card.
   host.addScopedListener(document, CLIPBOARD_EVENTS.VISIBILITY_CHANGE, () => {
-    holdAutoplay(host, document.hidden)
+    host._autoTabHidden = document.hidden
+
+    syncAutoHold(host)
   })
 
   // The print adapter's prepare event fires inside beforeprint, ahead of

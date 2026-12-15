@@ -271,7 +271,11 @@ describe('CloseButtonWebGL', () => {
     // Pump frames directly — wall-clock rAF under coverage
     // instrumentation can't be trusted to land 43+ ticks in a fixed
     // window; animate() is one deterministic frame per call.
-    for (let i = 0; i < 80 && clicks.length === 0; i += 1) btn.animate()
+    for (let i = 0; i < 80 && clicks.length === 0; i += 1) {
+      btn._animT = 0
+
+      btn.animate()
+    }
 
     expect(clicks).toHaveLength(1)
     expect(btn._fireOnFill).toBe(false)

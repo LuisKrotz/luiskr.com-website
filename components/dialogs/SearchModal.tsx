@@ -54,6 +54,9 @@ export class SearchModal extends BaseComponent {
   /** CloseButtonWebGL on the header ✕ canvas — liquid-fill, WebGL-first. */
   _closeBtn: CloseButtonWebGL | null = null
 
+  /** Pending rAF handle deferring CloseButtonWebGL shader compile past genieEnter. */
+  _mountRaf = 0
+
   constructor() {
     super(modalStyles)
   }
@@ -94,8 +97,6 @@ export class SearchModal extends BaseComponent {
 
       this.setAttribute(COMMON_ATTRS.OPEN, ATTR_VALUES.TRUE)
 
-      this._mountCloseButton()
-
       // Zoom-from-trigger entrance — reads store.modalOrigin captured by
       // the nav search chip click; falls back to a center zoom.
       genieEnter(this, SEARCH_GENIE_CLASSES)
@@ -103,6 +104,28 @@ export class SearchModal extends BaseComponent {
       const search = this.$(COMPONENT_TAGS.ROUTE_SEARCH) as { focusInput?: () => void } | null
 
       search?.focusInput?.()
+
+      this._cancelMount()
+
+      let wait = 2
+
+      const step = () => {
+        this._mountRaf = 0
+
+        if (!this.isOpen) return
+
+        if (wait > 0) {
+          wait -= 1
+
+          this._mountRaf = requestAnimationFrame(step)
+
+          return
+        }
+
+        this._mountCloseButton()
+      }
+
+      this._mountRaf = requestAnimationFrame(step)
     } else if (!this.isOpen && this.hasAttribute(COMMON_ATTRS.OPEN)) {
       this.removeAttribute(COMMON_ATTRS.OPEN)
 
@@ -115,6 +138,15 @@ export class SearchModal extends BaseComponent {
   /** Releases the WebGL ✕ context with the element. */
   override onDestroy() {
     this._destroyCloseButton()
+  }
+
+  /** Cancels any pending deferred close-button mount frame. */
+  private _cancelMount(): void {
+    if (this._mountRaf) {
+      cancelAnimationFrame(this._mountRaf)
+
+      this._mountRaf = 0
+    }
   }
 
   /** Mounts the liquid-fill ✕ on its live canvas (rebuilds on swap). */
@@ -139,6 +171,8 @@ export class SearchModal extends BaseComponent {
 
   /** Tears the GL context down — close and teardown both release it. */
   private _destroyCloseButton(): void {
+    this._cancelMount()
+
     this._closeBtn?.destroy()
     this._closeBtn = null
   }

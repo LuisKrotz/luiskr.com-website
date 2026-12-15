@@ -423,6 +423,8 @@ export function burnCardTitles(host: CardStack): void {
  * @param held True while the section is off-screen.
  */
 export function holdBurns(host: CardStack, held: boolean): void {
+  if (host._burnHeld === held) return
+
   host._burnHeld = held
 
   if (held) {

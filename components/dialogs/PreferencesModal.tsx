@@ -44,6 +44,7 @@ export class PreferencesModal extends BaseComponent {
   _doneBracketsBtn: HTMLElement | null = null // the button _doneBrackets was mounted on (re-render detection)
   _closing = false // genie-leave in flight — blocks re-entry
   _openedAt = 0 // performance.now() of the open transition — feeds the residual-input guard
+  _mountRaf = 0 // pending staggered WebGL-mount rAF handle
 
   constructor() {
     super(preferencesStyles)
@@ -147,8 +148,8 @@ export class PreferencesModal extends BaseComponent {
 
   /** Mounts the WebGL widgets onto the freshly rendered canvases. */
 
-  _mountWebGLControls(): void {
-    mountWebGLControls(this)
+  _mountWebGLControls(staggered = false): void {
+    mountWebGLControls(this, staggered)
   }
 
   /** Tears down the mounted GL widgets. */
@@ -181,9 +182,9 @@ export class PreferencesModal extends BaseComponent {
 
         this._openedAt = performance.now()
 
-        this._mountWebGLControls()
-
         genieEnter(this)
+
+        this._mountWebGLControls(true)
 
         requestAnimationFrame(() => {
           const backdrop = this.$(`.${PREF_CLASSES.PREF_BACKDROP}`)
@@ -228,7 +229,7 @@ export class PreferencesModal extends BaseComponent {
     this._syncOpenState()
 
     if (this.isOpen) {
-      this._mountWebGLControls()
+      this._mountWebGLControls(true)
     }
   }
 

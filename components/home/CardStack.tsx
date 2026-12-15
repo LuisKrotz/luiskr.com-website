@@ -53,8 +53,7 @@ import {
   toggleIndex,
 } from './cardstack/interactions.js'
 import { onPointerDown, onPointerEnd, onPointerMove } from './cardstack/gestures.js'
-import { armAutoplay, applyAutoChrome, holdAutoplay } from './cardstack/autoplay.js'
-import { holdBurns } from './cardstack/info.js'
+import { armAutoplay, applyAutoChrome, stopAutoplay, syncAutoHold } from './cardstack/autoplay.js'
 import { warmPrintCopy } from './cardstack/print.js'
 import { renderCardStack } from './cardstack/render.js'
 import type { CardStackItem, CardStackTranslations } from './cardstack/types.js'
@@ -121,7 +120,10 @@ export class CardStack extends BaseComponent {
   _autoBank = 0 // elapsed ms banked before the current clock segment (pause/hold carry-over)
   _autoT0 = 0 // performance.now() at the current segment's start — autoElapsed reads against it
   _autoTimer: ReturnType<typeof setTimeout> | null = null // pending autoTick timeout (null = unarmed)
-  _autoRaf = 0 // autoplay progress-paint rAF — writes --card-stack-timer-p on the host each frame while running
+  _autoOffscreen = false // section IntersectionObserver reports off-screen
+  _autoTabHidden = false // document.hidden is true
+  _autoOverlay = false // page-covering overlay/modal/menu is open
+  _autoLap = false // alternating lap parity — swaps the autoplay rim keyframe name each rollover
   _autoIO: IntersectionObserver | null = null // section on/off-screen hold for the countdown
   _burnHeld = false // burn sessions frozen by the section's off-screen hold — spin() leaves them disarmed until holdBurns releases (the in-card title draw-in waits for scroll-in)
   _autoArmed = false // one-shot mount arm — the countdown starts once items exist
@@ -239,6 +241,10 @@ export class CardStack extends BaseComponent {
   override onMounted() {
     bindEvents(this)
 
+    this.subscribe(store)
+
+    this._autoOverlay = Boolean(store.getters.getOverlayOpen?.())
+
     // The covers manifest is boot-idle-deferred — first render emits
     // originals-only <img>s; on arrival the cards rebuild with proven
     // thumb/webp rungs and the browser re-fetches the light variants.
@@ -252,23 +258,40 @@ export class CardStack extends BaseComponent {
 
     // Autoplay's off-screen hold — the countdown banks while the deck
     // scrolls out of view and resumes on re-entry (a user pause stays
-    // paused; holdAutoplay only frees its own hold). The same observer
-    // freezes every burn session: a deck mounted below the fold keeps
-    // its title draw-in banked until the section actually enters the
-    // viewport instead of spending it off-screen.
+    // paused; syncAutoHold combines offscreen/tab-hidden/overlay holds).
+    // The same observer freezes every burn session: a deck mounted below
+    // the fold keeps its title draw-in banked until the section actually
+    // enters the viewport instead of spending it off-screen.
     if (typeof IntersectionObserver !== TYPE_STRINGS.UNDEFINED) {
       this._autoIO = new IntersectionObserver((entries) => {
         const hit = entries[0]
 
         if (!hit) return
 
-        holdAutoplay(this, !hit.isIntersecting)
+        this._autoOffscreen = !hit.isIntersecting
 
-        holdBurns(this, !hit.isIntersecting)
+        syncAutoHold(this)
       })
 
       this._autoIO.observe(this)
     }
+  }
+
+  /**
+   * Store updates — holds autoplay and card burns whenever any
+   * page-covering overlay (lang/preferences/search/nav-menu/expand-modal)
+   * is open, and stops autoplay if reduced motion turns on.
+   */
+  override onStoreUpdate(): void {
+    this._autoOverlay = Boolean(store.getters.getOverlayOpen?.())
+
+    if (store.getters.getReducedMotion?.()) {
+      stopAutoplay(this)
+
+      return
+    }
+
+    syncAutoHold(this)
   }
 
   override onDestroy() {
@@ -356,12 +379,6 @@ export class CardStack extends BaseComponent {
       this._autoTimer = null
     }
 
-    if (this._autoRaf) {
-      cancelAnimationFrame(this._autoRaf)
-
-      this._autoRaf = 0
-    }
-
     this._autoIO?.disconnect()
 
     this._autoIO = null
@@ -369,6 +386,14 @@ export class CardStack extends BaseComponent {
     this._autoOn = false
 
     this._autoArmed = false
+
+    this._autoOffscreen = false
+
+    this._autoTabHidden = false
+
+    this._autoOverlay = false
+
+    this._autoLap = false
   }
 
   /** Re-caches card nodes + re-measures after every render, then republishes
@@ -441,6 +466,8 @@ export class CardStack extends BaseComponent {
 
         if (!document.documentElement.classList.contains(STATE_CLASSES.REDUCED_MOTION)) {
           armAutoplay(this)
+
+          syncAutoHold(this)
         }
       }
     }

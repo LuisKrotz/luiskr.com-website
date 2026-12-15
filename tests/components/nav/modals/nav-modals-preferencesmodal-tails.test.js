@@ -4,6 +4,7 @@
  */
 import { describe, test, expect, beforeEach, afterEach, jest } from '@jest/globals'
 import { PreferencesModal } from '@website/components/dialogs/PreferencesModal.js'
+import { mountWebGLControls as mountPrefWebGLControls } from '@website/components/dialogs/preferences/webgl.js'
 import { KEYS, SWITCH_TYPES, THEME } from '@core/constants.js'
 import { TEST_PROJECTS, TEST_TEXT, mount } from '@tests/fixtures/test-constants.js'
 import store from '@core/store.js'
@@ -274,6 +275,75 @@ describe('PreferencesModal tails', () => {
     expect(close).toHaveBeenCalledTimes(1)
 
     close.mockRestore()
+  })
+
+  test('staggered WebGL mount queues frames, cancels on close, and aborts when closed mid-queue', () => {
+    const realRaf = globalThis.requestAnimationFrame
+    const realCancel = globalThis.cancelAnimationFrame
+    const queue = []
+
+    globalThis.requestAnimationFrame = jest.fn((cb) => {
+      queue.push(cb)
+
+      return queue.length
+    })
+    globalThis.cancelAnimationFrame = jest.fn()
+
+    try {
+      openModal()
+
+      // Clear any previous state and run full staggered queue step-by-step.
+      modalEl._destroyWebGLControls()
+      queue.length = 0
+      globalThis.cancelAnimationFrame.mockClear()
+
+      modalEl._mountWebGLControls(true)
+      expect(modalEl._mountRaf).not.toBe(0)
+
+      // Calling staggered mount again cancels the earlier pending frame.
+      modalEl._mountWebGLControls(true)
+      expect(globalThis.cancelAnimationFrame).toHaveBeenCalled()
+
+      // Step through every queued rAF until all controls mount.
+      let guard = 0
+      while (queue.length && guard++ < 20) queue.shift()()
+
+      expect(modalEl._mountRaf).toBe(0)
+      expect(modalEl._closeBtn).not.toBeNull()
+
+      // Stale done-brackets button triggers teardown before re-mounting; also fire close callback.
+      const staleBracketDestroy = jest.fn()
+
+      modalEl._doneBrackets = staleBracketDestroy
+      modalEl._doneBracketsBtn = document.createElement(HTML_TAGS.BUTTON)
+      modalEl._mountWebGLControls()
+      expect(staleBracketDestroy).toHaveBeenCalled()
+      modalEl._closeBtn.onClickAction?.()
+      mountPrefWebGLControls(modalEl)
+      openModal()
+
+      // Closing mid-queue aborts cleanly on the next rAF callback.
+      modalEl._destroyWebGLControls()
+      queue.length = 0
+      modalEl._mountWebGLControls(true)
+      store.commit(MODAL_MUTATIONS.TOGGLE_PREFERENCES_MODAL, false)
+      queue.length = 0
+
+      // Force an orphaned callback reaching step() while !host.isOpen.
+      store.commit(MODAL_MUTATIONS.TOGGLE_PREFERENCES_MODAL, true)
+      modalEl._destroyWebGLControls()
+      queue.length = 0
+      modalEl._mountWebGLControls(true)
+      const prevGetter = store.getters.getPreferencesOpen
+
+      store.getters.getPreferencesOpen = () => false
+      queue.shift()()
+      expect(modalEl._closeBtn).toBeNull()
+      store.getters.getPreferencesOpen = prevGetter
+    } finally {
+      globalThis.requestAnimationFrame = realRaf
+      globalThis.cancelAnimationFrame = realCancel
+    }
   })
 
   test('customElements re-evaluation skips re-registration', async () => {

@@ -29,6 +29,7 @@ import {
   onPointerEnd,
 } from '@website/components/home/cardstack/gestures.js'
 import {
+  applyAutoChrome,
   armAutoplay,
   holdAutoplay,
   stopAutoplay,
@@ -67,7 +68,8 @@ import {
 } from '@core/tokens/events/dom.js'
 import { PRINT_CLASSES } from '@core/tokens/classes/print.js'
 import { preparePrint, restorePrint } from '@website/components/home/cardstack/print.js'
-import { PREF_MUTATIONS } from '@core/tokens/events/mutations.js'
+import { MODAL_MUTATIONS, PREF_MUTATIONS } from '@core/tokens/events/mutations.js'
+import { CHAR_STRINGS } from '@core/tokens/strings/chars.js'
 import { resetViewportCache } from '@core/utils/dom.js'
 import store from '@core/store.js'
 import router from '@core/router/router.js'
@@ -1618,28 +1620,28 @@ describe('render tails — phone viewport', () => {
 
 // ─── autoplay tails — the countdown clock + the progress paint ───────────────
 describe('autoplay tails', () => {
-  test('the countdown paint writes --card-stack-timer-p on the host and a hold freezes it', async () => {
+  test('the countdown paint writes --card-stack-timer-delay on the section and a hold freezes it', async () => {
     const el = await mountItems([item(0), item(1)])
     el._tier = FAN_TIER // the countdown only arms on desktop fan tiers
+    const section = el.shadowRoot.querySelector(SEL.CARD_STACK)
 
-    // Off — the clock reads zero and the var is absent.
+    // Off — the clock reads zero and the delay var is absent.
     expect(autoElapsed(el)).toBe(0)
-    expect(el.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_P)).toBe(
+    expect(section.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_DELAY)).toBe(
       ATTR_VALUES.EMPTY
     )
 
     armAutoplay(el)
 
-    // Armed — the paint rAF runs and the host carries a live progress
-    // value both rings read through shadow inheritance.
+    // Armed — the section carries the compositor animation classes and
+    // negative delay so both SVG rings track the banked clock in CSS.
     expect(el._autoOn).toBe(true)
-    expect(el._autoRaf).not.toBe(0)
-    expect(el.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_P)).not.toBe(
-      ATTR_VALUES.EMPTY
+    expect(section.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_DELAY)).toBe(
+      `${CHAR_STRINGS.DASH}0${CHAR_STRINGS.MS}`
     )
-    expect(el.shadowRoot.querySelector(SEL.CARD_STACK).classList.contains(C.CARD_STACK_AUTO)).toBe(
-      true
-    )
+    expect(section.classList.contains(C.CARD_STACK_AUTO)).toBe(true)
+    expect(section.classList.contains(C.CARD_STACK_AUTO_PAUSED)).toBe(false)
+    expect(section.classList.contains(C.CARD_STACK_AUTO_LAP)).toBe(false)
 
     // An over-lap bank clamps the clock at the lap's end.
     el._autoBank = CARD_STACK_LAYOUT.AUTOPLAY_MS + 1
@@ -1648,26 +1650,42 @@ describe('autoplay tails', () => {
     holdAutoplay(el, true)
     holdAutoplay(el, true) // same-state call no-ops before the flag write
 
-    // Held — the writer loop is cancelled and one frozen write holds the
-    // fill mid-lap (the paused paint is the same gradient, unmoving).
+    // Held — the section marks --auto-paused so CSS pauses the SVG stroke
+    // mid-lap with zero per-frame JS writes.
     expect(el._autoHeld).toBe(true)
-    expect(el._autoRaf).toBe(0)
-    expect(el.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_P)).not.toBe(
-      ATTR_VALUES.EMPTY
-    )
+    expect(section.classList.contains(C.CARD_STACK_AUTO_PAUSED)).toBe(true)
 
     holdAutoplay(el, false)
 
-    // Released — the writer resumes (the banked clock keeps going).
+    // Released — --auto-paused clears and the banked clock resumes.
     expect(el._autoHeld).toBe(false)
-    expect(el._autoRaf).not.toBe(0)
+    expect(section.classList.contains(C.CARD_STACK_AUTO_PAUSED)).toBe(false)
 
+    // Identical holdBurns state early-returns cleanly without re-burning.
+    holdBurns(el, false)
+
+    // Missing section element no-ops cleanly in applyAutoChrome.
+    applyAutoChrome(new CardStack())
+
+    // Store updates combine overlay and reduced-motion holds/stops.
+    store.commit(MODAL_MUTATIONS.TOGGLE_PREFERENCES_MODAL, true)
+    expect(el._autoOverlay).toBe(true)
+    expect(el._autoHeld).toBe(true)
+
+    store.commit(MODAL_MUTATIONS.TOGGLE_PREFERENCES_MODAL, false)
+    expect(el._autoOverlay).toBe(false)
+    expect(el._autoHeld).toBe(false)
+
+    store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, true)
+    expect(el._autoOn).toBe(false)
+    store.commit(PREF_MUTATIONS.SET_REDUCED_MOTION, false)
+
+    armAutoplay(el)
     stopAutoplay(el)
 
     // Stopped — the var comes off entirely so the rings render nothing.
     expect(el._autoOn).toBe(false)
-    expect(el._autoRaf).toBe(0)
-    expect(el.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_P)).toBe(
+    expect(section.style.getPropertyValue(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_DELAY)).toBe(
       ATTR_VALUES.EMPTY
     )
   })
@@ -1675,19 +1693,21 @@ describe('autoplay tails', () => {
   test('the transport toggle pauses and resumes the banked countdown', async () => {
     const el = await mountItems([item(0)])
     el._tier = FAN_TIER
+    const section = el.shadowRoot.querySelector(SEL.CARD_STACK)
 
     toggleAutoplay(el) // off → a fresh arm on the current card
     expect(el._autoOn).toBe(true)
     expect(el._autoPaused).toBe(false)
+    expect(section.classList.contains(C.CARD_STACK_AUTO_PAUSED)).toBe(false)
 
     toggleAutoplay(el) // running → pause (the in-flight span banks)
     expect(el._autoPaused).toBe(true)
     expect(el._autoTimer).toBe(null)
-    expect(el._autoRaf).toBe(0)
+    expect(section.classList.contains(C.CARD_STACK_AUTO_PAUSED)).toBe(true)
 
     toggleAutoplay(el) // paused → resume from the frozen point
     expect(el._autoPaused).toBe(false)
-    expect(el._autoRaf).not.toBe(0)
+    expect(section.classList.contains(C.CARD_STACK_AUTO_PAUSED)).toBe(false)
 
     stopAutoplay(el)
     stopAutoplay(el) // already stopped — the early-return arm
@@ -1700,11 +1720,16 @@ describe('autoplay tails', () => {
     jest.useFakeTimers()
 
     try {
-      // A live tick advances the fan one card and re-arms the countdown.
+      // A live tick advances the fan one card, flips the lap modifier, and
+      // re-arms the countdown.
       armAutoplay(el)
       jest.advanceTimersByTime(CARD_STACK_LAYOUT.AUTOPLAY_MS + 1)
       expect(el.activeIdx).toBe(1)
       expect(el._autoOn).toBe(true)
+      expect(el._autoLap).toBe(true)
+      expect(
+        el.shadowRoot.querySelector(SEL.CARD_STACK).classList.contains(C.CARD_STACK_AUTO_LAP)
+      ).toBe(true)
 
       // The guard's arms — a timeout that outlives its countdown state
       // (stopped/paused/held flags set after the clock armed) fires the
@@ -1816,20 +1841,18 @@ describe('autoplay tails', () => {
     expect(el._autoArmed).toBe(false)
   })
 
-  test('onDestroy cancels a live autoplay paint frame and drops the observer', async () => {
+  test('onDestroy resets autoplay flags and drops the observer', async () => {
     const el = await mountItems([item(0), item(1)])
     el._tier = FAN_TIER
 
     armAutoplay(el)
 
-    // Force both drain surfaces live — a running paint frame plus the
-    // pending tick — so onDestroy's cancel/clear branches all execute.
-    el._autoRaf = 4242
     el._autoIO = { disconnect: jest.fn() }
+    el._autoLap = true
 
     el.onDestroy()
 
-    expect(el._autoRaf).toBe(0)
+    expect(el._autoLap).toBe(false)
     expect(el._autoIO).toBeNull()
     expect(el._autoOn).toBe(false)
     expect(el._autoArmed).toBe(false)

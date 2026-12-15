@@ -4,6 +4,7 @@
  */
 import { describe, test, expect, beforeEach, afterEach, jest } from '@jest/globals'
 import { LangDialog } from '@website/components/dialogs/LangDialog.js'
+import { mountWebGLControls } from '@website/components/dialogs/lang-dialog/webgl.js'
 import { KEYS, LOCALES, ROUTE_NAMES } from '@core/constants.js'
 import { TEST_PROJECTS, mount } from '@tests/fixtures/test-constants.js'
 import store from '@core/store.js'
@@ -350,6 +351,143 @@ describe('LangDialog tails', () => {
     expect(close).toHaveBeenCalledTimes(1)
 
     close.mockRestore()
+  })
+
+  test('grid ResizeObserver resyncs follower on resize and drains on close/destroy', () => {
+    let gridCb = null
+    const observe = jest.fn()
+    const disconnect = jest.fn()
+    const realRO = globalThis.ResizeObserver
+    const realRaf = globalThis.requestAnimationFrame
+    const realCancel = globalThis.cancelAnimationFrame
+
+    // 1. Missing ResizeObserver arm returns cleanly.
+    globalThis.ResizeObserver = undefined
+    langEl.open = true
+    expect(langEl._gridRO).toBeNull()
+
+    // 2. Active ResizeObserver schedules coalesced rAF and handles target/follower arms.
+    globalThis.ResizeObserver = jest.fn((cb) => ({
+      observe: (target) => {
+        observe(target)
+        if (target?.classList?.contains(PREF_CLASSES.PREF_OPTIONS)) gridCb = cb
+      },
+      disconnect,
+    }))
+
+    const rafQueue = []
+    globalThis.requestAnimationFrame = jest.fn((cb) => {
+      rafQueue.push(cb)
+
+      return rafQueue.length
+    })
+    globalThis.cancelAnimationFrame = jest.fn()
+
+    langEl.open = false
+    langEl._gridEl = null
+    langEl.open = true
+    langEl._updateDom() // second open pass hits grid === host._gridEl early return
+    expect(observe).toHaveBeenCalled()
+    expect(gridCb).toBeTruthy()
+
+    const follower = langEl.shadowRoot.querySelector(`.${LANG_CLASSES.LANG_GLASS_FOLLOWER}`)
+    const activeBtn = langEl.shadowRoot.querySelector(
+      `.${PREF_CLASSES.PREF_OPTION_BTN}.${STATE_CLASSES.ACTIVE}`
+    )
+
+    // Drain initial bindEvents rAFs so only observer rAFs remain.
+    rafQueue.length = 0
+
+    // Coalesced RO triggers (second while _gridRaf is non-zero returns early).
+    gridCb()
+    gridCb()
+    expect(rafQueue.length).toBe(1)
+
+    // Run observer rAF with zero offsetWidth (skips moveFollower), then non-zero offsetWidth.
+    Object.defineProperty(activeBtn, 'offsetWidth', { value: 0, configurable: true })
+    rafQueue.shift()()
+
+    Object.defineProperty(activeBtn, 'offsetWidth', { value: 98, configurable: true })
+    gridCb()
+    rafQueue.shift()()
+    expect(follower.style.opacity).toBe('1')
+
+    // Missing follower branch inside rAF callback.
+    follower.remove()
+    gridCb()
+    rafQueue.shift()()
+
+    // Close with pending _gridRaf hits cancelAnimationFrame branch in syncOpenState.
+    gridCb()
+    langEl.open = false
+    langEl._syncOpenState()
+    expect(globalThis.cancelAnimationFrame).toHaveBeenCalled()
+    expect(disconnect).toHaveBeenCalled()
+
+    // onDestroy with live _gridRO and pending _gridRaf drains both cleanly.
+    langEl._gridRO = { disconnect }
+    langEl._gridRaf = 77
+    langEl.onDestroy()
+    expect(globalThis.cancelAnimationFrame).toHaveBeenCalledWith(77)
+    expect(langEl._gridRaf).toBe(0)
+
+    globalThis.ResizeObserver = realRO
+    globalThis.requestAnimationFrame = realRaf
+    globalThis.cancelAnimationFrame = realCancel
+  })
+
+  test('staggered WebGL mount batches flags across frames and cancels on close', () => {
+    const realRaf = globalThis.requestAnimationFrame
+    const realCancel = globalThis.cancelAnimationFrame
+    const queue = []
+
+    globalThis.requestAnimationFrame = jest.fn((cb) => {
+      queue.push(cb)
+
+      return queue.length
+    })
+    globalThis.cancelAnimationFrame = jest.fn()
+
+    try {
+      langEl.open = true
+      langEl._destroyWebGLControls()
+      queue.length = 0
+      globalThis.cancelAnimationFrame.mockClear()
+
+      langEl._mountWebGLControls(true)
+      expect(langEl._mountRaf).not.toBe(0)
+
+      // Re-arming cancels the earlier pending frame.
+      langEl._mountWebGLControls(true)
+      expect(globalThis.cancelAnimationFrame).toHaveBeenCalled()
+
+      let guard = 0
+      while (queue.length && guard++ < 20) queue.shift()()
+
+      expect(langEl._mountRaf).toBe(0)
+      expect(langEl._closeBtn).not.toBeNull()
+      expect(Object.keys(langEl._flags).length).toBeGreaterThanOrEqual(4)
+
+      // Direct default-arg call (staggered = false) & close action callback.
+      mountWebGLControls(langEl)
+      langEl._closeBtn.onClickAction?.()
+      langEl.open = true
+
+      // Closing mid-queue makes the queued step early-return cleanly.
+      langEl._destroyWebGLControls()
+      queue.length = 0
+      langEl._mountWebGLControls(true)
+      langEl._isOpen = false
+      const prevGetter = store.getters.getLangDialogOpen
+      store.getters.getLangDialogOpen = () => false
+
+      queue.shift()()
+      expect(langEl._closeBtn).toBeNull()
+      store.getters.getLangDialogOpen = prevGetter
+    } finally {
+      globalThis.requestAnimationFrame = realRaf
+      globalThis.cancelAnimationFrame = realCancel
+    }
   })
 
   test('customElements re-evaluation skips re-registration', async () => {

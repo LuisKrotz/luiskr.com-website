@@ -61,37 +61,42 @@ function mountThemeSlider(host: PreferencesModal): void {
   }
 }
 
+/** Mounts one SwitchWebGL for a `data-switch` canvas. */
+function mountSwitch(host: PreferencesModal, canvas: HTMLCanvasElement): void {
+  const switches = (host._switches ??= {})
+
+  const type = canvas.getAttribute(DATA_ATTRS.DATA_SWITCH)
+
+  if (!type) return
+
+  const active = switchActive(host, type)
+
+  const existing = switches[type]
+
+  if (existing && existing.canvas !== canvas) {
+    existing.destroy()
+
+    delete switches[type]
+  }
+
+  if (!switches[type]) {
+    applyAnimationDesc(canvas, ANIMATION_IDS.SWITCH_SLIDER)
+
+    switches[type] = new SwitchWebGL(canvas, type, active, () => commitSwitch(type))
+
+    switches[type].setReducedMotion(store.getters.getReducedMotion())
+  }
+}
+
 /** Mounts one SwitchWebGL per `data-switch` canvas. */
 function mountSwitches(host: PreferencesModal): void {
   if (!host._switches) {
     host._switches = {}
   }
 
-  const switches = host._switches
-
   const switchCanvases = host.$$<HTMLCanvasElement>(`.${PREF_CLASSES.PREF_SWITCH_CANVAS}`)
 
-  switchCanvases.forEach((canvas) => {
-    const type = canvas.getAttribute(DATA_ATTRS.DATA_SWITCH)
-
-    if (!type) return
-
-    const active = switchActive(host, type)
-
-    const existing = switches[type]
-
-    if (existing && existing.canvas !== canvas) {
-      existing.destroy()
-
-      delete switches[type]
-    }
-
-    if (!switches[type]) {
-      applyAnimationDesc(canvas, ANIMATION_IDS.SWITCH_SLIDER)
-
-      switches[type] = new SwitchWebGL(canvas, type, active, () => commitSwitch(type))
-    }
-  })
+  switchCanvases.forEach((canvas) => mountSwitch(host, canvas))
 }
 
 /** Mounts the header close button on its live canvas. */
@@ -142,11 +147,88 @@ function mountDoneBrackets(host: PreferencesModal): void {
   }
 }
 
-/** Mounts all WebGL widgets onto the freshly rendered canvases. */
-export function mountWebGLControls(host: PreferencesModal): void {
+/** Cancels any in-flight staggered WebGL mount queue. */
+export function cancelWebGLMount(host: PreferencesModal): void {
+  if (host._mountRaf) {
+    cancelAnimationFrame(host._mountRaf)
+
+    host._mountRaf = 0
+  }
+}
+
+/**
+ * Staggers WebGL widget creation (1 context compile per animation frame)
+ * so opening <preferences-modal> starts its genie entrance without a
+ * ~100–290ms synchronous shader-compilation stall.
+ */
+function scheduleWebGLMount(host: PreferencesModal): void {
+  cancelWebGLMount(host)
+
+  const switchCanvases = host.$$<HTMLCanvasElement>(`.${PREF_CLASSES.PREF_SWITCH_CANVAS}`)
+
+  const isReduced = store.getters.getReducedMotion()
+
+  const steps: Array<() => void> = [
+    () => {
+      mountCloseButton(host)
+
+      host._closeBtn?.setReducedMotion(isReduced)
+    },
+    () => {
+      mountThemeSlider(host)
+
+      host._themeSlider?.setReducedMotion(isReduced)
+    },
+    ...switchCanvases.map((canvas) => () => mountSwitch(host, canvas)),
+    () => mountDoneBrackets(host),
+  ]
+
+  let idx = 0
+
+  let wait = 2
+
+  const step = () => {
+    host._mountRaf = 0
+
+    if (!host.isOpen) return
+
+    if (wait > 0) {
+      wait -= 1
+
+      host._mountRaf = requestAnimationFrame(step)
+
+      return
+    }
+
+    steps[idx]()
+
+    idx += 1
+
+    if (idx < steps.length) {
+      host._mountRaf = requestAnimationFrame(step)
+    }
+  }
+
+  host._mountRaf = requestAnimationFrame(step)
+}
+
+/**
+ * Mounts WebGL widgets onto the freshly rendered canvases. Pass
+ * `staggered = true` on interactive opens so contexts compile across rAF
+ * frames after the genie entrance kicks off.
+ */
+export function mountWebGLControls(host: PreferencesModal, staggered = false): void {
   if (!host.isOpen) return
 
   if (typeof window === TYPE_STRINGS.UNDEFINED) return
+
+  if (staggered) {
+    scheduleWebGLMount(host)
+
+    return
+  }
+
+  cancelWebGLMount(host)
 
   mountThemeSlider(host)
 
@@ -157,8 +239,10 @@ export function mountWebGLControls(host: PreferencesModal): void {
   mountDoneBrackets(host)
 }
 
-/** Tears down the mounted GL widgets. */
+/** Tears down the mounted GL widgets and cancels any pending mount queue. */
 export function destroyWebGLControls(host: PreferencesModal): void {
+  cancelWebGLMount(host)
+
   if (host._themeSlider) {
     host._themeSlider.destroy()
 

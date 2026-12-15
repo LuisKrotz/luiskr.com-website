@@ -19,6 +19,18 @@ export function syncOpenState(host: LangDialog): void {
 
     host.classList.remove(STATE_CLASSES.IS_OPEN)
 
+    host._gridRO?.disconnect()
+
+    host._gridRO = null
+
+    host._gridEl = null
+
+    if (host._gridRaf) {
+      cancelAnimationFrame(host._gridRaf)
+
+      host._gridRaf = 0
+    }
+
     destroyWebGLControls(host)
   }
 }

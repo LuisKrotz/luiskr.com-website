@@ -295,15 +295,21 @@ describe('MenuBackgroundWebGL tails', () => {
       bg._handleResize()
 
       // zero-size parent → viewport fallback (never a degenerate 0×0 buffer)
-      expect(bg.width).toBe(Math.min(Math.round(window.innerWidth * 2), 3072))
+      expect(bg.width).toBe(Math.min(Math.round(window.innerWidth), 1920))
 
-      // laid-out parent → rect × dpr arm
+      // laid-out parent → rect × dpr (dpr=0 falls back to 1, capped at 2)
       c.getBoundingClientRect = () => ({ width: 40, height: 30 })
 
       bg._handleResize()
 
-      expect(bg.width).toBe(Math.round(40 * 2))
-      expect(bg.height).toBe(Math.round(30 * 2))
+      expect(bg.width).toBe(40)
+      expect(bg.height).toBe(30)
+
+      Object.defineProperty(window, 'devicePixelRatio', { value: 4, configurable: true })
+      bg._handleResize()
+
+      expect(bg.width).toBe(80)
+      expect(bg.height).toBe(60)
     } finally {
       Object.defineProperty(window, 'devicePixelRatio', { value: prevDpr, configurable: true })
     }

@@ -39,6 +39,10 @@ export class LangDialog extends BaseComponent {
   _wasOpen = false // previous isOpen — detects the open transition for genie-enter
   _subscribedToStore = false // store subscription landed — setter skips manual sync
   _openedAt = 0 // performance.now() of the open transition — feeds the residual-input guard
+  _gridRO: ResizeObserver | null = null // watches the options grid to keep .lang-glass-follower aligned
+  _gridEl: Element | null = null // grid element _gridRO currently observes
+  _gridRaf = 0 // pending rAF-deferred follower reposition from _gridRO
+  _mountRaf = 0 // pending staggered WebGL-mount rAF handle
 
   constructor() {
     super(preferencesStyles)
@@ -97,8 +101,8 @@ export class LangDialog extends BaseComponent {
 
   /** Mounts FlagWebGL widgets onto each language option + the close control. */
 
-  _mountWebGLControls(): void {
-    mountWebGLControls(this)
+  _mountWebGLControls(staggered = false): void {
+    mountWebGLControls(this, staggered)
   }
 
   /** Tears down the mounted flag/close GL widgets. */
@@ -109,6 +113,18 @@ export class LangDialog extends BaseComponent {
 
   override onDestroy() {
     this._destroyWebGLControls()
+
+    this._gridRO?.disconnect()
+
+    this._gridRO = null
+
+    this._gridEl = null
+
+    if (this._gridRaf) {
+      cancelAnimationFrame(this._gridRaf)
+
+      this._gridRaf = 0
+    }
   }
 
   override onStoreUpdate() {
@@ -129,13 +145,13 @@ export class LangDialog extends BaseComponent {
     this._bindEvents()
 
     if (this.isOpen) {
-      this._mountWebGLControls()
-
       if (justOpened) {
         this._openedAt = performance.now()
 
         genieEnter(this)
       }
+
+      this._mountWebGLControls(true)
 
       const isReduced = store.getters.getReducedMotion()
 
@@ -157,7 +173,7 @@ export class LangDialog extends BaseComponent {
     this._bindEvents()
 
     if (this.isOpen) {
-      this._mountWebGLControls()
+      this._mountWebGLControls(true)
     }
   }
 

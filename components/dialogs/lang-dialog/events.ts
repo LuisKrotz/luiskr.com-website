@@ -142,6 +142,45 @@ function bindWindowDismissal(host: LangDialog): void {
 }
 
 /**
+ * Watches the options grid box so any post-paint size change (canvas
+ * fallback swap, font load, viewport resize) keeps the glass follower
+ * aligned with the active/hovered tile.
+ */
+function observeGridResize(host: LangDialog): void {
+  if (typeof ResizeObserver === TYPE_STRINGS.UNDEFINED) return
+
+  const grid = host.$(GRID_SEL)
+
+  if (!grid || grid === host._gridEl) return
+
+  host._gridRO?.disconnect()
+
+  host._gridEl = grid
+
+  host._gridRO = new ResizeObserver(() => {
+    if (host._gridRaf) return
+
+    host._gridRaf = requestAnimationFrame(() => {
+      host._gridRaf = 0
+
+      const follower = host.$(`.${LANG_CLASSES.LANG_GLASS_FOLLOWER}`)
+
+      if (!follower) return
+
+      const target =
+        host.$(`.${PREF_CLASSES.PREF_OPTION_BTN}:hover`) ||
+        host.$(`.${PREF_CLASSES.PREF_OPTION_BTN}.${STATE_CLASSES.ACTIVE}`)
+
+      if (target && (target as HTMLElement).offsetWidth > 0) {
+        moveFollower(follower, target as HTMLElement)
+      }
+    })
+  })
+
+  host._gridRO.observe(grid)
+}
+
+/**
  * Repositions the follower after each open/re-render and binds the
  * once-only window + delegated listeners. Option/backdrop/close clicks
  * are JSX `onClick` props on the rendered buttons — duplicating them
@@ -151,6 +190,8 @@ export function bindEvents(host: LangDialog): void {
   if (!host.isOpen) return
 
   bindWindowDismissal(host)
+
+  observeGridResize(host)
 
   const follower = host.$(`.${LANG_CLASSES.LANG_GLASS_FOLLOWER}`)
 

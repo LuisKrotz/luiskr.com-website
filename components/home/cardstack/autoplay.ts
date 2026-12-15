@@ -1,15 +1,13 @@
 /**
  * @file cardstack/autoplay.ts — the deck's autoplay: a 10-second
- * countdown per card drawn as a light filling the active card's
- * border band (a conic-gradient ring masked to the card edge). The
+ * countdown per card drawn as a compositor SVG stroke-dashoffset light
+ * along the active card's border and the transport button's rim. The
  * play/pause transport is the only manual control: any navigation —
  * prev/next/dots, side-card click, a committed drag/swipe, the
  * view-all index — kills autoplay entirely (the light hides) until
- * the user re-arms it. The section's IntersectionObserver holds the
- * countdown off-screen (and tab-hidden holds it the same way) so a
- * scrolled-away deck never advances unseen; the banked clock and the
- * JS-written progress var freeze/resume together so they never drift
- * apart.
+ * the user re-arms it. Off-screen visibility, tab-hidden state, and
+ * open page overlays all hold the countdown via syncAutoHold() so an
+ * unseen or covered deck never burns frames or advances behind a modal.
  */
 
 import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
@@ -19,16 +17,17 @@ import { CARD_STACK_SELECTORS } from '@core/tokens/selectors/card-stack.js'
 import { CARD_STACK_CSS_PROPS } from '@core/tokens/css/card-stack.js'
 import { CARD_STACK_LAYOUT } from '@core/tokens/motion/card-stack.js'
 import { goTo } from './interactions.js'
+import { holdBurns } from './info.js'
 import { autoElapsed } from './timer.js'
 import type { CardStack } from '../CardStack.js'
 
 /**
  * Publishes the countdown state to the DOM: the section's --auto /
- * --auto-paused modifiers drive the border light's visibility and
- * freeze, and the transport button's --armed class + aria-label swap
- * the pause-bars/play-triangle glyph so it always shows the action it
- * performs. Imperative (no re-render) — same contract as
- * applyIndexState.
+ * --auto-paused / --auto-lap modifiers drive the SVG border light's
+ * visibility, freeze, and lap-rollover restart, --card-stack-timer-delay
+ * syncs the CSS stroke animation with the banked clock on arm/resume/lap
+ * edges (zero per-frame JS writes), and the transport button's --armed
+ * class + aria-label swap the pause-bars/play-triangle glyph.
  * @param host The CardStack element.
  */
 export function applyAutoChrome(host: CardStack): void {
@@ -41,6 +40,19 @@ export function applyAutoChrome(host: CardStack): void {
     host._autoOn && (host._autoPaused || host._autoHeld)
   )
 
+  section?.classList.toggle(CARD_STACK_CLASSES.CARD_STACK_AUTO_LAP, host._autoOn && host._autoLap)
+
+  if (section) {
+    if (host._autoOn) {
+      section.style.setProperty(
+        CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_DELAY,
+        `${CHAR_STRINGS.DASH}${Math.round(host._autoBank)}${CHAR_STRINGS.MS}`
+      )
+    } else {
+      section.style.removeProperty(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_DELAY)
+    }
+  }
+
   const btn = host.$(CARD_STACK_SELECTORS.CARD_STACK_AUTOPLAY)
 
   const running = host._autoOn && !host._autoPaused
@@ -48,53 +60,18 @@ export function applyAutoChrome(host: CardStack): void {
   btn?.classList.toggle(CARD_STACK_CLASSES.CARD_STACK_AUTOPLAY_ARMED, running)
 
   btn?.setAttribute(ARIA_ATTRS.ARIA_LABEL, running ? host._t.autoplayPause : host._t.autoplayPlay)
-
-  paintAutoProgress(host)
 }
 
 /**
- * The DOM rings' progress writer — --card-stack-timer-p on the HOST's
- * inline style inherits through the shadow boundary into the active
- * card's conic-gradient border band and the transport's rim ring, so
- * one write drives both lights off the same banked clock. A rAF loop
- * repaints while the countdown runs (@property + keyframe animation is
- * unusable — registered custom properties don't interpolate inside a
- * shadow-adopted sheet, so the gradient stop must be written, not
- * animated). Paused/held writes once and freezes; stopped removes the
- * property entirely.
+ * Combines the three independent hold causes (offscreen IO, hidden tab,
+ * open page overlay) so releasing one cause never unfreezes autoplay or
+ * card burns while another hold cause is still active.
  * @param host The CardStack element.
  */
-function paintAutoProgress(host: CardStack): void {
-  if (host._autoRaf) {
-    cancelAnimationFrame(host._autoRaf)
+export function syncAutoHold(host: CardStack): void {
+  holdAutoplay(host, host._autoOffscreen || host._autoTabHidden || host._autoOverlay)
 
-    host._autoRaf = 0
-  }
-
-  const write = () => {
-    const p = Math.min(autoElapsed(host) / CARD_STACK_LAYOUT.AUTOPLAY_MS, 1) * 100
-
-    host.style.setProperty(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_P, `${p}${CHAR_STRINGS.PERCENT}`)
-  }
-
-  if (host._autoOn) {
-    // The current state paints synchronously — a fresh arm shows 0%
-    // this frame rather than one rAF late; paused/held freezes the
-    // banked position.
-    write()
-  } else {
-    host.style.removeProperty(CARD_STACK_CSS_PROPS.CARD_STACK_TIMER_P)
-  }
-
-  if (host._autoOn && !host._autoPaused && !host._autoHeld) {
-    const frame = () => {
-      write()
-
-      host._autoRaf = requestAnimationFrame(frame)
-    }
-
-    host._autoRaf = requestAnimationFrame(frame)
-  }
+  holdBurns(host, host._autoOffscreen || host._autoOverlay)
 }
 
 /**
@@ -161,11 +138,15 @@ function autoTick(host: CardStack): void {
 
   host._autoBank = 0
 
+  host._autoLap = !host._autoLap
+
   goTo(host, host.activeIdx + 1)
 
   // goTo can't flip _autoOn — stopAutoplay only runs inside measure()
   // (resize), which the goTo path never invokes.
   restartClock(host)
+
+  applyAutoChrome(host)
 }
 
 /**

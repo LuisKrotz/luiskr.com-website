@@ -154,6 +154,7 @@ describe('SearchModal element', () => {
 
   test('_mountCloseButton keeps the live instance for the same canvas', () => {
     el.open = true
+    el._mountCloseButton()
 
     const btn = el._closeBtn
 
@@ -164,6 +165,7 @@ describe('SearchModal element', () => {
 
   test('_mountCloseButton rebuilds on a swapped canvas', () => {
     el.open = true
+    el._mountCloseButton()
 
     const btn = el._closeBtn
     const spy = jest.spyOn(btn, 'destroy')
@@ -180,6 +182,59 @@ describe('SearchModal element', () => {
     expect(el._closeBtn.canvas).toBe(neoCanvas)
 
     spy.mockRestore()
+  })
+
+  test('deferred rAF close-button mount runs when open and cancels on close/destroy', () => {
+    const realRaf = globalThis.requestAnimationFrame
+    const realCancel = globalThis.cancelAnimationFrame
+    const queue = []
+
+    globalThis.requestAnimationFrame = jest.fn((cb) => {
+      queue.push(cb)
+
+      return queue.length
+    })
+    globalThis.cancelAnimationFrame = jest.fn()
+
+    try {
+      el.open = true
+      expect(el._mountRaf).not.toBe(0)
+      expect(el._closeBtn).toBeNull()
+
+      // Running deferred frames mounts the close button after genie setup.
+      let guard = 0
+
+      while (queue.length && guard++ < 5) queue.shift()()
+
+      expect(el._mountRaf).toBe(0)
+      expect(el._closeBtn).not.toBeNull()
+      el._closeBtn.onClickAction?.()
+      el._closing = false
+      el.open = true
+
+      // Missing close-button canvas returns early inside _mountCloseButton.
+      const qSpy = jest.spyOn(el, '$').mockReturnValueOnce(null)
+
+      el._mountCloseButton()
+      qSpy.mockRestore()
+
+      // Closing before deferred frame runs cancels _mountRaf cleanly; also check !isOpen guard inside callback.
+      el.open = false
+      el.open = true
+      const cb = queue.shift()
+
+      store.commit(MODAL_MUTATIONS.TOGGLE_SEARCH_MODAL, false)
+      expect(globalThis.cancelAnimationFrame).toHaveBeenCalled()
+      cb()
+
+      // Re-opening and calling onDestroy cancels any queued mount frame.
+      el.open = true
+      el.onDestroy()
+      expect(el._mountRaf).toBe(0)
+    } finally {
+      globalThis.requestAnimationFrame = realRaf
+      globalThis.cancelAnimationFrame = realCancel
+    }
   })
 
   test('the ✕ click closes instantly only when no WebGL widget owns it', () => {

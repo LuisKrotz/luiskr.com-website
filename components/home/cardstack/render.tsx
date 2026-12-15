@@ -6,6 +6,7 @@
  */
 
 import { MEDIA_ATTRS } from '@core/tokens/attrs/media.js'
+import { SVG_ATTRS } from '@core/tokens/attrs/svg.js'
 import { ATTR_VALUES } from '@core/tokens/attrs/values.js'
 import { ARIA_ATTRS } from '@core/tokens/attrs/aria.js'
 import { FORM_ATTRS } from '@core/tokens/attrs/form.js'
@@ -261,7 +262,15 @@ function renderCard(host: CardStack, item: CardStackItem, i: number) {
         </div>
       </a>
 
-      <span className={C.CARD_STACK_TIMER} aria-hidden={ATTR_VALUES.TRUE} />
+      <svg
+        className={C.CARD_STACK_TIMER}
+        aria-hidden={ATTR_VALUES.TRUE}
+        focusable={ATTR_VALUES.FALSE}
+      >
+        <rect className={C.CARD_STACK_TIMER_GLOW} pathLength={100} />
+        <rect className={C.CARD_STACK_TIMER_ARC} pathLength={100} />
+        <rect className={C.CARD_STACK_TIMER_CREST} pathLength={100} />
+      </svg>
     </article>
   )
 }
@@ -520,6 +529,20 @@ export function renderCardStack(host: CardStack) {
               type={FORM_ATTRS.BUTTON}
               aria-label={t.autoplayPlay}
             >
+              <svg
+                className={C.CARD_STACK_AUTOPLAY_RING}
+                viewBox={SVG_ATTRS.RING_VIEWBOX}
+                aria-hidden={ATTR_VALUES.TRUE}
+                focusable={ATTR_VALUES.FALSE}
+              >
+                <circle
+                  className={C.CARD_STACK_AUTOPLAY_RING_ARC}
+                  cx={SVG_ATTRS.RING_CX}
+                  cy={SVG_ATTRS.RING_CY}
+                  r={SVG_ATTRS.RING_R}
+                  pathLength={100}
+                />
+              </svg>
               <span className={C.CARD_STACK_AUTOPLAY_PLAY} aria-hidden={ATTR_VALUES.TRUE} />
               <span className={C.CARD_STACK_AUTOPLAY_PAUSE} aria-hidden={ATTR_VALUES.TRUE} />
             </button>
