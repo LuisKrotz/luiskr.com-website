@@ -26273,6 +26273,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/functions/loadNavGlyphGlue.md</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/functions/mountNavGlyph.md</loc>
     <priority>0.7</priority>
   </url>
@@ -35907,6 +35911,10 @@
   <url>
     <loc>https://luiskr.com/docs/reports</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luiskr.com/docs/reports/a11y-baseline.json</loc>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://luiskr.com/docs/reports/a11y-checker.json</loc>

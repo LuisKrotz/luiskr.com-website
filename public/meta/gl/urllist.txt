@@ -6362,6 +6362,7 @@ https://luiskr.com/docs/docs/typedoc/core/utils/wasm
 https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph
 https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/README.md
 https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/functions
+https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/functions/loadNavGlyphGlue.md
 https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/functions/mountNavGlyph.md
 https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/interfaces
 https://luiskr.com/docs/docs/typedoc/core/utils/wasm/nav-glyph/interfaces/NavGlyphSession.md
@@ -8771,6 +8772,7 @@ https://luiskr.com/docs/local-modules/sprintf-js/README.md
 https://luiskr.com/docs/local-modules/sprintf-js/index.js
 https://luiskr.com/docs/local-modules/sprintf-js/package.json
 https://luiskr.com/docs/reports
+https://luiskr.com/docs/reports/a11y-baseline.json
 https://luiskr.com/docs/reports/a11y-checker.json
 https://luiskr.com/docs/reports/axe-report.json
 https://luiskr.com/docs/reports/chunk-budget.json
